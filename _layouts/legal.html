@@ -27,6 +27,14 @@
       .legal ol li::marker { color: var(--ink); font-weight: 600; }
       .legal strong { color: var(--ink); font-weight: 600; }
       .legal a { color: var(--red); }
+      .legal a.btn { color: #fff; text-decoration: none; display: inline-flex; margin: 4px 0 6px; }
+      .legal .test-steps { padding-left: 0; list-style: none; counter-reset: st; }
+      .legal .test-steps > li { counter-increment: st; position: relative; padding: 18px 20px 18px 64px; margin: 0 0 14px; border: 1px solid var(--line); border-radius: 16px; }
+      .legal .test-steps > li::before { content: counter(st); position: absolute; left: 18px; top: 18px; width: 32px; height: 32px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 700; display: grid; place-items: center; }
+      .legal .test-steps h3 { margin: 4px 0 6px; }
+      [dir="rtl"] .legal .test-steps { padding-right: 0; }
+      [dir="rtl"] .legal .test-steps > li { padding: 18px 64px 18px 20px; }
+      [dir="rtl"] .legal .test-steps > li::before { left: auto; right: 18px; }
       .legal .note, .legal .warn, .legal .contact-box { background: var(--red-soft); border-radius: 14px; padding: 18px 20px; margin: 24px 0; }
       .legal .note p, .legal .warn p, .legal .contact-box p { color: var(--ink); margin: 0; }
       .legal footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }

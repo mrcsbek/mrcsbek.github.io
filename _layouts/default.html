@@ -74,6 +74,7 @@
           <a class="btn btn-ghost" href="#install">{{ d.install_link }}</a>
         </div>
         <p class="fineprint">{{ d.hero_note }}</p>
+        <p class="tester-note"><span class="tester-dot" aria-hidden="true"></span>{{ d.hero_test }} <a href="{% if page.lang == site.default_lang %}/test{% else %}/{{ page.lang }}/test{% endif %}">{{ d.hero_test_link }}</a></p>
       </div>
 
       <figure class="demo" aria-label="{{ d.demo_label }}">
@@ -234,6 +235,7 @@
       <a href="{% if page.lang == site.default_lang %}/privacy{% else %}/{{ page.lang }}/privacy{% endif %}">{{ d.footer_privacy }}</a>
       <a href="{% if page.lang == site.default_lang %}/terms{% else %}/{{ page.lang }}/terms{% endif %}">{{ d.footer_terms }}</a>
       <a href="{% if page.lang == site.default_lang %}/delete-account{% else %}/{{ page.lang }}/delete-account{% endif %}">{{ d.footer_delete }}</a>
+      <a href="{% if page.lang == site.default_lang %}/test{% else %}/{{ page.lang }}/test{% endif %}">{{ d.footer_test }}</a>
       <a href="mailto:support@clearslip.app">{{ d.footer_support }}</a>
     </nav>
     <p>© 2026 {{ site.app_name }}</p>

@@ -331,3 +331,9 @@ p { margin: 0; }
 [dir="rtl"] .skip:focus { right: 12px; }
 [dir="rtl"] .entry-amount { direction: ltr; unicode-bidi: isolate; }
 @media (max-width: 980px) { [dir="rtl"] .top-actions { margin-left: 0; margin-right: auto; } }
+
+/* Строка про тестирование под кнопками на главной */
+.tester-note { margin-top: 10px; font-size: 14px; color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tester-note a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.tester-note a:hover { text-decoration-color: var(--red); }
+.tester-dot { width: 7px; height: 7px; border-radius: 50%; background: #22a35a; flex: 0 0 auto; box-shadow: 0 0 0 3px rgba(34, 163, 90, .18); }
