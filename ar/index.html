@@ -1,4 +1,19 @@
 ---
-layout: default
+layout: legal
 lang: ar
+updating: true
+title: "يجري تحديث الموقع"
+description: "نراجع نصوص الموقع ونعيد كتابتها لتصف بدقة كيف يعمل التطبيق. ستعود الصفحة الكاملة قريبًا."
 ---
+<h1>يجري تحديث الموقع</h1>
+<p>نراجع نصوص الموقع ونعيد كتابتها لتصف بدقة كيف يعمل التطبيق. ستعود الصفحة الكاملة قريبًا.</p>
+<p>يعمل التطبيق كالمعتاد.</p>
+{% assign d = site.data[page.lang] %}{% if page.lang == site.default_lang %}{% assign p = "" %}{% else %}{% assign p = "/" | append: page.lang %}{% endif %}
+<p>{{ d.hero_test }} <a href="{{ p }}/test">{{ d.hero_test_link }}</a></p>
+<h2>{{ d.footer_nav }}</h2>
+<ul>
+<li><a href="{{ p }}/privacy">{{ d.footer_privacy }}</a></li>
+<li><a href="{{ p }}/terms">{{ d.footer_terms }}</a></li>
+<li><a href="{{ p }}/delete-account">حذف الحساب</a></li>
+<li>{{ d.footer_support }}: <a href="mailto:support@clearslip.app">support@clearslip.app</a></li>
+</ul>

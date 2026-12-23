@@ -1,4 +1,19 @@
 ---
-layout: default
+layout: legal
 lang: en
+updating: true
+title: "The site is being updated"
+description: "We are checking and rewriting the texts on this site so they describe the app exactly as it works. The full page will be back soon."
 ---
+<h1>The site is being updated</h1>
+<p>We are checking and rewriting the texts on this site so they describe the app exactly as it works. The full page will be back soon.</p>
+<p>The app keeps working as usual.</p>
+{% assign d = site.data[page.lang] %}{% if page.lang == site.default_lang %}{% assign p = "" %}{% else %}{% assign p = "/" | append: page.lang %}{% endif %}
+<p>{{ d.hero_test }} <a href="{{ p }}/test">{{ d.hero_test_link }}</a></p>
+<h2>{{ d.footer_nav }}</h2>
+<ul>
+<li><a href="{{ p }}/privacy">{{ d.footer_privacy }}</a></li>
+<li><a href="{{ p }}/terms">{{ d.footer_terms }}</a></li>
+<li><a href="{{ p }}/delete-account">Delete account</a></li>
+<li>{{ d.footer_support }}: <a href="mailto:support@clearslip.app">support@clearslip.app</a></li>
+</ul>

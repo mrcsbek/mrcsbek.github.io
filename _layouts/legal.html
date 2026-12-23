@@ -60,8 +60,8 @@
       <span>{{ site.app_name }}</span>
     </a>
     <div class="top-actions">
-      <a class="btn btn-small btn-ghost" href="{{ home }}">{{ d.back_home }}</a>
-      <a class="btn btn-small" href="{{ d.dl_link }}">{{ d.dl_short }}</a>
+{% unless page.updating %}      <a class="btn btn-small btn-ghost" href="{{ home }}">{{ d.back_home }}</a>
+{% endunless %}      <a class="btn btn-small" href="{{ d.dl_link }}">{{ d.dl_short }}</a>
     </div>
   </div>
 </header>

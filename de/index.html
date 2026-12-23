@@ -1,4 +1,19 @@
 ---
-layout: default
+layout: legal
 lang: de
+updating: true
+title: "Die Website wird überarbeitet"
+description: "Wir prüfen die Texte dieser Website und schreiben sie neu, damit sie die App genau so beschreiben, wie sie funktioniert. Die vollständige Seite ist bald zurück."
 ---
+<h1>Die Website wird überarbeitet</h1>
+<p>Wir prüfen die Texte dieser Website und schreiben sie neu, damit sie die App genau so beschreiben, wie sie funktioniert. Die vollständige Seite ist bald zurück.</p>
+<p>Die App funktioniert wie gewohnt.</p>
+{% assign d = site.data[page.lang] %}{% if page.lang == site.default_lang %}{% assign p = "" %}{% else %}{% assign p = "/" | append: page.lang %}{% endif %}
+<p>{{ d.hero_test }} <a href="{{ p }}/test">{{ d.hero_test_link }}</a></p>
+<h2>{{ d.footer_nav }}</h2>
+<ul>
+<li><a href="{{ p }}/privacy">{{ d.footer_privacy }}</a></li>
+<li><a href="{{ p }}/terms">{{ d.footer_terms }}</a></li>
+<li><a href="{{ p }}/delete-account">Konto löschen</a></li>
+<li>{{ d.footer_support }}: <a href="mailto:support@clearslip.app">support@clearslip.app</a></li>
+</ul>

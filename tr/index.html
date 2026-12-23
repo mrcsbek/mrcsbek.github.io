@@ -1,4 +1,19 @@
 ---
-layout: default
+layout: legal
 lang: tr
+updating: true
+title: "Site güncelleniyor"
+description: "Sitedeki metinleri, uygulamanın nasıl çalıştığını tam olarak anlatmaları için kontrol edip yeniden yazıyoruz. Sayfanın tamamı yakında geri gelecek."
 ---
+<h1>Site güncelleniyor</h1>
+<p>Sitedeki metinleri, uygulamanın nasıl çalıştığını tam olarak anlatmaları için kontrol edip yeniden yazıyoruz. Sayfanın tamamı yakında geri gelecek.</p>
+<p>Uygulama her zamanki gibi çalışıyor.</p>
+{% assign d = site.data[page.lang] %}{% if page.lang == site.default_lang %}{% assign p = "" %}{% else %}{% assign p = "/" | append: page.lang %}{% endif %}
+<p>{{ d.hero_test }} <a href="{{ p }}/test">{{ d.hero_test_link }}</a></p>
+<h2>{{ d.footer_nav }}</h2>
+<ul>
+<li><a href="{{ p }}/privacy">{{ d.footer_privacy }}</a></li>
+<li><a href="{{ p }}/terms">{{ d.footer_terms }}</a></li>
+<li><a href="{{ p }}/delete-account">Hesap silme</a></li>
+<li>{{ d.footer_support }}: <a href="mailto:support@clearslip.app">support@clearslip.app</a></li>
+</ul>
