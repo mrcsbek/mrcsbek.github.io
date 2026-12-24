@@ -1,19 +1,4 @@
 ---
-layout: legal
+layout: default
 lang: ru
-updating: true
-title: "Сайт обновляется"
-description: "Мы проверяем и переписываем тексты на сайте, чтобы они точно описывали, как работает приложение. Полная страница скоро вернётся."
 ---
-<h1>Сайт обновляется</h1>
-<p>Мы проверяем и переписываем тексты на сайте, чтобы они точно описывали, как работает приложение. Полная страница скоро вернётся.</p>
-<p>Приложение работает как обычно.</p>
-{% assign d = site.data[page.lang] %}{% if page.lang == site.default_lang %}{% assign p = "" %}{% else %}{% assign p = "/" | append: page.lang %}{% endif %}
-<p>{{ d.hero_test }} <a href="{{ p }}/test">{{ d.hero_test_link }}</a></p>
-<h2>{{ d.footer_nav }}</h2>
-<ul>
-<li><a href="{{ p }}/privacy">{{ d.footer_privacy }}</a></li>
-<li><a href="{{ p }}/terms">{{ d.footer_terms }}</a></li>
-<li><a href="{{ p }}/delete-account">Удаление аккаунта</a></li>
-<li>{{ d.footer_support }}: <a href="mailto:support@clearslip.app">support@clearslip.app</a></li>
-</ul>

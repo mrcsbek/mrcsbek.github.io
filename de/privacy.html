@@ -5,37 +5,48 @@ lang: de
 title: "Datenschutzerklärung"
 ---
 <h1>Datenschutzerklärung</h1>
-<div class="effective-date">Gültig ab: 2. November 2026</div>
+<div class="effective-date">Gültig ab: 24. Dezember 2026</div>
 <p>Der Entwickler von ClearSlip respektiert Ihre Privatsphäre. Im Folgenden wird beschrieben, welche Daten die App erfasst, wohin sie fließen und wie Sie diese löschen können.</p>
 <h2>1. Wo Daten gespeichert werden</h2>
-<p>ClearSlip läuft auf einem privaten Server des Entwicklers (Self-Hosted-Modell). Ihre Daten werden ausschließlich auf diesem Server gespeichert; es wird kein Cloud-Speicher von Drittanbietern genutzt. Verbindungen zum Server laufen über <strong>Cloudflare</strong>, das die Übertragung verschlüsselt und vor Angriffen schützt; Ihre Finanzdaten werden dort nicht gespeichert.</p>
+<p>ClearSlip wird von einem unabhängigen Entwickler gemacht, der bei Google Play als <strong>mrcsLabs</strong> geführt wird. Die App arbeitet mit dem eigenen Server des Entwicklers, dort werden Ihre Daten gespeichert. Verbindungen zum Server laufen über <strong>Cloudflare</strong>, das die Übertragung verschlüsselt und vor Angriffen schützt; Ihre Finanzdaten werden dort nicht gespeichert. Antwortet dieser Weg nicht, nutzt die App eine Ersatzverbindung über <strong>Tailscale</strong>.</p>
 <p><strong>Was gespeichert wird:</strong></p>
 <ul>
-<li>Finanztransaktionen: Beträge, Daten, Beschreibungen, Konten und Kategorien;</li>
-<li>Fotos von gescannten Belegen und daraus erkannte Positionen;</li>
-<li>Hochgeladene Kontoauszüge für den Import;</li>
+<li>Finanztransaktionen: Beträge, Daten, Beschreibungen, Konten, Kategorien sowie von Ihnen angelegte Orte und Personen;</li>
+<li>Fotos gescannter Belege, PDF-Überweisungsbelege und was darin erkannt wurde;</li>
+<li>Buchungen aus den Kontoauszügen, die Sie importieren (die Datei selbst wird nicht aufbewahrt);</li>
 <li>Einstellungen: Währung, Sprache, Budgetlimits, Vorlagen, Einkaufsliste;</li>
-<li>Benutzername und Passwort-Hash (das Passwort selbst wird nicht gespeichert);</li>
-<li>E-Mail-Adresse, falls zur Wiederherstellung angegeben.</li>
+<li>Benutzername, Passwort-Hash und Hash des Wiederherstellungscodes (Passwort und Code selbst werden nicht gespeichert);</li>
+<li>E-Mail-Adresse, falls zur Wiederherstellung angegeben;</li>
+<li>Ihr Tarif, Zähler für Scans, Spracheingaben und Importe sowie der Status eines Google-Play-Abos, falls vorhanden.</li>
 </ul>
-<p>Die Daten jedes Benutzers liegen in einer separaten Datenbank. Belegfotos werden in einem Ordner gespeichert, auf den nur der Besitzer Zugriff hat.</p>
-<p>Alles, was Sie ohne Verbindung eingeben, wird vorübergehend auf Ihrem Telefon gespeichert und an den Server gesendet, sobald die Verbindung wieder besteht.</p>
+<p>Die Daten jedes Benutzers liegen in einer eigenen Datenbank, Belegfotos in einem eigenen Ordner. Andere Benutzer können sie nicht öffnen. Es gibt keine Ende-zu-Ende-Verschlüsselung: Der Entwickler betreibt den Server und kann technisch auf die Daten zugreifen; er tut dies nur, um den Dienst am Laufen zu halten oder wenn Sie um Hilfe bitten.</p>
+<p><strong>Gemeinsame Gruppen.</strong> Gruppenmitglieder sehen Ihren Benutzernamen, die gemeinsame Einkaufsliste und die Einkäufe, die Sie mit der Gruppe teilen: Beschreibung, Betrag, Datum, wer bezahlt hat und wie aufgeteilt wird. Ihre übrigen Transaktionen und Belegfotos sehen sie nicht.</p>
+<p><strong>Auf Ihrem Telefon.</strong> Die App hält eine Kopie Ihrer Daten auf dem Telefon, damit sie offline funktioniert. Ohne Verbindung Eingegebenes wird gesendet, sobald die Verbindung wieder besteht. Ist in den Android-Einstellungen die Sicherung aktiviert, kann Google diese Kopie in die Sicherung Ihres Telefons aufnehmen.</p>
+<p><strong>Sperre per Fingerabdruck, Gesicht oder Telefon-PIN.</strong> Wenn Sie sie einschalten, übernimmt Ihr Telefon die Prüfung. Die App erfährt nur, ob sie bestanden wurde; auf Fingerabdruck, Gesicht und PIN hat sie keinen Zugriff, und sie werden nicht an uns gesendet.</p>
+<p><strong>Sonstiges.</strong> Der Server nutzt Ihre IP-Adresse, um Anmelde- und Registrierungsversuche zu begrenzen; wird das Limit überschritten, kann die Adresse im Serverprotokoll erscheinen. Wenn Sie Daten aus ZenMoney importieren, geht Ihr Zugriffstoken über unseren Server an ZenMoney, wird nur für diese Übertragung verwendet und nicht gespeichert.</p>
 <h2>2. Belegenerkennung & KI-Dienste von Drittanbietern</h2>
-<p>Die App benötigt Kamera- und Galeriezugriff, um Belege und Kontoauszüge zu erkennen, und Mikrofonzugriff nur, wenn Sie die Spracheingabe nutzen.</p>
-<p>Bei der Erkennung werden Bilder und Sprachnotizen an Cloud-Erkennungsdienste übermittelt: <strong>Google Gemini</strong> und bei Nichtverfügbarkeit über Backup-Modelle via <strong>OpenRouter</strong>. Die Verarbeitung unterliegt den Richtlinien dieser Anbieter, die übermittelte Bilder möglicherweise zum Training ihrer Modelle verwenden.</p>
-<div class="note"><p>Wenn Sie nicht möchten, dass Ihr Beleg an Drittanbieterdienste gesendet wird, erfassen Sie die Transaktion manuell — die Erkennung wird dabei nicht ausgelöst.</p></div>
+<p>Die App nutzt die Kamera, um Belege zu fotografieren, nur die Fotos und Dateien, die Sie selbst auswählen, und das Mikrofon nur, wenn Sie die Spracheingabe verwenden.</p>
+<ul>
+<li>Belegfotos und der Text von PDF-Überweisungsbelegen werden an <strong>Google Gemini</strong> gesendet oder, wenn es nicht verfügbar ist, über <strong>OpenRouter</strong> an Ersatzmodelle.</li>
+<li>Sprachaufnahmen werden nur an Google Gemini gesendet, zusammen mit den Namen Ihrer Kategorien. Die Aufnahme wird auf unserem Server nicht gespeichert.</li>
+<li>Kontoauszüge werden nicht an KI-Dienste gesendet: Die App und unser Server lesen sie.</li>
+</ul>
+<p>Derzeit nutzen wir die kostenlosen Tarife dieser Dienste. Nach deren Bedingungen dürfen die Anbieter das Empfangene zur Verbesserung ihrer Produkte und zum Training von Modellen verwenden, und bei Google können Menschen es prüfen. Ein PDF-Überweisungsbeleg enthält meist Namen und Kontonummern; senden Sie daher keine Dokumente, die vertraulich bleiben sollen.</p>
+<div class="note"><p>Wenn Sie einen Beleg oder eine Aufnahme nicht an Drittanbieter senden möchten, erfassen Sie die Transaktion manuell. Die Erkennung wird dann nicht ausgelöst.</p></div>
 <h2>3. Fehlerberichte</h2>
 <p>Die App verwendet <strong>Sentry</strong> zur Erfassung von Absturzdaten: Fehlerart, Code-Position, App-Version und Gerätemodell. Dies dient dem Finden und Beheben von Fehlern.</p>
-<p>Berichte enthalten keine Beträge, Transaktionsnamen, Belegfotos oder Ihre IP-Adresse — die Übertragung persönlicher Daten ist deaktiviert. Es wird keine Bildschirmaufzeichnung durchgeführt.</p>
-<h2>4. E-Mail</h2>
+<p>Berichte enthalten keine Beträge, Belegfotos oder Ihre IP-Adresse, und der Bildschirm wird nicht aufgezeichnet. Ein Bericht kann ein technisches Protokoll enthalten: Fehlermeldungen und die Adressen der letzten Anfragen der App an den Server. In einer solchen Adresse kann der Name eines Geschäfts oder einer Gruppe vorkommen.</p>
+<h2>4. E-Mail und Zahlungen</h2>
 <p>Wenn Sie eine E-Mail zur Passwortwiederherstellung angegeben haben, wird der Code per <strong>Brevo</strong> versendet. Es werden lediglich die Empfängeradresse und der Text des Codes übermittelt. Die App versendet keine Newsletter oder Marketing-E-Mails.</p>
+<p>Wenn Sie dem Support schreiben, kommt Ihre Nachricht im Gmail-Postfach des Entwicklers an.</p>
+<p>Das Premium-Abo wird über <strong>Google Play</strong> bezahlt. Ihre Kartendaten sehen wir nicht. Der Server erhält von Google die Kaufkennung, den Tarif, dessen Ablaufdatum und Status und übermittelt Google eine zufällige Kontonummer, die nicht verrät, wer Sie sind.</p>
 <h2>5. Benachrichtigungen</h2>
-<p>Erinnerungen zur Expense-Erfassung werden vom Betriebssystem Ihres Telefons über Timer erstellt. Es werden keine Push-Server verwendet.</p>
+<p>Erinnerungen an das Eintragen von Ausgaben und an geplante Zahlungen erstellt das Betriebssystem direkt auf Ihrem Telefon. Es werden keine Push-Server verwendet.</p>
 <h2>6. Was die App nicht enthält</h2>
 <ul>
 <li>Werbung und Werbe-SDKs;</li>
 <li>Marketing-Tracker und Profiling;</li>
-<li>Übertragung oder Verkauf Ihrer Daten an Dritte;</li>
+<li>Verkauf Ihrer Daten (an andere Dienste gehen sie nur wie auf dieser Seite beschrieben);</li>
 <li>Zugriff auf Kontakte, Standort oder Nachrichten.</li>
 </ul>
 <h2>7. Speicherdauer</h2>
@@ -45,8 +56,8 @@ title: "Datenschutzerklärung"
 <p>Sie können jederzeit:</p>
 <ul>
 <li>jede Transaktion einsehen und korrigieren;</li>
-<li>den Transaktionsverlauf in den App-Einstellungen zurücksetzen;</li>
-<li><strong>Ihr Konto mit allen Daten löschen</strong> — über die Schaltfläche im Bereich „Konto“. Die Löschung erfolgt sofort und unwiderruflich: Transaktionen, Belege, Konten und das Konto selbst werden gelöscht;</li>
+<li>im Bereich „Konto“ den Verlauf löschen oder einzelne Transaktionen entfernen. Belegfotos und importierte Auszugszeilen bleiben dann bis zur Löschung des Kontos auf dem Server; für eine frühere Löschung schreiben Sie uns;</li>
+<li><strong>Ihr Konto löschen</strong> über den Bereich „Konto“. Transaktionen, Belege, Konten und das Benutzerkonto selbst werden sofort und unwiderruflich vom Server gelöscht. Einkäufe, die Sie in eine gemeinsame Gruppe eingetragen haben, bleiben für deren andere Mitglieder sichtbar. Was sonst noch bleibt, steht auf der <a href="/de/delete-account">Seite zur Kontolöschung</a>;</li>
 <li>einen Datenexport oder eine Löschung per E-Mail anfordern (siehe unten) — die Bearbeitung erfolgt innerhalb von 3 Werktagen.</li>
 </ul>
 <h2>9. Kinder</h2>
@@ -54,7 +65,7 @@ title: "Datenschutzerklärung"
 <h2>10. Änderungen</h2>
 <p>Die Richtlinie kann aktualisiert werden. Die Neufassung tritt mit der Veröffentlichung auf dieser Seite in Kraft.</p>
 <h2>11. Diese Website</h2>
-<p>Die Website clearslip.app nutzt <strong>Cloudflare Web Analytics</strong>, um Besuche zu zählen. Es werden keine Cookies verwendet, keine einzelnen Besucher verfolgt und keine Profile erstellt. Die App selbst enthält keine Analyse.</p>
+<p>Die Website clearslip.app liegt bei <strong>GitHub Pages</strong>, lädt Schriften von <strong>Google Fonts</strong> und zählt Besuche mit <strong>Cloudflare Web Analytics</strong>. Diese Dienste erhalten wie bei jedem Websitebesuch Ihre IP-Adresse. Die Website setzt keine Cookies und erstellt keine Profile; sie merkt sich nur die gewählte Sprache in Ihrem Browser. Die App selbst enthält keine Nutzungsanalyse.</p>
 <h2>Kontakt</h2>
 <p>Fragen, Datenexport und Löschung: <a href="mailto:support@clearslip.app">support@clearslip.app</a></p>
 <footer>ClearSlip — App zur persönlichen Finanzverwaltung. Beta-Version.</footer>

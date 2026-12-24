@@ -17,7 +17,7 @@ install_link: "How to install"
 
 hero_title: "Photograph a receipt. The expense fills itself in."
 hero_sub: "ClearSlip is a personal finance app for Android. It reads receipts with AI, imports bank statements and keeps each account in its own currency. No ads."
-hero_note: "Not on Google Play yet. Install the APK from this page."
+hero_note: "Not publicly on Google Play yet, only in a closed test. Install the APK from this page."
 
 demo_label: "A receipt from Migros turned into an expense"
 demo_cat: "Groceries"
@@ -40,7 +40,7 @@ features:
     text: "Set a monthly limit for a category and see what is left. Mark a recurring payment as paid and the expense is added for you."
   - icon: chart
     title: "Clear analytics"
-    text: "See spending by category, by store and by product, including how the price of a product changes from receipt to receipt."
+    text: "Spending by category for the week and month is free. Stores, products and price changes from receipt to receipt are part of Premium in new versions."
   - icon: cart
     title: "Shopping list"
     text: "Plan what to buy with price estimates from your own past receipts, and share a list with your group so everyone sees who buys what."
@@ -69,13 +69,13 @@ privacy_title: "Your data stays yours"
 privacy_lead: "ClearSlip is developed by one person and shows no ads. Here is exactly what happens to your data."
 privacy_more: "Read the privacy policy"
 privacy:
-  - "Data is kept on the developer's own server, in a separate database for each user. No ads and no advertising trackers."
-  - "To read a receipt or a voice note, the photo or recording is sent to Google Gemini, or to a backup AI model through OpenRouter. Type the expense in by hand if you prefer not to send it."
-  - "Crash reports (Sentry) contain no amounts, names or receipt photos."
-  - "You can delete your account with all its data from the app at any time."
+  - "Data is kept on the developer's own server, in a separate database for each user. Group members see only what you share with the group. No ads and no advertising trackers."
+  - "Receipt photos go to Google Gemini or to a backup AI model through OpenRouter, voice notes go to Google Gemini only. These services may use what they receive to train their models. Type the expense in by hand if you prefer not to send it."
+  - "Crash reports (Sentry) contain no amounts or receipt photos. The name of a shop can appear in their technical log."
+  - "You can delete your account from the app at any time. Purchases you shared with a group stay visible to its members."
 
 install_title: "How to install"
-install_note: "ClearSlip is not on Google Play yet, so Android asks you to confirm the installation once. New versions are published on this page."
+install_note: "ClearSlip is not publicly on Google Play yet, so Android asks you to confirm the installation once. Testers in Google Play get new versions first."
 install:
   - "Download the APK on your Android phone."
   - "Open the downloaded file. If Android asks, allow your browser or file manager to install apps."
@@ -85,7 +85,7 @@ install:
 faq_title: "Questions"
 faq:
   - q: "Is ClearSlip free?"
-    a: "Yes. There are no ads and no subscriptions. Receipt recognition is limited to 20 scans per day per account so the service can stay free. If you want to help, use the support button below."
+    a: "The main features are free and there are no ads: accounts, transactions, budgets and recurring payments have no limits. A free account has 5 receipt scans and 10 voice entries a day, 1 statement import a month and 1 shared group of your own. Without an account it is 3 scans and 5 voice entries a day. A new account gets 14 days of Premium, counted from the day it was created: 50 scans and 100 voice entries a day, with no limit on imports and groups. No card is needed, and nothing is charged afterwards. In new versions, free analytics shows categories for the week and month; stores, products, reports, and quarter and year periods are part of Premium. The Premium subscription through Google Play is still being tested and is not on sale to everyone yet. The planned price is $1.99 a month or $19.99 a year; Google Play shows the price in your currency."
   - q: "Is there an iPhone version?"
     a: "Not yet. For now ClearSlip is available for Android only."
   - q: "Does it work without internet?"
@@ -95,7 +95,7 @@ faq:
   - q: "How accurate is receipt recognition?"
     a: "Clear receipts are read well, but AI can make mistakes on faded or crumpled paper. Receipts sent for background scanning are marked “Review” so you can check them."
   - q: "How do I delete my data?"
-    a: "Open the Account screen in the app and choose to delete your account. Operations, receipts and accounts are erased immediately. You can also ask the developer by email."
+    a: "Open the Account screen in the app and choose to delete your account. Operations, receipts and accounts are erased from the server immediately, and backup copies within 30 days. Purchases you added to a shared group stay visible to its members. You can also ask the developer by email."
 
 changelog_title: "What's new"
 changelog:
@@ -138,7 +138,7 @@ footer_support: "Support"
 # ── SEO (search results & link previews) ──
 og_locale: "en_US"
 seo_title: "AI Receipt Scanner & Expense Tracker for Android"
-seo_desc: "Free Android expense tracker with AI receipt scanning, multi-currency accounts, budgets and bank statement import. No ads, no trackers. Download the APK."
+seo_desc: "Free Android expense tracker with AI receipt scanning, multi-currency accounts, budgets and bank statement import. No ads. Download the APK."
 footer_delete: "Delete account"
 footer_test: "Become a tester"
 hero_test: "Coming to Google Play."

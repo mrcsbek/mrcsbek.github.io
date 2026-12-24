@@ -17,7 +17,7 @@ install_link: "Cómo instalar"
 
 hero_title: "Fotografía el ticket. El gasto se rellena solo."
 hero_sub: "ClearSlip es una app de finanzas personales para Android. Lee tickets con IA, importa extractos bancarios y lleva cada cuenta en su propia moneda. Sin anuncios."
-hero_note: "Aún no está en Google Play. Instala el APK desde esta página."
+hero_note: "Aún no está disponible para todos en Google Play, solo en una prueba cerrada. Instala el APK desde esta página."
 
 demo_label: "Un ticket de Migros convertido en gasto"
 demo_cat: "Supermercado"
@@ -40,7 +40,7 @@ features:
     text: "Pon un límite mensual a una categoría y mira cuánto queda. Marca un pago periódico como pagado y el gasto se añade solo."
   - icon: chart
     title: "Análisis claro"
-    text: "Mira el gasto por categoría, por tienda y por producto, incluido cómo cambia el precio de un producto de un ticket a otro."
+    text: "El gasto por categoría de la semana y del mes es gratis. Las tiendas, los productos y el cambio de precios de un ticket a otro forman parte de Premium en las versiones nuevas."
   - icon: cart
     title: "Lista de la compra"
     text: "Planifica tus compras con precios estimados según tus tickets anteriores y comparte una lista con tu grupo para ver quién compra qué."
@@ -69,13 +69,13 @@ privacy_title: "Tus datos siguen siendo tuyos"
 privacy_lead: "ClearSlip lo desarrolla una sola persona y no muestra anuncios. Esto es exactamente lo que pasa con tus datos."
 privacy_more: "Leer la política de privacidad"
 privacy:
-  - "Los datos se guardan en el servidor propio del desarrollador, en una base de datos separada para cada usuario. Sin anuncios ni rastreadores publicitarios."
-  - "Para leer un ticket o una nota de voz, la foto o la grabación se envía a Google Gemini o a un modelo de IA de reserva a través de OpenRouter. Si prefieres no enviarla, introduce el gasto a mano."
-  - "Los informes de errores (Sentry) no contienen importes, nombres de movimientos ni fotos de tickets."
-  - "Puedes borrar tu cuenta con todos sus datos desde la app en cualquier momento."
+  - "Los datos se guardan en el servidor propio del desarrollador, en una base de datos separada para cada usuario. Los miembros de un grupo solo ven lo que compartes con él. Sin anuncios ni rastreadores publicitarios."
+  - "Las fotos de los tickets se envían a Google Gemini o a un modelo de IA de reserva a través de OpenRouter; las notas de voz, solo a Google Gemini. Estos servicios pueden usar lo que reciben para entrenar sus modelos. Si prefieres no enviar nada, introduce el gasto a mano."
+  - "Los informes de errores (Sentry) no contienen importes ni fotos de tickets. En su registro técnico puede aparecer el nombre de una tienda."
+  - "Puedes borrar tu cuenta desde la app en cualquier momento. Las compras que compartiste con un grupo siguen visibles para sus miembros."
 
 install_title: "Cómo instalar"
-install_note: "ClearSlip aún no está en Google Play, por eso Android te pide confirmar la instalación una vez. Las nuevas versiones se publican en esta página."
+install_note: "ClearSlip aún no está disponible para todos en Google Play, por eso Android te pide confirmar la instalación una vez. Los testers de Google Play reciben antes las nuevas versiones."
 install:
   - "Descarga el APK en tu móvil Android."
   - "Abre el archivo descargado. Si Android lo pide, permite que tu navegador o gestor de archivos instale apps."
@@ -85,7 +85,7 @@ install:
 faq_title: "Preguntas"
 faq:
   - q: "¿ClearSlip es gratis?"
-    a: "Sí. No hay anuncios ni suscripciones. El reconocimiento de tickets está limitado a 20 escaneos al día por cuenta para que el servicio siga siendo gratuito. Si quieres ayudar, usa el botón de apoyo de abajo."
+    a: "Las funciones principales son gratuitas y no hay anuncios: cuentas, movimientos, presupuestos y pagos periódicos sin límite. Una cuenta gratuita tiene 5 escaneos de tickets y 10 entradas de voz al día, 1 importación de extracto al mes y 1 grupo compartido propio. Sin cuenta, 3 escaneos y 5 entradas de voz al día. Una cuenta nueva recibe 14 días de Premium desde el día en que se creó: 50 escaneos y 100 entradas de voz al día, con importaciones y grupos sin límite. No hace falta tarjeta y después no se cobra nada. En las versiones nuevas, el análisis gratuito muestra las categorías de la semana y del mes; las tiendas, los productos, los informes y los períodos de trimestre y año forman parte de Premium. La suscripción Premium por Google Play aún está en pruebas y todavía no se vende a todos. El precio previsto es de 1,99 $ al mes o 19,99 $ al año; Google Play lo muestra en tu moneda."
   - q: "¿Hay versión para iPhone?"
     a: "Todavía no. Por ahora ClearSlip solo está disponible para Android."
   - q: "¿Funciona sin internet?"
@@ -95,7 +95,7 @@ faq:
   - q: "¿Qué tan preciso es el reconocimiento?"
     a: "Los tickets nítidos se leen bien, pero con papel desteñido o arrugado la IA puede equivocarse. Los tickets escaneados en segundo plano se marcan con «Revisar» para que los compruebes."
   - q: "¿Cómo borro mis datos?"
-    a: "Abre la pantalla Cuenta en la app y elige borrar la cuenta. Movimientos, tickets y cuentas se eliminan al instante. También puedes escribir al desarrollador por correo."
+    a: "Abre la pantalla Cuenta en la app y elige eliminar la cuenta. Movimientos, tickets y cuentas se borran del servidor al instante, y las copias de respaldo en 30 días. Las compras que añadiste a un grupo compartido siguen visibles para sus miembros. También puedes escribir al desarrollador."
 
 changelog_title: "Novedades"
 changelog:
@@ -138,7 +138,7 @@ footer_support: "Soporte"
 # ── SEO (search results & link previews) ──
 og_locale: "es_ES"
 seo_title: "Escáner de tickets con IA y control de gastos para Android"
-seo_desc: "Control de gastos para Android: escaneo de tickets con IA, cuentas multidivisa, presupuestos e importación de extractos bancarios. Sin anuncios ni rastreadores. Descarga el APK gratis."
+seo_desc: "Control de gastos para Android: escaneo de tickets con IA, cuentas multidivisa, presupuestos e importación de extractos bancarios. Sin anuncios. Descarga el APK gratis."
 footer_delete: "Eliminar cuenta"
 footer_test: "Ser tester"
 hero_test: "Pronto en Google Play."

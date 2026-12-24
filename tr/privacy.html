@@ -5,37 +5,48 @@ lang: tr
 title: "Gizlilik Politikası"
 ---
 <h1>Gizlilik Politikası</h1>
-<div class="effective-date">Yürürlük tarihi: 2 Kasım 2026</div>
+<div class="effective-date">Yürürlük tarihi: 24 Aralık 2026</div>
 <p>ClearSlip geliştiricisi gizliliğinize saygı duyar. Aşağıda uygulamanın hangi verileri topladığı, nereye aktardığı ve nasıl silineceği açıklanmaktadır.</p>
 <h2>1. Veriler Nerede Saklanır</h2>
-<p>ClearSlip, geliştiricinin özel sunucusunda (self-hosted model) çalışır. Verileriniz yalnızca bu sunucuda saklanır; üçüncü taraf bulut depolama kullanılmaz. Sunucuya yapılan bağlantılar, aktarımı şifreleyen ve saldırılara karşı koruyan <strong>Cloudflare</strong> üzerinden geçer; Cloudflare finansal verilerinizi saklamaz.</p>
+<p>ClearSlip, Google Play'de <strong>mrcsLabs</strong> adıyla yer alan bağımsız bir geliştirici tarafından yapılır. Uygulama geliştiricinin kendi sunucusuyla çalışır ve verileriniz bu sunucuda saklanır. Sunucuya yapılan bağlantılar, aktarımı şifreleyen ve saldırılara karşı koruyan <strong>Cloudflare</strong> üzerinden geçer; Cloudflare finansal verilerinizi saklamaz. Bu yol yanıt vermezse uygulama <strong>Tailscale</strong> üzerinden yedek bağlantı kullanır.</p>
 <p><strong>Ne saklanır:</strong></p>
 <ul>
-<li>finansal işlemler: tutarlar, tarihler, açıklamalar, hesaplar ve kategoriler;</li>
-<li>taranan fiş fotoğrafları ve bunlardan tanınan kalemler;</li>
-<li>içe aktarmak için yüklediğiniz banka ekstreleri;</li>
+<li>finansal işlemler: tutarlar, tarihler, açıklamalar, hesaplar, kategoriler, eklediğiniz yerler ve kişiler;</li>
+<li>taranan fiş fotoğrafları, PDF dekontlar ve bunlardan tanınan bilgiler;</li>
+<li>içe aktardığınız banka ekstrelerindeki işlemler (ekstre dosyasının kendisi saklanmaz);</li>
 <li>ayarlar: para birimi, dil, bütçe limitleri, şablonlar, alışveriş listesi;</li>
-<li>kullanıcı adı ve şifre hash'i (şifrenin kendisi saklanmaz);</li>
-<li>erişimi kurtarmak için belirttiyseniz e-posta adresiniz.</li>
+<li>kullanıcı adı, şifre hash'i ve kurtarma kodu hash'i (şifrenin ve kodun kendisi saklanmaz);</li>
+<li>erişimi kurtarmak için belirttiyseniz e-posta adresiniz;</li>
+<li>planınız, tarama, ses kaydı ve içe aktarma sayaçları ve varsa Google Play aboneliğinizin durumu.</li>
 </ul>
-<p>Her kullanıcının verileri ayrı bir veritabanında bulunur. Fiş fotoğrafları yalnızca sahibinin erişebileceği bir klasörde saklanır.</p>
-<p>Bağlantı yokken girdiğiniz her şey geçici olarak telefonunuzda saklanır ve bağlantı gelir gelmez sunucuya gönderilir.</p>
+<p>Her kullanıcının verileri ayrı bir veritabanında, fiş fotoğrafları ayrı bir klasördedir. Diğer kullanıcılar bunları açamaz. Uçtan uca şifreleme yoktur: geliştirici sunucuyu yönetir ve verilere teknik olarak erişebilir; bu erişimi yalnızca hizmetin çalışması için veya siz yardım istediğinizde kullanır.</p>
+<p><strong>Ortak gruplar.</strong> Grup üyeleri kullanıcı adınızı, ortak alışveriş listesini ve grupla paylaştığınız alışverişleri görür: açıklama, tutar, tarih, kimin ödediği ve nasıl bölüşüldüğü. Diğer işlemlerinizi ve fiş fotoğraflarınızı görmezler.</p>
+<p><strong>Telefonunuzda.</strong> Uygulama, internetsiz çalışabilmek için verilerinizin bir kopyasını telefonda tutar. Bağlantı yokken girdikleriniz, bağlantı gelince sunucuya gönderilir. Android ayarlarında yedekleme açıksa Google bu kopyayı telefon yedeğinize ekleyebilir.</p>
+<p><strong>Parmak izi, yüz veya telefon PIN’i ile kilit.</strong> Açarsanız kontrolü telefonunuz yapar. Uygulama yalnızca kontrolün geçilip geçilmediğini öğrenir; parmak iziniz, yüzünüz ve PIN’iniz uygulamaya açık değildir ve bize gönderilmez.</p>
+<p><strong>Diğer.</strong> Sunucu, giriş ve kayıt denemelerini sınırlamak için IP adresinizi kullanır; sınır aşılırsa adres sunucu günlüğüne yazılabilir. ZenMoney'den veri aktarırsanız erişim anahtarınız sunucumuz üzerinden ZenMoney'ye iletilir, yalnızca bu aktarım için kullanılır ve saklanmaz.</p>
 <h2>2. Fiş Tanıma ve Üçüncü Taraf Yapay Zeka Servisleri</h2>
-<p>Uygulamanın fişleri ve banka dekontlarını tanıyabilmesi için kamera ve galeri erişimine, mikrofona ise yalnızca sesli giriş kullandığınızda ihtiyacı vardır.</p>
-<p>Tanıma sırasında görüntüler ve sesli notlar bulut tanıma servislerine gönderilir: <strong>Google Gemini</strong> ve kullanılamazsa <strong>OpenRouter</strong> üzerinden yedek modeller. İşlem, iletilen görüntüleri modellerini eğitmek için kullanabilecek bu sağlayıcıların politikalarına tabidir.</p>
-<div class="note"><p>Fişinizin üçüncü taraf servislerine gitmesini istemiyorsanız, işlemi manuel olarak girin — bu durumda tanıma tetiklenmez.</p></div>
+<p>Uygulama kamerayı fiş fotoğrafı çekmek için, yalnızca sizin seçtiğiniz fotoğraf ve dosyaları, mikrofonu ise yalnızca sesli giriş yaptığınızda kullanır.</p>
+<ul>
+<li>Fiş fotoğrafları ve PDF dekontların metni <strong>Google Gemini</strong>'ye, kullanılamazsa <strong>OpenRouter</strong> üzerinden yedek modellere gönderilir.</li>
+<li>Ses kayıtları, kategori adlarınızla birlikte yalnızca Google Gemini'ye gönderilir. Kayıt sunucumuzda saklanmaz.</li>
+<li>Banka ekstreleri yapay zekâ servislerine gönderilmez; onları uygulama ve sunucumuz okur.</li>
+</ul>
+<p>Şu anda bu servislerin ücretsiz planlarını kullanıyoruz. Koşullarına göre sağlayıcılar aldıkları verileri ürünlerini geliştirmek ve modellerini eğitmek için kullanabilir; Google'da bu veriler insanlar tarafından incelenebilir. PDF dekontlarda genellikle isimler ve hesap numaraları bulunur, bu yüzden gizli kalmasını istediğiniz belgeleri göndermeyin.</p>
+<div class="note"><p>Fişinizin veya ses kaydınızın üçüncü taraf servislere gitmesini istemiyorsanız işlemi elle girin. Bu durumda tanıma başlatılmaz.</p></div>
 <h2>3. Hata Raporları</h2>
 <p>Uygulama çökmeleri toplamak için <strong>Sentry</strong> kullanır: hata türü, koddaki konum, uygulama sürümü ve cihaz modeli. Bu, çökmeleri bulup düzeltmek için gereklidir.</p>
-<p>Raporlar tutarlar, işlem adları, fiş fotoğrafları veya IP adresinizi içermez — kişisel veri gönderimi devre dışıdır. Ekran kaydı yapılmaz.</p>
-<h2>4. E-posta</h2>
+<p>Raporlar tutar, fiş fotoğrafı veya IP adresinizi içermez, ekran kaydı yapılmaz. Rapora teknik günlük eklenebilir: hata mesajları ve uygulamanın sunucuya yaptığı son isteklerin adresleri. Böyle bir adreste mağaza veya grup adı geçebilir.</p>
+<h2>4. E-posta ve Ödeme</h2>
 <p>Şifre kurtarma için e-posta belirttiyseniz, kod içeren e-posta <strong>Brevo</strong> servisi aracılığıyla gönderilir. Yalnızca alıcının adresi ve kod metni aktarılır. Uygulama bülten veya pazarlama e-postaları göndermez.</p>
+<p>Desteğe yazarsanız mesajınız geliştiricinin Gmail posta kutusuna ulaşır.</p>
+<p>Premium aboneliği <strong>Google Play</strong> üzerinden ödenir. Kart bilgilerinizi görmeyiz. Sunucu Google'dan satın alma kodunu, planı, bitiş tarihini ve abonelik durumunu alır; Google'a ise kim olduğunuzu göstermeyen rastgele bir hesap numarası iletir.</p>
 <h2>5. Bildirimler</h2>
-<p>Gider ekleme hatırlatıcıları, telefonunuzun işletim sistemi tarafından zamanlayıcı aracılığıyla oluşturulur. Push bildirim sunucuları kullanılmaz.</p>
+<p>Gider ekleme ve planlanan ödeme hatırlatıcılarını telefonunuzun işletim sistemi telefonun kendisinde oluşturur. Push bildirim sunucuları kullanılmaz.</p>
 <h2>6. Uygulamada Olmayanlar</h2>
 <ul>
 <li>reklamlar ve reklam SDK'ları;</li>
 <li>pazarlama takipçileri ve profilleme;</li>
-<li>verilerinizin üçüncü şahıslara aktarılması veya satılması;</li>
+<li>verilerinizin satılması (diğer servislere yalnızca bu sayfada açıklandığı şekilde iletilir);</li>
 <li>kişilere, konuma ve yazışmalara erişim.</li>
 </ul>
 <h2>7. Saklama Süresi</h2>
@@ -45,8 +56,8 @@ title: "Gizlilik Politikası"
 <p>İstediğiniz zaman:</p>
 <ul>
 <li>herhangi bir işlemi görüntüleyebilir ve düzeltebilirsiniz;</li>
-<li>işlem geçmişini uygulama ayarlarından sıfırlayabilirsiniz;</li>
-<li><strong>tüm verilerinizle birlikte hesabınızı silebilirsiniz</strong> ("Hesap" bölümündeki düğme). Silme işlemi anında ve geri alınamaz şekilde gerçekleşir: işlemler, fişler, hesaplar ve hesabın kendisi silinir;</li>
+<li>"Hesap" bölümünden geçmişi temizleyebilir veya işlemleri tek tek silebilirsiniz. Fiş fotoğrafları ve içe aktarılan ekstre satırları hesap silinene kadar sunucuda kalır; daha erken silinmesi için bize yazın;</li>
+<li><strong>hesabınızı</strong> "Hesap" bölümünden silebilirsiniz. İşlemler, fişler, hesaplar ve hesabın kendisi sunucudan hemen ve geri alınamaz şekilde silinir. Ortak gruba eklediğiniz alışverişler grubun diğer üyelerine görünmeye devam eder. Başka nelerin kaldığı <a href="/tr/delete-account">hesap silme sayfasında</a> açıklanır;</li>
 <li>aşağıda belirtilen e-posta yoluyla veri dışa aktarımı veya silme talebinde bulunabilirsiniz — talep 3 iş günü içinde işleme alınır.</li>
 </ul>
 <h2>9. Çocuklar</h2>
@@ -54,7 +65,7 @@ title: "Gizlilik Politikası"
 <h2>10. Değişiklikler</h2>
 <p>Politika güncellenebilir. Yeni sürüm, bu sayfada yayınlandığı anda yürürlüğe girer.</p>
 <h2>11. Bu Web Sitesi</h2>
-<p>clearslip.app web sitesi, ziyaretleri saymak için <strong>Cloudflare Web Analytics</strong> kullanır. Çerez kullanmaz, tek tek ziyaretçileri izlemez ve profil oluşturmaz. Uygulamanın kendisinde analitik yoktur.</p>
+<p>clearslip.app sitesi <strong>GitHub Pages</strong> üzerinde barındırılır, yazı tiplerini <strong>Google Fonts</strong>'tan yükler ve ziyaretleri <strong>Cloudflare Web Analytics</strong> ile sayar. Her site ziyaretinde olduğu gibi bu servisler IP adresinizi alır. Site çerez kullanmaz ve profil oluşturmaz; yalnızca seçtiğiniz dili tarayıcınızda hatırlar. Uygulamanın kendisinde kullanım analitiği yoktur.</p>
 <h2>İletişim</h2>
 <p>Sorular, veri dışa aktarımı ve silme işlemleri: <a href="mailto:support@clearslip.app">support@clearslip.app</a></p>
 <footer>ClearSlip — Kişisel finans takip uygulaması. Beta sürümü.</footer>

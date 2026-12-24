@@ -17,7 +17,7 @@ install_link: "Qanday o'rnatiladi"
 
 hero_title: "Chekni suratga oling. Xarajat o'zi to'ldiriladi."
 hero_sub: "ClearSlip — Android uchun shaxsiy moliya ilovasi. Cheklarni sun'iy intellekt yordamida o'qiydi, bank ko'chirmalarini import qiladi va har bir hisobni o'z valyutasida yuritadi. Reklamasiz."
-hero_note: "Hozircha Google Play'da yo'q. APK'ni shu sahifadan o'rnating."
+hero_note: "Hozircha Google Play'da hamma uchun ochiq emas, yopiq sinovda. APK'ni shu sahifadan o'rnating."
 
 demo_label: "Migros cheki xarajatga aylanmoqda"
 demo_cat: "Oziq-ovqat"
@@ -40,7 +40,7 @@ features:
     text: "Kategoriyaga oylik limit qo'ying va qancha qolganini ko'ring. Muntazam to'lovni to'langan deb belgilang, xarajat o'zi qo'shiladi."
   - icon: chart
     title: "Tushunarli tahlil"
-    text: "Xarajatlarni kategoriya, do'kon va mahsulot bo'yicha ko'ring, shu jumladan mahsulot narxi chekdan chekka qanday o'zgarishini."
+    text: "Hafta va oy uchun kategoriyalar bo‘yicha xarajatlar bepul. Do‘konlar, mahsulotlar va narxning chekdan chekka o‘zgarishi yangi versiyalarda Premium tarkibiga kiradi."
   - icon: cart
     title: "Xaridlar ro'yxati"
     text: "O'tgan cheklaringiz asosidagi taxminiy narxlar bilan xaridlarni rejalashtiring va guruh bilan umumiy ro'yxat yuriting — kim nima olishi ko'rinadi."
@@ -69,13 +69,13 @@ privacy_title: "Ma'lumotlaringiz o'zingizniki"
 privacy_lead: "ClearSlip'ni bir kishi ishlab chiqadi, ilovada reklama yo'q. Ma'lumotlaringiz bilan aynan nima bo'lishi quyida."
 privacy_more: "Maxfiylik siyosatini o'qish"
 privacy:
-  - "Ma'lumotlar ishlab chiquvchining o'z serverida, har bir foydalanuvchi uchun alohida bazada saqlanadi. Reklama va reklama kuzatuvchilari yo'q."
-  - "Chek yoki ovozli eslatmani o'qish uchun surat yoki yozuv Google Gemini'ga yoki OpenRouter orqali zaxira sun'iy intellekt modeliga yuboriladi. Yubormoqchi bo'lmasangiz, xarajatni qo'lda kiriting."
-  - "Nosozlik hisobotlari (Sentry) summalar, operatsiya nomlari va chek suratlarini o'z ichiga olmaydi."
-  - "Hisobingizni barcha ma'lumotlari bilan istalgan vaqtda ilovadan o'chirishingiz mumkin."
+  - "Ma'lumotlar ishlab chiquvchining o'z serverida, har bir foydalanuvchi uchun alohida bazada saqlanadi. Guruh a'zolari faqat guruh bilan bo'lishganingizni ko'radi. Reklama va reklama kuzatuvchilari yo'q."
+  - "Chek suratlari Google Gemini'ga yoki OpenRouter orqali zaxira sun'iy intellekt modeliga, ovozli eslatmalar faqat Google Gemini'ga yuboriladi. Bu xizmatlar olganlaridan modellarini o'qitish uchun foydalanishi mumkin. Yubormoqchi bo'lmasangiz, xarajatni qo'lda kiriting."
+  - "Nosozlik hisobotlari (Sentry) summalar va chek suratlarini o'z ichiga olmaydi. Ularning texnik jurnalida do'kon nomi uchrashi mumkin."
+  - "Hisobingizni istalgan vaqtda ilovadan o'chirishingiz mumkin. Guruh bilan bo'lishgan xaridlaringiz a'zolariga ko'rinib turadi."
 
 install_title: "Qanday o'rnatiladi"
-install_note: "ClearSlip hali Google Play'da yo'q, shuning uchun Android o'rnatishni bir marta tasdiqlashni so'raydi. Yangi versiyalar shu sahifada chiqadi."
+install_note: "ClearSlip hali Google Play'da hamma uchun ochiq emas, shuning uchun Android o'rnatishni bir marta tasdiqlashni so'raydi. Yangi versiyalarni birinchi bo'lib Google Play'dagi sinovchilar oladi."
 install:
   - "APK'ni Android telefoningizga yuklab oling."
   - "Yuklangan faylni oching. Android so'rasa, brauzer yoki fayl menejeriga ilova o'rnatishga ruxsat bering."
@@ -85,7 +85,7 @@ install:
 faq_title: "Savollar"
 faq:
   - q: "ClearSlip bepulmi?"
-    a: "Ha. Reklama ham, obuna ham yo'q. Xizmat bepul qolishi uchun cheklarni aniqlash har bir hisob uchun kuniga 20 ta skaner bilan cheklangan. Yordam bermoqchi bo'lsangiz, quyidagi qo'llab-quvvatlash tugmasidan foydalaning."
+    a: "Asosiy funksiyalar bepul va reklama yo'q: hisoblar, operatsiyalar, byudjetlar va muntazam to'lovlar cheklovsiz. Bepul akkauntda kuniga 5 ta chek skaneri va 10 ta ovozli yozuv, oyiga 1 ta ko'chirma importi va 1 ta o'z umumiy guruhingiz bor. Ro'yxatdan o'tmasdan kuniga 3 ta skaner va 5 ta ovozli yozuv. Yangi akkaunt yaratilgan kunidan boshlab 14 kun Premium oladi: kuniga 50 ta skaner va 100 ta ovozli yozuv, import va guruhlar cheklovsiz. Karta kerak emas, keyin hech narsa yechilmaydi. Yangi versiyalarda bepul tahlil hafta va oy uchun kategoriyalarni ko‘rsatadi; do‘konlar, mahsulotlar, hisobotlar, chorak va yil davrlari Premium tarkibiga kiradi. Google Play orqali Premium obunasi hali sinovda va hozircha hammaga sotilmaydi. Rejalashtirilgan narx oyiga $1.99 yoki yiliga $19.99; Google Play uni o'z valyutangizda ko'rsatadi."
   - q: "iPhone uchun versiya bormi?"
     a: "Hozircha yo'q. ClearSlip hozir faqat Android uchun mavjud."
   - q: "Internetsiz ishlaydimi?"
@@ -95,7 +95,7 @@ faq:
   - q: "Cheklar qanchalik aniq o'qiladi?"
     a: "Aniq cheklar yaxshi o'qiladi, lekin rangi o'chgan yoki g'ijimlangan qog'ozda sun'iy intellekt xato qilishi mumkin. Fonda skanerlangan cheklar tekshirib chiqishingiz uchun «Tekshirish» belgisi bilan belgilanadi."
   - q: "Ma'lumotlarimni qanday o'chiraman?"
-    a: "Ilovada «Hisob» ekranini oching va hisobni o'chirishni tanlang. Operatsiyalar, cheklar va hisoblar darhol o'chiriladi. Ishlab chiquvchiga elektron pochta orqali ham yozishingiz mumkin."
+    a: "Ilovada «Hisob» ekranini oching va hisobni o'chirishni tanlang. Operatsiyalar, cheklar va hisoblar serverdan darhol, zaxira nusxalar 30 kun ichida o'chiriladi. Umumiy guruhga qo'shgan xaridlaringiz a'zolariga ko'rinib turadi. Ishlab chiquvchiga elektron pochta orqali ham yozishingiz mumkin."
 
 changelog_title: "Yangiliklar"
 changelog:

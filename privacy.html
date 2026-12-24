@@ -5,37 +5,48 @@ lang: en
 title: "Privacy Policy"
 ---
 <h1>Privacy Policy</h1>
-<div class="effective-date">Effective date: November 2, 2026</div>
+<div class="effective-date">Effective date: December 24, 2026</div>
 <p>ClearSlip developer respects your privacy. Below is a description of what data the app collects, where it goes, and how to delete it.</p>
 <h2>1. Where Data is Stored</h2>
-<p>ClearSlip operates on a private developer server (self-hosted model). Your data is stored only on this server; no third-party cloud storage is used. Connections to the server pass through <strong>Cloudflare</strong>, which provides encryption in transit and protection against attacks; it does not store your financial data.</p>
+<p>ClearSlip is made by an independent developer, listed on Google Play as <strong>mrcsLabs</strong>. The app works with the developer's own server, and that is where your data is stored. Connections to the server pass through <strong>Cloudflare</strong>, which provides encryption in transit and protection against attacks; it does not store your financial data. If that route does not respond, the app uses a backup connection through <strong>Tailscale</strong>.</p>
 <p><strong>What is stored:</strong></p>
 <ul>
-<li>financial operations: amounts, dates, descriptions, accounts, and categories;</li>
-<li>scanned receipt photos and recognized items;</li>
-<li>bank statements uploaded for import;</li>
+<li>financial operations: amounts, dates, descriptions, accounts, categories, places and people you add;</li>
+<li>scanned receipt photos, PDF transfer receipts and what was recognized in them;</li>
+<li>transactions read from the bank statements you import (the statement file itself is not kept);</li>
 <li>settings: currency, language, budget limits, templates, shopping list;</li>
-<li>username and password hash (the password itself is not stored);</li>
-<li>email address, if provided for access recovery.</li>
+<li>username, password hash and recovery code hash (the password and the code themselves are not stored);</li>
+<li>email address, if provided for access recovery;</li>
+<li>your plan, counters of scans, voice entries and imports, and the status of a Google Play subscription if you have one.</li>
 </ul>
-<p>Each user's data resides in a separate database. Receipt photos are stored in a folder accessible only to the owner.</p>
-<p>Anything you enter without a connection is temporarily kept on your phone and sent to the server as soon as the connection returns.</p>
+<p>Each user's data is in a separate database, and receipt photos are in a separate folder. Other users cannot open them. The data is not end-to-end encrypted: the developer runs the server and can technically access it, and does so only to keep the service working or when you ask for help.</p>
+<p><strong>Shared groups.</strong> Group members see your username, the shared shopping list and the purchases you share with the group: description, amount, date, who paid and how it is split. Your other operations and receipt photos are not visible to them.</p>
+<p><strong>On your phone.</strong> The app keeps a copy of your data on the phone so that it works offline. Anything you enter without a connection is sent to the server when the connection returns. If backup is turned on in your Android settings, Google may include this copy in your phone's backup.</p>
+<p><strong>Fingerprint, face or phone PIN lock.</strong> If you turn it on, the check is done by your phone. The app only learns whether it passed; your fingerprint, face and PIN are not available to it and are not sent to us.</p>
+<p><strong>Other.</strong> The server uses your IP address to limit sign-in and registration attempts; if the limit is exceeded, the address may appear in the server log. If you import data from ZenMoney, your access token passes through our server to ZenMoney, is used only for that transfer and is not stored.</p>
 <h2>2. Receipt Recognition & Third-Party AI Services</h2>
-<p>The app requires camera and gallery access to recognize receipts and bank statements, and microphone access only when you use voice input.</p>
-<p>During recognition, images and voice notes are transmitted to cloud recognition services: <strong>Google Gemini</strong>, and via backup models through <strong>OpenRouter</strong> if unavailable. Processing is governed by these providers' policies, which may use transmitted images to train their models.</p>
-<div class="note"><p>If you do not want your receipt sent to third-party services, enter the transaction manually — recognition will not be triggered.</p></div>
+<p>The app uses the camera to photograph receipts, only the photos and files you choose yourself, and the microphone only when you use voice input.</p>
+<ul>
+<li>Receipt photos and the text of PDF transfer receipts are sent to <strong>Google Gemini</strong> or, if it is unavailable, to backup models through <strong>OpenRouter</strong>.</li>
+<li>Voice recordings are sent to Google Gemini only, together with the names of your categories. The recording is not kept on our server.</li>
+<li>Bank statements are not sent to AI services: the app and our server read them.</li>
+</ul>
+<p>We currently use the free tiers of these services. Under their terms, the providers may use what they receive to improve their products and train models, and at Google it may be reviewed by people. A PDF transfer receipt usually contains names and account numbers, so do not send documents you want to keep private.</p>
+<div class="note"><p>If you do not want to send a receipt or a recording to third-party services, enter the transaction manually. Recognition will not be triggered.</p></div>
 <h2>3. Error Reporting</h2>
 <p>The app uses <strong>Sentry</strong> to collect crash data: error type, code location, app version, and device model. This helps find and fix crashes.</p>
-<p>Reports do not contain amounts, operation names, receipt photos, or your IP address — personal data transmission is disabled. No screen recording is performed.</p>
-<h2>4. Email</h2>
+<p>Reports do not contain amounts, receipt photos or your IP address, and the screen is not recorded. A report may include a technical log: error messages and the addresses of the app's last requests to the server. The name of a shop or a group can appear in such an address.</p>
+<h2>4. Email and Payments</h2>
 <p>If you specified an email for password recovery, the verification code letter is sent via <strong>Brevo</strong>. Only the recipient's address and the code letter text are transmitted. The app sends no newsletters or marketing emails.</p>
+<p>If you write to support, your message arrives in the developer's Gmail mailbox.</p>
+<p>The Premium subscription is paid for through <strong>Google Play</strong>. We do not see your card details. The server receives the purchase token, the plan, its expiry date and status from Google, and passes Google a random account number that does not reveal who you are.</p>
 <h2>5. Notifications</h2>
-<p>Expense entry reminders are created by your phone's operating system via timers. Push notification servers are not used.</p>
+<p>Reminders to enter expenses and reminders about planned payments are created by your phone's operating system on the phone itself. Push notification servers are not used.</p>
 <h2>6. What the App Does Not Have</h2>
 <ul>
 <li>ads and advertising SDKs;</li>
 <li>marketing trackers and profiling;</li>
-<li>transfer or sale of your data to third parties;</li>
+<li>sale of your data (it goes to other services only as described on this page);</li>
 <li>access to contacts, location, or correspondence.</li>
 </ul>
 <h2>7. Retention Period</h2>
@@ -45,8 +56,8 @@ title: "Privacy Policy"
 <p>You can at any time:</p>
 <ul>
 <li>view and correct any operation;</li>
-<li>reset operation history in app settings;</li>
-<li><strong>delete your account with all data</strong> via the "Account" section. Deletion is immediate and irreversible: operations, receipts, accounts, and the account itself are erased;</li>
+<li>clear your history in the "Account" section or delete single operations. Receipt photos and imported statement lines then remain on the server until you delete your account; to erase them earlier, email us;</li>
+<li><strong>delete your account</strong> via the "Account" section. Operations, receipts, accounts and the account itself are erased from the server immediately and irreversibly. Purchases you added to a shared group remain visible to its other members. What else is kept is described on the <a href="/delete-account">account deletion page</a>;</li>
 <li>request data export or deletion via email below — requests are processed within 3 business days.</li>
 </ul>
 <h2>9. Children</h2>
@@ -54,7 +65,7 @@ title: "Privacy Policy"
 <h2>10. Changes</h2>
 <p>The policy may be updated. The new edition takes effect upon publication on this page.</p>
 <h2>11. This Website</h2>
-<p>The clearslip.app website uses <strong>Cloudflare Web Analytics</strong> to count visits. It does not use cookies, does not track individual visitors, and does not build profiles. The app itself contains no analytics.</p>
+<p>The clearslip.app website is hosted on <strong>GitHub Pages</strong>, loads fonts from <strong>Google Fonts</strong> and counts visits with <strong>Cloudflare Web Analytics</strong>. These services receive your IP address, as with any website visit. The site sets no cookies and builds no profiles; it only remembers the language you choose in your browser. The app itself contains no usage analytics.</p>
 <h2>Contacts</h2>
 <p>Questions, data export, and deletion: <a href="mailto:support@clearslip.app">support@clearslip.app</a></p>
 <footer>ClearSlip — Personal finance tracking app. Beta version.</footer>

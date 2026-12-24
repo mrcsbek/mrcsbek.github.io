@@ -17,7 +17,7 @@ install_link: "So installieren"
 
 hero_title: "Kassenbon fotografieren. Die Ausgabe trägt sich selbst ein."
 hero_sub: "ClearSlip ist eine App für persönliche Finanzen auf Android. Sie liest Kassenbons mit KI, importiert Kontoauszüge und führt jedes Konto in seiner eigenen Währung. Ohne Werbung."
-hero_note: "Noch nicht bei Google Play. Installiere die APK von dieser Seite."
+hero_note: "Noch nicht öffentlich bei Google Play, nur im geschlossenen Test. Installiere die APK von dieser Seite."
 
 demo_label: "Ein Kassenbon von Migros wird zur Ausgabe"
 demo_cat: "Lebensmittel"
@@ -40,7 +40,7 @@ features:
     text: "Lege ein Monatslimit pro Kategorie fest und sieh, was noch übrig ist. Markiere eine regelmäßige Zahlung als bezahlt, und die Ausgabe wird eingetragen."
   - icon: chart
     title: "Verständliche Auswertung"
-    text: "Ausgaben nach Kategorie, Geschäft und Produkt, auch wie sich der Preis eines Produkts von Bon zu Bon ändert."
+    text: "Ausgaben nach Kategorie für Woche und Monat sind kostenlos. Geschäfte, Produkte und Preisänderungen von Bon zu Bon gehören in neuen Versionen zu Premium."
   - icon: cart
     title: "Einkaufsliste"
     text: "Plane deine Einkäufe mit geschätzten Preisen aus deinen bisherigen Bons und teile eine Liste mit deiner Gruppe — man sieht, wer was kauft."
@@ -69,13 +69,13 @@ privacy_title: "Deine Daten bleiben deine"
 privacy_lead: "ClearSlip wird von einer Person entwickelt und zeigt keine Werbung. Hier steht genau, was mit deinen Daten passiert."
 privacy_more: "Datenschutzerklärung lesen"
 privacy:
-  - "Die Daten liegen auf dem eigenen Server des Entwicklers, für jeden Nutzer in einer eigenen Datenbank. Keine Werbung und keine Werbe-Tracker."
-  - "Zum Lesen eines Bons oder einer Sprachnotiz wird das Foto oder die Aufnahme an Google Gemini oder über OpenRouter an ein KI-Ersatzmodell gesendet. Wenn du das nicht möchtest, trage die Ausgabe von Hand ein."
-  - "Absturzberichte (Sentry) enthalten keine Beträge, Buchungsnamen oder Fotos von Bons."
-  - "Du kannst dein Konto mit allen Daten jederzeit in der App löschen."
+  - "Die Daten liegen auf dem eigenen Server des Entwicklers, für jeden Nutzer in einer eigenen Datenbank. Gruppenmitglieder sehen nur, was du mit der Gruppe teilst. Keine Werbung und keine Werbe-Tracker."
+  - "Fotos von Bons gehen an Google Gemini oder über OpenRouter an ein KI-Ersatzmodell, Sprachnotizen nur an Google Gemini. Diese Dienste dürfen das Empfangene zum Training ihrer Modelle nutzen. Wenn du das nicht möchtest, trage die Ausgabe von Hand ein."
+  - "Absturzberichte (Sentry) enthalten keine Beträge oder Fotos von Bons. In ihrem technischen Protokoll kann der Name eines Geschäfts vorkommen."
+  - "Du kannst dein Konto jederzeit in der App löschen. Einkäufe, die du mit einer Gruppe geteilt hast, bleiben für deren Mitglieder sichtbar."
 
 install_title: "So installieren"
-install_note: "ClearSlip ist noch nicht bei Google Play, deshalb bittet Android einmal um Bestätigung der Installation. Neue Versionen erscheinen auf dieser Seite."
+install_note: "ClearSlip ist noch nicht öffentlich bei Google Play, deshalb bittet Android einmal um Bestätigung der Installation. Tester bei Google Play erhalten neue Versionen zuerst."
 install:
   - "Lade die APK auf dein Android-Telefon herunter."
   - "Öffne die heruntergeladene Datei. Wenn Android fragt, erlaube deinem Browser oder Dateimanager, Apps zu installieren."
@@ -85,7 +85,7 @@ install:
 faq_title: "Fragen"
 faq:
   - q: "Ist ClearSlip kostenlos?"
-    a: "Ja. Es gibt keine Werbung und keine Abos. Die Bon-Erkennung ist auf 20 Scans pro Tag und Konto begrenzt, damit der Dienst kostenlos bleiben kann. Wenn du helfen möchtest, nutze den Unterstützen-Button unten."
+    a: "Die Hauptfunktionen sind kostenlos und werbefrei: Konten, Buchungen, Budgets und regelmäßige Zahlungen ohne Limit. Ein kostenloses Konto hat 5 Bon-Scans und 10 Spracheingaben pro Tag, 1 Auszugsimport im Monat und 1 eigene gemeinsame Gruppe. Ohne Konto sind es 3 Scans und 5 Spracheingaben pro Tag. Ein neues Konto erhält 14 Tage Premium, gerechnet ab dem Tag der Erstellung: 50 Scans und 100 Spracheingaben pro Tag, Importe und Gruppen ohne Limit. Eine Karte ist nicht nötig, danach wird nichts abgebucht. In neuen Versionen zeigt die kostenlose Auswertung Kategorien für Woche und Monat; Geschäfte, Produkte, Berichte sowie die Zeiträume Quartal und Jahr gehören zu Premium. Das Premium-Abo über Google Play wird noch getestet und ist noch nicht für alle erhältlich. Der geplante Preis ist 1,99 $ im Monat oder 19,99 $ im Jahr; Google Play zeigt ihn in deiner Währung."
   - q: "Gibt es eine iPhone-Version?"
     a: "Noch nicht. ClearSlip gibt es vorerst nur für Android."
   - q: "Funktioniert es ohne Internet?"
@@ -95,7 +95,7 @@ faq:
   - q: "Wie genau ist die Erkennung?"
     a: "Klare Bons werden gut gelesen, auf verblasstem oder zerknittertem Papier kann sich die KI irren. Im Hintergrund gescannte Bons werden mit „Prüfen“ markiert, damit du sie kontrollieren kannst."
   - q: "Wie lösche ich meine Daten?"
-    a: "Öffne in der App den Bildschirm Konto und wähle das Löschen des Kontos. Buchungen, Bons und Konten werden sofort gelöscht. Du kannst dem Entwickler auch eine E-Mail schreiben."
+    a: "Öffne in der App den Bildschirm Konto und wähle das Löschen des Kontos. Buchungen, Bons und Konten werden sofort vom Server gelöscht, Sicherungskopien innerhalb von 30 Tagen. Einkäufe, die du in eine gemeinsame Gruppe eingetragen hast, bleiben für deren Mitglieder sichtbar. Du kannst dem Entwickler auch eine E-Mail schreiben."
 
 changelog_title: "Neuigkeiten"
 changelog:
@@ -138,7 +138,7 @@ footer_support: "Support"
 # ── SEO (search results & link previews) ──
 og_locale: "de_DE"
 seo_title: "KI-Kassenbon-Scanner & Ausgaben-Tracker für Android"
-seo_desc: "Haushaltsbuch für Android: Kassenbons per KI scannen, Konten in mehreren Währungen, Budgets und Import von Kontoauszügen. Ohne Werbung und Tracker. APK kostenlos herunterladen."
+seo_desc: "Haushaltsbuch für Android: Kassenbons per KI scannen, Konten in mehreren Währungen, Budgets und Import von Kontoauszügen. Ohne Werbung. APK kostenlos herunterladen."
 footer_delete: "Konto löschen"
 footer_test: "Tester werden"
 hero_test: "Bald bei Google Play."

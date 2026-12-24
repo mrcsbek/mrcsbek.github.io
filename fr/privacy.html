@@ -5,37 +5,48 @@ lang: fr
 title: "Politique de confidentialité"
 ---
 <h1>Politique de confidentialité</h1>
-<div class="effective-date">En vigueur à partir du : 2 novembre 2026</div>
+<div class="effective-date">En vigueur à partir du : 24 décembre 2026</div>
 <p>Le développeur de ClearSlip respecte votre vie privée. Voici quelles données l’application collecte, où elles vont et comment les supprimer.</p>
 <h2>1. Où sont stockées les données</h2>
-<p>ClearSlip fonctionne sur un serveur privé du développeur (modèle auto-hébergé). Vos données sont stockées uniquement sur ce serveur ; aucun stockage cloud tiers n’est utilisé. Les connexions au serveur passent par <strong>Cloudflare</strong>, qui chiffre le transfert et protège contre les attaques ; il ne stocke pas vos données financières.</p>
+<p>ClearSlip est créé par un développeur indépendant, présent sur Google Play sous le nom <strong>mrcsLabs</strong>. L’application fonctionne avec le propre serveur du développeur, et c’est là que vos données sont stockées. Les connexions au serveur passent par <strong>Cloudflare</strong>, qui chiffre le transfert et protège contre les attaques ; il ne stocke pas vos données financières. Si cette voie ne répond pas, l’application utilise une connexion de secours via <strong>Tailscale</strong>.</p>
 <p><strong>Ce qui est stocké :</strong></p>
 <ul>
-<li>les opérations financières : montants, dates, descriptions, comptes et catégories ;</li>
-<li>les photos de tickets scannés et les articles reconnus ;</li>
-<li>les relevés bancaires téléversés pour l’import ;</li>
+<li>les opérations financières : montants, dates, descriptions, comptes, catégories, ainsi que les lieux et personnes que vous ajoutez ;</li>
+<li>les photos de tickets scannés, les justificatifs de virement en PDF et ce qui y a été reconnu ;</li>
+<li>les opérations lues dans les relevés bancaires que vous importez (le fichier du relevé n’est pas conservé) ;</li>
 <li>les réglages : devise, langue, limites de budget, modèles, liste de courses ;</li>
-<li>le nom d’utilisateur et l’empreinte du mot de passe (le mot de passe lui-même n’est pas stocké) ;</li>
-<li>l’adresse e-mail, si vous l’indiquez pour récupérer l’accès.</li>
+<li>le nom d’utilisateur, l’empreinte du mot de passe et celle du code de récupération (le mot de passe et le code eux-mêmes ne sont pas stockés) ;</li>
+<li>l’adresse e-mail, si vous l’indiquez pour récupérer l’accès ;</li>
+<li>votre formule, les compteurs de scans, de saisies vocales et d’imports, et l’état d’un abonnement Google Play si vous en avez un.</li>
 </ul>
-<p>Les données de chaque utilisateur se trouvent dans une base distincte. Les photos de tickets sont stockées dans un dossier accessible uniquement à leur propriétaire.</p>
-<p>Ce que vous saisissez sans connexion est conservé temporairement sur votre téléphone, puis envoyé au serveur dès le retour de la connexion.</p>
+<p>Les données de chaque utilisateur se trouvent dans une base distincte, et les photos de tickets dans un dossier distinct. Les autres utilisateurs ne peuvent pas les ouvrir. Il n’y a pas de chiffrement de bout en bout : le développeur gère le serveur et peut techniquement accéder aux données ; il ne le fait que pour assurer le fonctionnement du service ou lorsque vous demandez de l’aide.</p>
+<p><strong>Groupes partagés.</strong> Les membres du groupe voient votre nom d’utilisateur, la liste de courses commune et les achats que vous partagez avec le groupe : description, montant, date, qui a payé et comment c’est réparti. Vos autres opérations et vos photos de tickets ne leur sont pas visibles.</p>
+<p><strong>Sur votre téléphone.</strong> L’application garde une copie de vos données sur le téléphone pour fonctionner hors ligne. Ce que vous saisissez sans connexion est envoyé au serveur dès son retour. Si la sauvegarde est activée dans les réglages Android, Google peut inclure cette copie dans la sauvegarde de votre téléphone.</p>
+<p><strong>Verrouillage par empreinte, visage ou code PIN du téléphone.</strong> Si vous l’activez, la vérification est faite par votre téléphone. L’application sait seulement si elle a réussi ; elle n’a pas accès à votre empreinte, à votre visage ni à votre code, et rien de cela ne nous est envoyé.</p>
+<p><strong>Autres.</strong> Le serveur utilise votre adresse IP pour limiter les tentatives de connexion et d’inscription ; en cas de dépassement, l’adresse peut figurer dans le journal du serveur. Si vous importez des données de ZenMoney, votre jeton d’accès passe par notre serveur vers ZenMoney, ne sert qu’à ce transfert et n’est pas conservé.</p>
 <h2>2. Reconnaissance des tickets et services d’IA tiers</h2>
-<p>L’application a besoin de l’appareil photo et de la galerie pour reconnaître les tickets et les relevés, et du microphone uniquement lorsque vous utilisez la saisie vocale.</p>
-<p>Lors de la reconnaissance, les images et les notes vocales sont transmises à des services cloud : <strong>Google Gemini</strong> et, en cas d’indisponibilité, des modèles de secours via <strong>OpenRouter</strong>. Le traitement est régi par les politiques de ces fournisseurs, qui peuvent utiliser les données transmises pour entraîner leurs modèles.</p>
-<div class="note"><p>Si vous ne voulez pas envoyer votre ticket ou votre voix à des services tiers, saisissez l’opération manuellement — la reconnaissance ne sera pas lancée.</p></div>
+<p>L’application utilise l’appareil photo pour photographier les tickets, uniquement les photos et fichiers que vous choisissez vous-même, et le microphone uniquement lorsque vous utilisez la saisie vocale.</p>
+<ul>
+<li>Les photos de tickets et le texte des justificatifs de virement en PDF sont envoyés à <strong>Google Gemini</strong> ou, s’il est indisponible, à des modèles de secours via <strong>OpenRouter</strong>.</li>
+<li>Les enregistrements vocaux sont envoyés uniquement à Google Gemini, avec les noms de vos catégories. L’enregistrement n’est pas conservé sur notre serveur.</li>
+<li>Les relevés bancaires ne sont pas envoyés à des services d’IA : l’application et notre serveur les lisent.</li>
+</ul>
+<p>Nous utilisons actuellement les formules gratuites de ces services. Selon leurs conditions, les fournisseurs peuvent utiliser ce qu’ils reçoivent pour améliorer leurs produits et entraîner des modèles, et chez Google des personnes peuvent l’examiner. Un justificatif de virement contient généralement des noms et des numéros de compte : n’envoyez pas de documents que vous voulez garder confidentiels.</p>
+<div class="note"><p>Si vous ne voulez pas envoyer un ticket ou un enregistrement à des services tiers, saisissez l’opération manuellement. La reconnaissance ne sera pas lancée.</p></div>
 <h2>3. Rapports d’erreurs</h2>
 <p>L’application utilise <strong>Sentry</strong> pour collecter les données de plantage : type d’erreur, emplacement dans le code, version de l’application et modèle de l’appareil. Cela aide à trouver et corriger les plantages.</p>
-<p>Les rapports ne contiennent ni montants, ni noms d’opérations, ni photos de tickets, ni votre adresse IP — la transmission de données personnelles est désactivée. Aucun enregistrement d’écran n’est effectué.</p>
-<h2>4. E-mail</h2>
+<p>Les rapports ne contiennent ni montants, ni photos de tickets, ni votre adresse IP, et l’écran n’est pas enregistré. Un rapport peut inclure un journal technique : messages d’erreur et adresses des dernières requêtes de l’application au serveur. Le nom d’un magasin ou d’un groupe peut apparaître dans une telle adresse.</p>
+<h2>4. E-mail et paiements</h2>
 <p>Si vous avez indiqué un e-mail pour la récupération du mot de passe, le message contenant le code de vérification est envoyé via <strong>Brevo</strong>. Seuls l’adresse du destinataire et le texte du message sont transmis. L’application n’envoie ni lettres d’information ni e-mails marketing.</p>
+<p>Si vous écrivez à l’assistance, votre message arrive dans la boîte Gmail du développeur.</p>
+<p>L’abonnement Premium se paie via <strong>Google Play</strong>. Nous ne voyons pas les données de votre carte. Le serveur reçoit de Google l’identifiant de l’achat, la formule, son échéance et son état, et transmet à Google un numéro de compte aléatoire qui ne révèle pas qui vous êtes.</p>
 <h2>5. Notifications</h2>
-<p>Les rappels de saisie des dépenses sont créés par le système d’exploitation de votre téléphone à l’aide de minuteurs. Aucun serveur de notifications push n’est utilisé.</p>
+<p>Les rappels de saisie des dépenses et de paiements prévus sont créés par le système d’exploitation, sur le téléphone lui-même. Aucun serveur de notifications push n’est utilisé.</p>
 <h2>6. Ce que l’application ne contient pas</h2>
 <ul>
 <li>publicité et SDK publicitaires ;</li>
 <li>traceurs marketing et profilage ;</li>
-<li>transfert ou vente de vos données à des tiers ;</li>
+<li>vente de vos données (elles ne sont transmises à d’autres services que comme décrit sur cette page) ;</li>
 <li>accès aux contacts, à la localisation ou à la correspondance.</li>
 </ul>
 <h2>7. Durée de conservation</h2>
@@ -45,8 +56,8 @@ title: "Politique de confidentialité"
 <p>Vous pouvez à tout moment :</p>
 <ul>
 <li>consulter et corriger n’importe quelle opération ;</li>
-<li>effacer l’historique des opérations dans les réglages ;</li>
-<li><strong>supprimer votre compte avec toutes ses données</strong> dans la section « Compte ». La suppression est immédiate et irréversible : opérations, tickets, comptes et le compte lui-même sont effacés ;</li>
+<li>effacer l’historique dans la section « Compte » ou supprimer des opérations une par une. Les photos de tickets et les lignes de relevés importées restent alors sur le serveur jusqu’à la suppression du compte ; pour les effacer plus tôt, écrivez-nous ;</li>
+<li><strong>supprimer votre compte</strong> dans la section « Compte ». Opérations, tickets, comptes et le compte lui-même sont effacés du serveur immédiatement et de façon irréversible. Les achats que vous avez ajoutés à un groupe partagé restent visibles pour ses autres membres. Ce qui est encore conservé est décrit sur la <a href="/fr/delete-account">page de suppression du compte</a> ;</li>
 <li>demander l’export ou la suppression de vos données par e-mail (adresse ci-dessous) — les demandes sont traitées sous 3 jours ouvrés.</li>
 </ul>
 <h2>9. Enfants</h2>
@@ -54,7 +65,7 @@ title: "Politique de confidentialité"
 <h2>10. Modifications</h2>
 <p>Cette politique peut être mise à jour. La nouvelle version prend effet dès sa publication sur cette page.</p>
 <h2>11. Ce site</h2>
-<p>Le site clearslip.app utilise <strong>Cloudflare Web Analytics</strong> pour compter les visites. Il n’utilise pas de cookies, ne suit pas les visiteurs individuellement et ne crée pas de profils. L’application elle-même ne contient aucune analyse d’audience.</p>
+<p>Le site clearslip.app est hébergé sur <strong>GitHub Pages</strong>, charge des polices depuis <strong>Google Fonts</strong> et compte les visites avec <strong>Cloudflare Web Analytics</strong>. Ces services reçoivent votre adresse IP, comme lors de toute visite d’un site. Le site ne dépose pas de cookies et ne crée pas de profils ; il retient seulement dans votre navigateur la langue choisie. L’application elle-même ne contient aucune analyse d’utilisation.</p>
 <h2>Contact</h2>
 <p>Questions, export et suppression des données : <a href="mailto:support@clearslip.app">support@clearslip.app</a></p>
 <footer>ClearSlip — application de suivi des finances personnelles. Version bêta.</footer>

@@ -17,7 +17,7 @@ install_link: "Nasıl kurulur"
 
 hero_title: "Fişin fotoğrafını çekin. Harcama kendiliğinden dolsun."
 hero_sub: "ClearSlip, Android için kişisel finans uygulamasıdır. Fişleri yapay zekâ ile okur, banka ekstrelerini içe aktarır ve her hesabı kendi para biriminde tutar. Reklam yok."
-hero_note: "Henüz Google Play'de değil. APK'yı bu sayfadan kurun."
+hero_note: "Henüz Google Play'de herkese açık değil, kapalı testte. APK'yı bu sayfadan kurun."
 
 demo_label: "Migros fişi bir harcamaya dönüşüyor"
 demo_cat: "Market"
@@ -40,7 +40,7 @@ features:
     text: "Bir kategoriye aylık limit koyun ve ne kadar kaldığını görün. Düzenli ödemeyi ödendi olarak işaretleyin, harcama kendiliğinden eklensin."
   - icon: chart
     title: "Anlaşılır analiz"
-    text: "Harcamaları kategoriye, mağazaya ve ürüne göre görün; bir ürünün fiyatının fişten fişe nasıl değiştiğini de."
+    text: "Haftalık ve aylık kategori harcamaları ücretsizdir. Mağazalar, ürünler ve fişten fişe fiyat değişimi yeni sürümlerde Premium’a dahildir."
   - icon: cart
     title: "Alışveriş listesi"
     text: "Geçmiş fişlerinize göre yaklaşık fiyatlarla alışverişinizi planlayın ve grubunuzla ortak liste tutun — kimin ne alacağı görünür."
@@ -69,13 +69,13 @@ privacy_title: "Verileriniz sizde kalır"
 privacy_lead: "ClearSlip'i tek bir kişi geliştiriyor ve uygulamada reklam yok. Verilerinize tam olarak ne olduğu aşağıda."
 privacy_more: "Gizlilik politikasını okuyun"
 privacy:
-  - "Veriler geliştiricinin kendi sunucusunda, her kullanıcı için ayrı bir veritabanında tutulur. Reklam ve reklam takipçisi yok."
-  - "Bir fişi veya sesli notu okumak için fotoğraf ya da kayıt Google Gemini'ye veya OpenRouter üzerinden yedek bir yapay zekâ modeline gönderilir. Göndermek istemezseniz harcamayı elle girin."
-  - "Hata raporları (Sentry) tutar, işlem adı veya fiş fotoğrafı içermez."
-  - "Hesabınızı tüm verileriyle birlikte istediğiniz zaman uygulamadan silebilirsiniz."
+  - "Veriler geliştiricinin kendi sunucusunda, her kullanıcı için ayrı bir veritabanında tutulur. Grup üyeleri yalnızca grupla paylaştıklarınızı görür. Reklam ve reklam takipçisi yok."
+  - "Fiş fotoğrafları Google Gemini'ye veya OpenRouter üzerinden yedek bir yapay zekâ modeline, sesli notlar yalnızca Google Gemini'ye gönderilir. Bu servisler aldıklarını modellerini eğitmek için kullanabilir. Göndermek istemezseniz harcamayı elle girin."
+  - "Hata raporları (Sentry) tutar veya fiş fotoğrafı içermez. Teknik günlüklerinde mağaza adı geçebilir."
+  - "Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz. Grupla paylaştığınız alışverişler üyelerine görünmeye devam eder."
 
 install_title: "Nasıl kurulur"
-install_note: "ClearSlip henüz Google Play'de değil, bu yüzden Android kurulumu bir kez onaylamanızı ister. Yeni sürümler bu sayfada yayınlanır."
+install_note: "ClearSlip henüz Google Play'de herkese açık değil, bu yüzden Android kurulumu bir kez onaylamanızı ister. Yeni sürümler önce Google Play'deki test kullanıcılarına gelir."
 install:
   - "APK'yı Android telefonunuza indirin."
   - "İndirilen dosyayı açın. Android sorarsa tarayıcınıza veya dosya yöneticinize uygulama yükleme izni verin."
@@ -85,7 +85,7 @@ install:
 faq_title: "Sorular"
 faq:
   - q: "ClearSlip ücretsiz mi?"
-    a: "Evet. Reklam ve abonelik yok. Hizmetin ücretsiz kalabilmesi için fiş tanıma hesap başına günde 20 taramayla sınırlıdır. Destek olmak isterseniz aşağıdaki destek düğmesini kullanın."
+    a: "Temel özellikler ücretsiz ve reklam yok: hesaplar, işlemler, bütçeler ve düzenli ödemeler sınırsız. Ücretsiz hesapta günde 5 fiş tarama ve 10 ses kaydı, ayda 1 ekstre içe aktarma ve 1 kendi ortak grubunuz var. Hesapsız kullanımda günde 3 tarama ve 5 ses kaydı. Yeni hesap, oluşturulduğu günden itibaren 14 gün Premium alır: günde 50 tarama ve 100 ses kaydı, içe aktarma ve gruplar sınırsız. Kart gerekmez, sonrasında ücret alınmaz. Yeni sürümlerde ücretsiz analiz, hafta ve ay için kategorileri gösterir; mağazalar, ürünler, raporlar, çeyrek ve yıl dönemleri Premium’a dahildir. Google Play üzerinden Premium aboneliği hâlâ test ediliyor ve henüz herkese satılmıyor. Planlanan fiyat ayda 1,99 $ veya yılda 19,99 $; Google Play fiyatı kendi para biriminizde gösterir."
   - q: "iPhone sürümü var mı?"
     a: "Henüz yok. ClearSlip şimdilik yalnızca Android için."
   - q: "İnternetsiz çalışır mı?"
@@ -95,7 +95,7 @@ faq:
   - q: "Fiş tanıma ne kadar doğru?"
     a: "Net fişler iyi okunur, ama solmuş ya da buruşmuş kâğıtta yapay zekâ yanılabilir. Arka planda taranan fişler kontrol edebilmeniz için “Kontrol et” ile işaretlenir."
   - q: "Verilerimi nasıl silerim?"
-    a: "Uygulamada Hesap ekranını açın ve hesabı silmeyi seçin. İşlemler, fişler ve hesaplar hemen silinir. Geliştiriciye e-postayla da yazabilirsiniz."
+    a: "Uygulamada Hesap ekranını açın ve hesabı silmeyi seçin. İşlemler, fişler ve hesaplar sunucudan hemen, yedek kopyalar 30 gün içinde silinir. Ortak gruba eklediğiniz alışverişler üyelerine görünmeye devam eder. Geliştiriciye e-postayla da yazabilirsiniz."
 
 changelog_title: "Yenilikler"
 changelog:
@@ -138,7 +138,7 @@ footer_support: "Destek"
 # ── SEO (search results & link previews) ──
 og_locale: "tr_TR"
 seo_title: "Yapay Zekâ ile Fiş Tarama ve Harcama Takibi (Android)"
-seo_desc: "Android için harcama takip uygulaması: yapay zekâ ile fiş tarama, çoklu döviz hesapları, bütçeler ve banka ekstresi içe aktarma. Reklamsız, takipçisiz. APK'yı ücretsiz indirin."
+seo_desc: "Android için harcama takip uygulaması: yapay zekâ ile fiş tarama, çoklu döviz hesapları, bütçeler ve banka ekstresi içe aktarma. Reklamsız. APK'yı ücretsiz indirin."
 footer_delete: "Hesabı silme"
 footer_test: "Test kullanıcısı ol"
 hero_test: "Yakında Google Play’de."

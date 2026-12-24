@@ -5,37 +5,48 @@ lang: uz
 title: "Maxfiylik siyosati"
 ---
 <h1>Maxfiylik siyosati</h1>
-<div class="effective-date">Kuchga kirish sanasi: 2026-yil 2-noyabr</div>
+<div class="effective-date">Kuchga kirish sanasi: 2026-yil 24-dekabr</div>
 <p>ClearSlip ilovasi ishlab chiqaruvchisi sizning maxfiyligingizni hurmat qiladi. Quyida ilova qanday ma'lumotlarni to'plashi, ular qayerga borishi va ularni qanday o'chirish mumkinligi tasvirlangan.</p>
 <h2>1. Ma'lumotlar qayerda saqlanadi</h2>
-<p>ClearSlip ishlab chiqaruvchining xususiy serverida (self-hosted model) ishlaydi. Ma'lumotlaringiz faqat shu serverda saqlanadi, uchinchi tomon bulutli xotiralaridan foydalanilmaydi. Serverga ulanishlar <strong>Cloudflare</strong> orqali o'tadi: u uzatishni shifrlaydi va hujumlardan himoya qiladi, lekin moliyaviy ma'lumotlaringizni saqlamaydi.</p>
+<p>ClearSlip'ni mustaqil ishlab chiquvchi yaratadi, Google Play'da u <strong>mrcsLabs</strong> nomi bilan ko'rsatilgan. Ilova ishlab chiquvchining o'z serveri bilan ishlaydi va ma'lumotlaringiz shu serverda saqlanadi. Serverga ulanishlar <strong>Cloudflare</strong> orqali o'tadi: u uzatishni shifrlaydi va hujumlardan himoya qiladi, lekin moliyaviy ma'lumotlaringizni saqlamaydi. Bu yo'l javob bermasa, ilova <strong>Tailscale</strong> orqali zaxira ulanishdan foydalanadi.</p>
 <p><strong>Nima saqlanadi:</strong></p>
 <ul>
-<li>moliyaviy amallar: summalar, sanalar, tavsiflar, hisoblar va kategoriyalar;</li>
-<li>skanerlangan chek fotosuratlari va ulardan aniqlangan pozitsiyalar;</li>
-<li>import qilish uchun yuklagan bank ko'chirmalari;</li>
-<li>sozlamalar: valyuta, til, byudjet limitlari, namunalar, xaridlar ro'yxati;</li>
-<li>foydalanuvchi nomi va parol xeshi (parolning o'zi saqlanmaydi);</li>
-<li>kirishni tiklash uchun ko'rsatgan bo'lsangiz, elektron pochta manzili.</li>
+<li>moliyaviy amallar: summalar, sanalar, tavsiflar, hisoblar, kategoriyalar, siz qo'shgan joylar va odamlar;</li>
+<li>skanerlangan chek suratlari, PDF o'tkazma kvitansiyalari va ulardan aniqlangan ma'lumotlar;</li>
+<li>siz import qilgan bank ko'chirmalaridagi amallar (ko'chirma faylining o'zi saqlanmaydi);</li>
+<li>sozlamalar: valyuta, til, byudjet limitlari, shablonlar, xaridlar ro'yxati;</li>
+<li>foydalanuvchi nomi, parol xeshi va tiklash kodi xeshi (parol va kodning o'zi saqlanmaydi);</li>
+<li>kirishni tiklash uchun ko'rsatgan bo'lsangiz, elektron pochta manzili;</li>
+<li>tarifingiz, skanerlar, ovozli yozuvlar va importlar hisoblagichlari hamda Google Play obunasi bo'lsa, uning holati.</li>
 </ul>
-<p>Har bir foydalanuvchining ma'lumotlari alohida ma'lumotlar bazasida saqlanadi. Chek fotosuratlari faqat egasiga ruxsat etilgan papkada saqlanadi.</p>
-<p>Aloqasiz kiritgan hamma narsangiz vaqtincha telefoningizda saqlanadi va aloqa paydo bo'lishi bilan serverga yuboriladi.</p>
+<p>Har bir foydalanuvchining ma'lumotlari alohida bazada, chek suratlari alohida papkada turadi. Boshqa foydalanuvchilar ularni ocha olmaydi. Boshdan-oxir shifrlash yo'q: ishlab chiquvchi serverni boshqaradi va texnik jihatdan ma'lumotlarga kira oladi. Bundan faqat xizmat ishlashi uchun yoki siz yordam so'raganingizda foydalanadi.</p>
+<p><strong>Umumiy guruhlar.</strong> Guruh a'zolari foydalanuvchi nomingizni, umumiy xaridlar ro'yxatini va guruh bilan bo'lishgan xaridlaringizni ko'radi: tavsif, summa, sana, kim to'lagani va qanday bo'lingani. Boshqa amallaringiz va chek suratlari ularga ko'rinmaydi.</p>
+<p><strong>Telefoningizda.</strong> Ilova internetsiz ishlashi uchun ma'lumotlaringiz nusxasini telefonda saqlaydi. Aloqasiz kiritganlaringiz aloqa paydo bo'lganda serverga yuboriladi. Android sozlamalarida zaxiralash yoqilgan bo'lsa, Google bu nusxani telefoningiz zaxirasiga qo'shishi mumkin.</p>
+<p><strong>Barmoq izi, yuz yoki telefon PIN-kodi bilan qulflash.</strong> Uni yoqsangiz, tekshiruvni telefonning o‘zi bajaradi. Ilova faqat tekshiruv o‘tgan-o‘tmaganini biladi: barmoq izi, yuz va PIN-kod unga ochiq emas va bizga yuborilmaydi.</p>
+<p><strong>Boshqa.</strong> Server kirish va ro'yxatdan o'tish urinishlarini cheklash uchun IP-manzilingizdan foydalanadi; limit oshsa, manzil server jurnaliga tushishi mumkin. ZenMoney'dan ma'lumot ko'chirsangiz, kirish tokeni serverimiz orqali ZenMoney'ga uzatiladi, faqat shu ko'chirish uchun ishlatiladi va saqlanmaydi.</p>
 <h2>2. Cheklarni aniqlash va uchinchi tomon sun'iy intellekt xizmatlari</h2>
-<p>Cheklar va bank kvitansiyalarini aniqlash uchun ilovaga kamera va galereyaga kirish huquqi kerak, mikrofonga esa faqat ovozli kiritishdan foydalanganingizda.</p>
-<p>Aniqlash vaqtida tasvirlar va ovozli eslatmalar bulutli aniqlash xizmatlariga uzatiladi: <strong>Google Gemini</strong>, mavjud bo'lmaganda <strong>OpenRouter</strong> orqali zaxira modellar. Qayta ishlash ushbu provayderlarning siyosatlari bilan tartibga solinadi, ular uzatilgan tasvirlardan o'z modellarini o'qitish uchun foydalanishi mumkin.</p>
-<div class="note"><p>Agar chekingiz uchinchi tomon xizmatlariga tushishini xohlamasangiz, amalni qo'lda kiriting — bunda tanib olish ishga tushmaydi.</p></div>
+<p>Ilova kameradan chekni suratga olish uchun, faqat o'zingiz tanlagan surat va fayllardan, mikrofondan esa faqat ovozli kiritish vaqtida foydalanadi.</p>
+<ul>
+<li>Chek suratlari va PDF o'tkazma kvitansiyalari matni <strong>Google Gemini</strong>'ga, u mavjud bo'lmasa, <strong>OpenRouter</strong> orqali zaxira modellarga yuboriladi.</li>
+<li>Ovozli yozuvlar kategoriyalaringiz nomlari bilan birga faqat Google Gemini'ga yuboriladi. Yozuv serverimizda saqlanmaydi.</li>
+<li>Bank ko'chirmalari sun'iy intellekt xizmatlariga yuborilmaydi: ularni ilova va serverimiz o'qiydi.</li>
+</ul>
+<p>Hozir biz bu xizmatlarning bepul tariflaridan foydalanamiz. Shartlariga ko'ra, provayderlar olgan ma'lumotlaridan mahsulotlarini yaxshilash va modellarini o'qitish uchun foydalanishi mumkin, Google'da esa ularni odamlar ko'rib chiqishi mumkin. PDF o'tkazma kvitansiyasida odatda ismlar va hisob raqamlari bo'ladi, shuning uchun sir saqlamoqchi bo'lgan hujjatlaringizni yubormang.</p>
+<div class="note"><p>Chek yoki ovozli yozuv uchinchi tomon xizmatlariga borishini xohlamasangiz, amalni qo'lda kiriting. Bunda aniqlash ishga tushmaydi.</p></div>
 <h2>3. Xatolar haqida hisobotlar</h2>
 <p>Ilova nosozliklar haqida ma'lumot yig'ish uchun <strong>Sentry</strong>'dan foydalanadi: xato turi, kodDagi joylashuvi, ilova versiyasi va qurilma modeli. Bu xatoliklarni topish va bartaraf etish uchun kerak.</p>
-<p>Hisobotlarda summalar, amallar nomlari, chek fotosuratlari va IP-manzilingiz bo'lmaydi — shaxsiy ma'lumotlarni yuborish o'chirilgan. Ekran yozib olinmaydi.</p>
-<h2>4. Elektron pochta</h2>
+<p>Hisobotlarda summalar, chek suratlari va IP-manzilingiz bo'lmaydi, ekran yozib olinmaydi. Hisobotga texnik jurnal tushishi mumkin: xato matnlari va ilovaning serverga oxirgi so'rovlari manzillari. Bunday manzilda do'kon yoki guruh nomi uchrashi mumkin.</p>
+<h2>4. Elektron pochta va to'lov</h2>
 <p>Parolni tiklash uchun pochta ko'rsatgan bo'lsangiz, kod bilan xat <strong>Brevo</strong> xizmati orqali yuboriladi. Unga faqat qabul qiluvchining manzili va kodli xat matni uzatiladi. Ilova reklama va marketing xatlarini yubormaydi.</p>
+<p>Yordam xizmatiga yozsangiz, xatingiz ishlab chiquvchining Gmail pochta qutisiga keladi.</p>
+<p>Premium obunasi <strong>Google Play</strong> orqali to'lanadi. Kartangiz ma'lumotlarini biz ko'rmaymiz. Server Google'dan xarid raqami, tanlangan reja, muddat va obuna holatini oladi, Google'ga esa kimligingizni bildirmaydigan tasodifiy hisob raqamini uzatadi.</p>
 <h2>5. Bildirishnomalar</h2>
-<p>Xarajatlarni kiritish haqidagi eslatmalar telefoningiz operatsion tizimi tomonidan taymer bo'yicha yaratiladi. Push-xabarnoma serverlaridan foydalanilmaydi.</p>
+<p>Xarajatlarni kiritish va rejalashtirilgan to‘lovlar haqidagi eslatmalarni operatsion tizim telefonning o‘zida yaratadi. Push-xabarnoma serverlaridan foydalanilmaydi.</p>
 <h2>6. Ilovada nimalar yo'q</h2>
 <ul>
 <li>reklama va reklama SDK'lari;</li>
 <li>marketing trekerlari va profillash;</li>
-<li>ma'lumotlaringizni uchinchi shaxslarga berish yoki sotish;</li>
+<li>ma'lumotlaringizni sotish (boshqa xizmatlarga faqat shu sahifada yozilganidek uzatiladi);</li>
 <li>kontaktlar, joylashuv va yozishmalarga kirish.</li>
 </ul>
 <h2>7. Saqlash muddati</h2>
@@ -45,8 +56,8 @@ title: "Maxfiylik siyosati"
 <p>Istalgan vaqtda quyidagilarni amalga oshirishingiz mumkin:</p>
 <ul>
 <li>istalgan amalni ko'rish va to'g'rilash;</li>
-<li>amal tarixini noldan boshlash — ilova sozlamalarida;</li>
-<li><strong>barcha ma'lumotlar bilan birga hisobni o'chirish</strong> — "Hisob" bo'limidagi tugma. O'chirish darhol va qaytarib bo'lmaydigan tarzda sodir bo'ladi: amallar, cheklar, hisoblar va yozuvning o'zi o'chib ketadi;</li>
+<li>"Hisob" bo'limida tarixni tozalash yoki alohida amallarni o'chirish. Bunda chek suratlari va import qilingan ko'chirma qatorlari hisob o'chirilguncha serverda qoladi; ularni ertaroq o'chirish uchun bizga yozing;</li>
+<li>"Hisob" bo'limi orqali <strong>hisobni o'chirish</strong>. Amallar, cheklar, hisoblar va akkauntning o'zi serverdan darhol va qaytarib bo'lmaydigan tarzda o'chiriladi. Umumiy guruhga qo'shgan xaridlaringiz uning boshqa a'zolariga ko'rinib turadi. Yana nimalar qolishi <a href="/uz/delete-account">hisobni o'chirish sahifasida</a> yozilgan;</li>
 <li>ma'lumotlarni chiqarib olish yoki quyida ko'rsatilgan pochta orqali o'chirishni so'rash — so'rov 3 ish kuni ichida bajariladi.</li>
 </ul>
 <h2>9. Bolalar</h2>
@@ -54,7 +65,7 @@ title: "Maxfiylik siyosati"
 <h2>10. O'zgartirishlar</h2>
 <p>Siyosat yangilanishi mumkin. Yangi tahrir ushbu sahifada e'lon qilingan paytdan boshlab kuchga kiradi.</p>
 <h2>11. Ushbu sayt</h2>
-<p>clearslip.app sayti tashriflarni hisoblash uchun <strong>Cloudflare Web Analytics</strong> xizmatidan foydalanadi. U cookie fayllarini ishlatmaydi, alohida tashrifchilarni kuzatmaydi va profil tuzmaydi. Ilovaning o'zida analitika yo'q.</p>
+<p>clearslip.app sayti <strong>GitHub Pages</strong>'da joylashgan, shriftlarni <strong>Google Fonts</strong>'dan yuklaydi va tashriflarni <strong>Cloudflare Web Analytics</strong> orqali hisoblaydi. Har qanday saytga kirgandagi kabi, bu xizmatlar IP-manzilingizni oladi. Sayt cookie fayllarini ishlatmaydi va profil tuzmaydi, faqat tanlagan tilingizni brauzerda eslab qoladi. Ilovaning o'zida foydalanish analitikasi yo'q.</p>
 <h2>Aloqa</h2>
 <p>Savollar, ma'lumotlarni chiqarib olish va o'chirish: <a href="mailto:support@clearslip.app">support@clearslip.app</a></p>
 <footer>ClearSlip — Shaxsiy moliya hisobi ilovasi. Beta-versiya.</footer>
