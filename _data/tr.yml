@@ -7,8 +7,8 @@ nav_how: "Nasıl çalışır"
 nav_privacy: "Gizlilik"
 nav_faq: "Sorular"
 
-version: "1.3.1"
-version_note: "Android için sürüm 1.3.1, ücretsiz"
+version: "1.5.0"
+version_note: "Android için sürüm 1.5.0, ücretsiz"
 dl_text: "APK'yı indir"
 dl_short: "İndir"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -16,7 +16,7 @@ back_home: "Ana sayfa"
 install_link: "Nasıl kurulur"
 
 hero_title: "Fişin fotoğrafını çekin. Harcama kendiliğinden dolsun."
-hero_sub: "ClearSlip, Android için kişisel finans uygulamasıdır. Fişleri yapay zekâ ile okur, banka ekstrelerini içe aktarır ve her hesabı kendi para biriminde tutar. Reklam yok."
+hero_sub: "ClearSlip, Android için kişisel finans uygulamasıdır. Fişleri doğrudan telefonda okur, banka ekstrelerini içe aktarır ve her hesabı kendi para biriminde tutar. Reklam yok."
 hero_note: "Henüz Google Play'de herkese açık değil, kapalı testte. APK'yı bu sayfadan kurun."
 
 demo_label: "Migros fişi bir harcamaya dönüşüyor"
@@ -28,7 +28,7 @@ features_lead: "ClearSlip bütçe tutmayı elle yazmaktan kurtarır. Kayıtları
 features:
   - icon: receipt
     title: "Fiş tarama"
-    text: "Tutar, tarih, mağaza, ürünler ve kategori fotoğraftan doldurulur. Başka para birimindeki fiş, hesabın para birimine çevrilir."
+    text: "Tutar, tarih, mağaza, ürünler ve kategori fotoğraftan doldurulur. Başka para birimindeki fiş, hesabın para birimine çevrilir. Android 9 ve üzerinde Türkçe, Rusça ve Özbekçe fişleri telefonun kendisi okur. Emin olamazsa fotoğrafın yapay zekâya gönderilip gönderilmeyeceğine siz karar verirsiniz."
   - icon: bank
     title: "Ekstre içe aktarma"
     text: "Ziraat Bankası veya VakıfBank ekstresini (Excel ya da PDF) yükleyin; her satır fişlerinizle eşleşir, banka masrafları işlemlere eklenir. Her bankanın PDF dekontları da okunur."
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip'i tek bir kişi geliştiriyor ve uygulamada reklam yok.
 privacy_more: "Gizlilik politikasını okuyun"
 privacy:
   - "Veriler geliştiricinin kendi sunucusunda, her kullanıcı için ayrı bir veritabanında tutulur. Grup üyeleri yalnızca grupla paylaştıklarınızı görür. Reklam ve reklam takipçisi yok."
-  - "Fiş fotoğrafları Google Gemini'ye veya OpenRouter üzerinden yedek bir yapay zekâ modeline, sesli notlar yalnızca Google Gemini'ye gönderilir. Bu servisler aldıklarını modellerini eğitmek için kullanabilir. Göndermek istemezseniz harcamayı elle girin."
+  - "1.5 sürümünden itibaren fişi önce telefon okur; fotoğraf dış yapay zekâ servisine yalnızca siz izin verirseniz gider. Eski sürümlerde taranan fişler her zaman yapay zekâya gönderilir; Android 9'dan eski telefonlarda fişleri yalnızca yapay zekâ okuyabilir. Bu servis Google Gemini veya OpenRouter üzerinden yedek bir modeldir; sesli notları ve PDF dekontları da yapay zekâ okur, sesli notları yalnızca Google Gemini. Bu servisler aldıklarını modellerini eğitmek için kullanabilir."
   - "Hata raporları (Sentry) tutar veya fiş fotoğrafı içermez. Teknik günlüklerinde mağaza adı geçebilir."
   - "Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz. Grupla paylaştığınız alışverişler üyelerine görünmeye devam eder."
 
@@ -85,20 +85,22 @@ install:
 faq_title: "Sorular"
 faq:
   - q: "ClearSlip ücretsiz mi?"
-    a: "Temel özellikler ücretsiz ve reklam yok: hesaplar, işlemler, bütçeler ve düzenli ödemeler sınırsız. Ücretsiz hesapta günde 5 fiş tarama ve 10 ses kaydı, ayda 1 ekstre içe aktarma ve 1 kendi ortak grubunuz var. Hesapsız kullanımda günde 3 tarama ve 5 ses kaydı. Yeni hesap, oluşturulduğu günden itibaren 14 gün Premium alır: günde 50 tarama ve 100 ses kaydı, içe aktarma ve gruplar sınırsız. Kart gerekmez, sonrasında ücret alınmaz. Yeni sürümlerde ücretsiz analiz, hafta ve ay için kategorileri gösterir; mağazalar, ürünler, raporlar, çeyrek ve yıl dönemleri Premium’a dahildir. Google Play üzerinden Premium aboneliği hâlâ test ediliyor ve henüz herkese satılmıyor. Planlanan fiyat ayda 1,99 $ veya yılda 19,99 $; Google Play fiyatı kendi para biriminizde gösterir."
+    a: "Temel özellikler ücretsiz ve reklam yok: hesaplar, işlemler, bütçeler ve düzenli ödemeler sınırsız. Ücretsiz hesapta günde 5 fiş tarama ve 10 ses kaydı, ayda 1 ekstre içe aktarma ve 1 kendi ortak grubunuz var. Hesapsız kullanımda günde 3 tarama ve 5 ses kaydı. Yeni hesap, oluşturulduğu günden itibaren 14 gün Premium alır: günde 50 tarama ve 100 ses kaydı, içe aktarma ve gruplar sınırsız. Kart gerekmez, sonrasında ücret alınmaz. Yeni sürümlerde ücretsiz analiz, hafta ve ay için kategorileri gösterir; mağazalar, ürünler, raporlar, çeyrek ve yıl dönemleri Premium’a dahildir. Google Play üzerinden Premium aboneliği hâlâ test ediliyor ve henüz herkese satılmıyor. Planlanan fiyat ayda 1,99 $ veya yılda 19,99 $; Google Play fiyatı kendi para biriminizde gösterir. 1.5 sürümünde telefonun kendi okuduğu fişler günlük tarama hakkından düşmez."
   - q: "iPhone sürümü var mı?"
     a: "Henüz yok. ClearSlip şimdilik yalnızca Android için."
   - q: "İnternetsiz çalışır mı?"
-    a: "Evet. Hesaplar ve işlemler telefondan açılır; çevrimdışıyken eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey saklanır ve bağlantı gelince gönderilir. Fiş tarama ve ekstre aktarma için internet gerekir."
+    a: "Evet. Hesaplar ve işlemler telefondan açılır; çevrimdışıyken eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey saklanır ve bağlantı gelince gönderilir. 1.5 sürümünde telefonun kendi okuduğu fişler de internetsiz çalışır. Yapay zekâ ile tanıma ve ekstre aktarma için internet gerekir."
   - q: "Hangi bankalar destekleniyor?"
     a: "Tam ekstre aktarma Ziraat Bankası ve VakıfBank ile çalışır; diğer bankaların PDF ekstreleri tablo içeriyorsa okunur. PDF dekontları yapay zekâ okur, her bankadaki hesabı elle de tutabilirsiniz."
   - q: "Fiş tanıma ne kadar doğru?"
-    a: "Net fişler iyi okunur, ama solmuş ya da buruşmuş kâğıtta yapay zekâ yanılabilir. Arka planda taranan fişler kontrol edebilmeniz için “Kontrol et” ile işaretlenir."
+    a: "Net fişler iyi okunur, ama solmuş ya da buruşmuş kâğıtta hata olabilir; kaydetmeden önce sonucu kontrol edin. 1.5 sürümünde fişi önce telefon okur; emin olamazsa uygulama fotoğrafı yapay zekâya göndermeyi mi yoksa elle düzeltmeyi mi istediğinizi sorar. Rusça ve Özbekçe fişler şimdilik Türkçe fişlerden daha az denendi."
   - q: "Verilerimi nasıl silerim?"
     a: "Uygulamada Hesap ekranını açın ve hesabı silmeyi seçin. İşlemler, fişler ve hesaplar sunucudan hemen, yedek kopyalar 30 gün içinde silinir. Ortak gruba eklediğiniz alışverişler üyelerine görünmeye devam eder. Geliştiriciye e-postayla da yazabilirsiniz."
 
 changelog_title: "Yenilikler"
 changelog:
+  - date: "1.5.0, Aralık 2026"
+    text: "Android 9 ve üzerinde Türkçe, Rusça ve Özbekçe fişleri artık telefonun kendisi okuyor. Emin olamazsa uygulama fotoğrafı yapay zekâya göndermeyi mi yoksa elle düzeltmeyi mi istediğinizi soruyor; ayarlarda “her zaman” veya “hiçbir zaman” seçilebilir. Alışveriş listesi Planlar'a taşındı, ortak harcamaları ve şablonları bulmak kolaylaştı. Harcama eklerken uygulama geçmişinize göre kategori ve hesap öneriyor. Aynı kişiyle farklı para birimlerindeki borçlar artık birbirinden düşülüyor. Uygulamayı parmak iziyle veya telefonun PIN koduyla kilitleyebilir, planlanan ödemeler için hatırlatma açabilirsiniz. Premium plan eklendi."
   - date: "1.3.1, Kasım 2026"
     text: "ClearSlip’i hesap olmadan kullanın, hesabınızı daha sonra Ayarlar’dan kaydedin. İlk açılışta ana para biriminizi seçin; UZS, TRY ve USD para birimi listesinde her zaman en üstte, Özbek somu da artık doğru adıyla görünüyor. Daha anlaşılır dil listesi, Ayarlar → Nasıl kullanılır bölümünde yeni ipuçları, daha küçük ve hızlı uygulama. Planlar’daki düzenli ödemeler daha düzenli görünüyor, PDF düğmesi dosya seçiciyi artık iki kez açmıyor ve giriş ekranı ilk açılışta titremiyor."
   - date: "1.2.9, Ekim 2026"

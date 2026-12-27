@@ -5,7 +5,7 @@ lang: es
 title: "Política de privacidad"
 ---
 <h1>Política de privacidad</h1>
-<div class="effective-date">Fecha de entrada en vigor: 24 de diciembre de 2026</div>
+<div class="effective-date">Fecha de entrada en vigor: 27 de diciembre de 2026</div>
 <p>El desarrollador de ClearSlip respeta su privacidad. A continuación se describe qué datos recopila la aplicación, dónde se almacenan y cómo eliminarlos.</p>
 <h2>1. Dónde se almacenan los datos</h2>
 <p>ClearSlip lo crea un desarrollador independiente, que figura en Google Play como <strong>mrcsLabs</strong>. La aplicación funciona con el servidor propio del desarrollador, y ahí se almacenan sus datos. Las conexiones pasan por <strong>Cloudflare</strong>, que cifra la transmisión y protege contra ataques; no almacena sus datos financieros. Si esa vía no responde, la aplicación usa una conexión de reserva a través de <strong>Tailscale</strong>.</p>
@@ -27,7 +27,8 @@ title: "Política de privacidad"
 <h2>2. Reconocimiento de recibos y servicios de IA de terceros</h2>
 <p>La aplicación usa la cámara para fotografiar recibos, solo las fotos y archivos que usted elige, y el micrófono solo cuando usa la entrada por voz.</p>
 <ul>
-<li>Las fotos de los recibos y el texto de los justificantes PDF de transferencias se envían a <strong>Google Gemini</strong> o, si no está disponible, a modelos de reserva a través de <strong>OpenRouter</strong>.</li>
+<li>En la versión 1.5 y posteriores, con Android 9 o posterior, el propio teléfono lee primero el recibo (recibos en turco, ruso y uzbeko). Para ello la foto no se envía a servicios de IA. Si el teléfono no está seguro del resultado, la aplicación pregunta si enviar la foto a la IA o corregir los datos a mano. En los ajustes puede elegir enviar siempre o nunca. El escaneo en segundo plano lo hace solo la IA, por lo que también se inicia únicamente con su permiso. Una copia de la foto y los datos reconocidos se guardan en nuestro servidor.</li>
+<li>Las fotos de recibos que usted permite enviar a la IA y el texto de los justificantes PDF de transferencias van a <strong>Google Gemini</strong> o, si no está disponible, a modelos de reserva a través de <strong>OpenRouter</strong>. En las versiones anteriores a la 1.5, con Android anterior al 9 y en la versión web, el teléfono no puede leer los recibos por sí mismo, por lo que un recibo escaneado solo lo reconocen estos servicios.</li>
 <li>Las grabaciones de voz se envían solo a Google Gemini, junto con los nombres de sus categorías. La grabación no se guarda en nuestro servidor.</li>
 <li>Los extractos bancarios no se envían a servicios de IA: los leen la aplicación y nuestro servidor.</li>
 </ul>

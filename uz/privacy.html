@@ -5,7 +5,7 @@ lang: uz
 title: "Maxfiylik siyosati"
 ---
 <h1>Maxfiylik siyosati</h1>
-<div class="effective-date">Kuchga kirish sanasi: 2026-yil 24-dekabr</div>
+<div class="effective-date">Kuchga kirish sanasi: 2026-yil 27-dekabr</div>
 <p>ClearSlip ilovasi ishlab chiqaruvchisi sizning maxfiyligingizni hurmat qiladi. Quyida ilova qanday ma'lumotlarni to'plashi, ular qayerga borishi va ularni qanday o'chirish mumkinligi tasvirlangan.</p>
 <h2>1. Ma'lumotlar qayerda saqlanadi</h2>
 <p>ClearSlip'ni mustaqil ishlab chiquvchi yaratadi, Google Play'da u <strong>mrcsLabs</strong> nomi bilan ko'rsatilgan. Ilova ishlab chiquvchining o'z serveri bilan ishlaydi va ma'lumotlaringiz shu serverda saqlanadi. Serverga ulanishlar <strong>Cloudflare</strong> orqali o'tadi: u uzatishni shifrlaydi va hujumlardan himoya qiladi, lekin moliyaviy ma'lumotlaringizni saqlamaydi. Bu yo'l javob bermasa, ilova <strong>Tailscale</strong> orqali zaxira ulanishdan foydalanadi.</p>
@@ -27,7 +27,8 @@ title: "Maxfiylik siyosati"
 <h2>2. Cheklarni aniqlash va uchinchi tomon sun'iy intellekt xizmatlari</h2>
 <p>Ilova kameradan chekni suratga olish uchun, faqat o'zingiz tanlagan surat va fayllardan, mikrofondan esa faqat ovozli kiritish vaqtida foydalanadi.</p>
 <ul>
-<li>Chek suratlari va PDF o'tkazma kvitansiyalari matni <strong>Google Gemini</strong>'ga, u mavjud bo'lmasa, <strong>OpenRouter</strong> orqali zaxira modellarga yuboriladi.</li>
+<li>1.5 va undan keyingi versiyalarda, Android 9 yoki undan yangi telefonlarda chekni avval telefonning o'zi o'qiydi (turkcha, ruscha va o'zbekcha cheklar). Buning uchun surat sun'iy intellekt xizmatlariga yuborilmaydi. Telefon natijaga ishonchi komil bo'lmasa, ilova suratni sun'iy intellektga yuborish yoki ma'lumotlarni qo'lda tuzatishni so'raydi. Sozlamalarda «doim yuborish» yoki «hech qachon»ni tanlash mumkin. Fonda skanerlashni faqat sun'iy intellekt bajaradi, shuning uchun u ham faqat ruxsatingiz bilan boshlanadi. Suratning nusxasi va aniqlangan ma'lumotlar serverimizda saqlanadi.</li>
+<li>Sun'iy intellektga yuborishga ruxsat bergan chek suratlaringiz va PDF o'tkazma kvitansiyalari matni <strong>Google Gemini</strong>'ga, u mavjud bo'lmasa, <strong>OpenRouter</strong> orqali zaxira modellarga yuboriladi. 1.5 dan oldingi versiyalarda, Android 9 dan past telefonlarda va veb-versiyada telefon cheklarni o'zi o'qiy olmaydi, shuning uchun skanerlangan chekni faqat shu xizmatlar aniqlaydi.</li>
 <li>Ovozli yozuvlar kategoriyalaringiz nomlari bilan birga faqat Google Gemini'ga yuboriladi. Yozuv serverimizda saqlanmaydi.</li>
 <li>Bank ko'chirmalari sun'iy intellekt xizmatlariga yuborilmaydi: ularni ilova va serverimiz o'qiydi.</li>
 </ul>

@@ -5,7 +5,7 @@ lang: de
 title: "Datenschutzerklärung"
 ---
 <h1>Datenschutzerklärung</h1>
-<div class="effective-date">Gültig ab: 24. Dezember 2026</div>
+<div class="effective-date">Gültig ab: 27. Dezember 2026</div>
 <p>Der Entwickler von ClearSlip respektiert Ihre Privatsphäre. Im Folgenden wird beschrieben, welche Daten die App erfasst, wohin sie fließen und wie Sie diese löschen können.</p>
 <h2>1. Wo Daten gespeichert werden</h2>
 <p>ClearSlip wird von einem unabhängigen Entwickler gemacht, der bei Google Play als <strong>mrcsLabs</strong> geführt wird. Die App arbeitet mit dem eigenen Server des Entwicklers, dort werden Ihre Daten gespeichert. Verbindungen zum Server laufen über <strong>Cloudflare</strong>, das die Übertragung verschlüsselt und vor Angriffen schützt; Ihre Finanzdaten werden dort nicht gespeichert. Antwortet dieser Weg nicht, nutzt die App eine Ersatzverbindung über <strong>Tailscale</strong>.</p>
@@ -27,7 +27,8 @@ title: "Datenschutzerklärung"
 <h2>2. Belegenerkennung & KI-Dienste von Drittanbietern</h2>
 <p>Die App nutzt die Kamera, um Belege zu fotografieren, nur die Fotos und Dateien, die Sie selbst auswählen, und das Mikrofon nur, wenn Sie die Spracheingabe verwenden.</p>
 <ul>
-<li>Belegfotos und der Text von PDF-Überweisungsbelegen werden an <strong>Google Gemini</strong> gesendet oder, wenn es nicht verfügbar ist, über <strong>OpenRouter</strong> an Ersatzmodelle.</li>
+<li>Ab Version 1.5 liest unter Android 9 oder neuer zuerst das Telefon selbst den Beleg (türkische, russische und usbekische Belege). Dafür wird das Foto nicht an KI-Dienste gesendet. Ist das Telefon beim Ergebnis unsicher, fragt die App, ob das Foto an die KI gesendet oder die Daten von Hand korrigiert werden sollen. In den Einstellungen können Sie „immer senden“ oder „nie“ wählen. Das Scannen im Hintergrund übernimmt nur die KI, daher startet es ebenfalls nur mit Ihrer Erlaubnis. Eine Kopie des Fotos und die erkannten Daten werden auf unserem Server gespeichert.</li>
+<li>Belegfotos, deren Versand an die KI Sie erlauben, und der Text von PDF-Überweisungsbelegen gehen an <strong>Google Gemini</strong> oder, wenn es nicht verfügbar ist, über <strong>OpenRouter</strong> an Ersatzmodelle. In Versionen vor 1.5, auf Android unter 9 und in der Webversion kann das Telefon Belege nicht selbst lesen; ein gescannter Beleg wird dort nur von diesen Diensten erkannt.</li>
 <li>Sprachaufnahmen werden nur an Google Gemini gesendet, zusammen mit den Namen Ihrer Kategorien. Die Aufnahme wird auf unserem Server nicht gespeichert.</li>
 <li>Kontoauszüge werden nicht an KI-Dienste gesendet: Die App und unser Server lesen sie.</li>
 </ul>

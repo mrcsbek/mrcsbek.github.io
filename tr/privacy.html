@@ -5,7 +5,7 @@ lang: tr
 title: "Gizlilik Politikası"
 ---
 <h1>Gizlilik Politikası</h1>
-<div class="effective-date">Yürürlük tarihi: 24 Aralık 2026</div>
+<div class="effective-date">Yürürlük tarihi: 27 Aralık 2026</div>
 <p>ClearSlip geliştiricisi gizliliğinize saygı duyar. Aşağıda uygulamanın hangi verileri topladığı, nereye aktardığı ve nasıl silineceği açıklanmaktadır.</p>
 <h2>1. Veriler Nerede Saklanır</h2>
 <p>ClearSlip, Google Play'de <strong>mrcsLabs</strong> adıyla yer alan bağımsız bir geliştirici tarafından yapılır. Uygulama geliştiricinin kendi sunucusuyla çalışır ve verileriniz bu sunucuda saklanır. Sunucuya yapılan bağlantılar, aktarımı şifreleyen ve saldırılara karşı koruyan <strong>Cloudflare</strong> üzerinden geçer; Cloudflare finansal verilerinizi saklamaz. Bu yol yanıt vermezse uygulama <strong>Tailscale</strong> üzerinden yedek bağlantı kullanır.</p>
@@ -27,7 +27,8 @@ title: "Gizlilik Politikası"
 <h2>2. Fiş Tanıma ve Üçüncü Taraf Yapay Zeka Servisleri</h2>
 <p>Uygulama kamerayı fiş fotoğrafı çekmek için, yalnızca sizin seçtiğiniz fotoğraf ve dosyaları, mikrofonu ise yalnızca sesli giriş yaptığınızda kullanır.</p>
 <ul>
-<li>Fiş fotoğrafları ve PDF dekontların metni <strong>Google Gemini</strong>'ye, kullanılamazsa <strong>OpenRouter</strong> üzerinden yedek modellere gönderilir.</li>
+<li>1.5 ve sonraki sürümlerde, Android 9 veya üzerinde fişi önce telefonun kendisi okur (Türkçe, Rusça ve Özbekçe fişler). Bunun için fotoğraf yapay zekâ servislerine gönderilmez. Telefon sonuçtan emin değilse uygulama, fotoğrafı yapay zekâya göndermek mi yoksa verileri elle düzeltmek mi istediğinizi sorar. Ayarlarda “her zaman gönder” veya “hiçbir zaman” seçebilirsiniz. Arka planda taramayı yalnızca yapay zekâ yapar, bu yüzden o da ancak sizin izninizle başlar. Fotoğrafın bir kopyası ve tanınan veriler sunucumuzda saklanır.</li>
+<li>Yapay zekâya gönderilmesine izin verdiğiniz fiş fotoğrafları ve PDF dekontların metni <strong>Google Gemini</strong>'ye, kullanılamazsa <strong>OpenRouter</strong> üzerinden yedek modellere gider. 1.5'ten eski sürümlerde, Android 9'dan eski telefonlarda ve web sürümünde telefon fişleri kendisi okuyamaz; taranan fişi yalnızca bu servisler tanır.</li>
 <li>Ses kayıtları, kategori adlarınızla birlikte yalnızca Google Gemini'ye gönderilir. Kayıt sunucumuzda saklanmaz.</li>
 <li>Banka ekstreleri yapay zekâ servislerine gönderilmez; onları uygulama ve sunucumuz okur.</li>
 </ul>

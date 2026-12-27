@@ -5,7 +5,7 @@ lang: fr
 title: "Politique de confidentialité"
 ---
 <h1>Politique de confidentialité</h1>
-<div class="effective-date">En vigueur à partir du : 24 décembre 2026</div>
+<div class="effective-date">En vigueur à partir du : 27 décembre 2026</div>
 <p>Le développeur de ClearSlip respecte votre vie privée. Voici quelles données l’application collecte, où elles vont et comment les supprimer.</p>
 <h2>1. Où sont stockées les données</h2>
 <p>ClearSlip est créé par un développeur indépendant, présent sur Google Play sous le nom <strong>mrcsLabs</strong>. L’application fonctionne avec le propre serveur du développeur, et c’est là que vos données sont stockées. Les connexions au serveur passent par <strong>Cloudflare</strong>, qui chiffre le transfert et protège contre les attaques ; il ne stocke pas vos données financières. Si cette voie ne répond pas, l’application utilise une connexion de secours via <strong>Tailscale</strong>.</p>
@@ -27,7 +27,8 @@ title: "Politique de confidentialité"
 <h2>2. Reconnaissance des tickets et services d’IA tiers</h2>
 <p>L’application utilise l’appareil photo pour photographier les tickets, uniquement les photos et fichiers que vous choisissez vous-même, et le microphone uniquement lorsque vous utilisez la saisie vocale.</p>
 <ul>
-<li>Les photos de tickets et le texte des justificatifs de virement en PDF sont envoyés à <strong>Google Gemini</strong> ou, s’il est indisponible, à des modèles de secours via <strong>OpenRouter</strong>.</li>
+<li>Dans la version 1.5 et les suivantes, avec Android 9 ou plus récent, le téléphone lit d’abord lui-même le ticket (tickets en turc, en russe et en ouzbek). Pour cela, la photo n’est pas envoyée à des services d’IA. Si le téléphone n’est pas sûr du résultat, l’application demande s’il faut envoyer la photo à l’IA ou corriger les données à la main. Dans les réglages, vous pouvez choisir de toujours envoyer ou de ne jamais envoyer. L’analyse en arrière-plan est faite uniquement par l’IA ; elle ne démarre donc aussi qu’avec votre accord. Une copie de la photo et les données reconnues sont conservées sur notre serveur.</li>
+<li>Les photos de tickets dont vous autorisez l’envoi à l’IA et le texte des justificatifs de virement en PDF vont à <strong>Google Gemini</strong> ou, s’il est indisponible, à des modèles de secours via <strong>OpenRouter</strong>. Dans les versions antérieures à 1.5, sur Android antérieur à 9 et dans la version web, le téléphone ne peut pas lire les tickets lui-même : un ticket scanné n’est reconnu que par ces services.</li>
 <li>Les enregistrements vocaux sont envoyés uniquement à Google Gemini, avec les noms de vos catégories. L’enregistrement n’est pas conservé sur notre serveur.</li>
 <li>Les relevés bancaires ne sont pas envoyés à des services d’IA : l’application et notre serveur les lisent.</li>
 </ul>

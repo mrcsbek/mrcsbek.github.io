@@ -7,8 +7,8 @@ nav_how: "Comment ça marche"
 nav_privacy: "Confidentialité"
 nav_faq: "Questions"
 
-version: "1.3.1"
-version_note: "Version 1.3.1 pour Android, gratuite"
+version: "1.5.0"
+version_note: "Version 1.5.0 pour Android, gratuite"
 dl_text: "Télécharger l’APK"
 dl_short: "Télécharger"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -16,7 +16,7 @@ back_home: "Accueil"
 install_link: "Comment installer"
 
 hero_title: "Photographiez un ticket. La dépense se remplit toute seule."
-hero_sub: "ClearSlip est une application de finances personnelles pour Android. Elle lit les tickets grâce à l’IA, importe les relevés bancaires et garde chaque compte dans sa propre devise. Sans publicité."
+hero_sub: "ClearSlip est une application de finances personnelles pour Android. Elle lit les tickets directement sur le téléphone, importe les relevés bancaires et garde chaque compte dans sa propre devise. Sans publicité."
 hero_note: "Pas encore accessible à tous sur Google Play, seulement en test fermé. Installez l’APK depuis cette page."
 
 demo_label: "Un ticket Migros transformé en dépense"
@@ -28,7 +28,7 @@ features_lead: "ClearSlip retire la saisie du budget. La plupart des écritures 
 features:
   - icon: receipt
     title: "Scanner les tickets"
-    text: "Montant, date, magasin, articles et catégorie sont remplis à partir d’une photo. Un ticket dans une autre devise est converti dans la devise du compte."
+    text: "Montant, date, magasin, articles et catégorie sont remplis à partir d’une photo. Un ticket dans une autre devise est converti dans la devise du compte. Avec Android 9 ou plus récent, le téléphone lit lui-même les tickets en turc, en russe et en ouzbek. S’il n’est pas sûr, vous décidez d’envoyer ou non la photo à l’IA."
   - icon: bank
     title: "Importer les relevés bancaires"
     text: "Chargez un relevé Ziraat Bankası ou VakıfBank (Excel ou PDF) : chaque ligne est rapprochée de vos tickets, frais bancaires compris. Les justificatifs de virement en PDF de toute banque sont lus aussi."
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip est développé par une seule personne et n’affiche a
 privacy_more: "Lire la politique de confidentialité"
 privacy:
   - "Les données sont conservées sur le propre serveur du développeur, dans une base séparée pour chaque utilisateur. Les membres d’un groupe ne voient que ce que vous partagez avec lui. Ni publicité ni traceurs publicitaires."
-  - "Les photos de tickets sont envoyées à Google Gemini ou à un modèle d’IA de secours via OpenRouter, les notes vocales uniquement à Google Gemini. Ces services peuvent utiliser ce qu’ils reçoivent pour entraîner leurs modèles. Saisissez la dépense à la main si vous préférez ne rien envoyer."
+  - "À partir de la version 1.5, le téléphone lit d’abord le ticket, et la photo n’est envoyée à un service d’IA externe qu’avec votre accord. Dans les versions plus anciennes, les tickets scannés sont toujours envoyés à l’IA, et sur Android antérieur à 9 seule l’IA peut les lire. Il s’agit de Google Gemini ou d’un modèle de secours via OpenRouter ; l’IA lit aussi les notes vocales et les justificatifs PDF, les notes vocales uniquement Google Gemini. Ces services peuvent utiliser ce qu’ils reçoivent pour entraîner leurs modèles."
   - "Les rapports de plantage (Sentry) ne contiennent ni montants ni photos de tickets. Le nom d’un magasin peut apparaître dans leur journal technique."
   - "Vous pouvez supprimer votre compte depuis l’application à tout moment. Les achats partagés avec un groupe restent visibles pour ses membres."
 
@@ -85,20 +85,22 @@ install:
 faq_title: "Questions"
 faq:
   - q: "ClearSlip est-il gratuit ?"
-    a: "Les fonctions principales sont gratuites et sans publicité : comptes, opérations, budgets et paiements récurrents sans limite. Un compte gratuit a 5 scans de tickets et 10 saisies vocales par jour, 1 import de relevé par mois et 1 groupe partagé à vous. Sans compte, 3 scans et 5 saisies vocales par jour. Un nouveau compte reçoit 14 jours de Premium à compter de sa création : 50 scans et 100 saisies vocales par jour, imports et groupes sans limite. Aucune carte n’est nécessaire et rien n’est débité ensuite. Dans les nouvelles versions, l’analyse gratuite montre les catégories de la semaine et du mois ; les magasins, les produits, les rapports et les périodes trimestre et année font partie de Premium. L’abonnement Premium via Google Play est encore en test et n’est pas encore en vente pour tous. Le prix prévu est de 1,99 $ par mois ou 19,99 $ par an ; Google Play l’affiche dans votre devise."
+    a: "Les fonctions principales sont gratuites et sans publicité : comptes, opérations, budgets et paiements récurrents sans limite. Un compte gratuit a 5 scans de tickets et 10 saisies vocales par jour, 1 import de relevé par mois et 1 groupe partagé à vous. Sans compte, 3 scans et 5 saisies vocales par jour. Un nouveau compte reçoit 14 jours de Premium à compter de sa création : 50 scans et 100 saisies vocales par jour, imports et groupes sans limite. Aucune carte n’est nécessaire et rien n’est débité ensuite. Dans les nouvelles versions, l’analyse gratuite montre les catégories de la semaine et du mois ; les magasins, les produits, les rapports et les périodes trimestre et année font partie de Premium. L’abonnement Premium via Google Play est encore en test et n’est pas encore en vente pour tous. Le prix prévu est de 1,99 $ par mois ou 19,99 $ par an ; Google Play l’affiche dans votre devise. Les tickets que le téléphone lit lui-même dans la version 1.5 ne sont pas décomptés des scans quotidiens."
   - q: "Existe-t-il une version iPhone ?"
     a: "Pas encore. Pour l’instant, ClearSlip n’est disponible que sur Android."
   - q: "Fonctionne-t-il sans internet ?"
-    a: "Oui. Comptes et opérations s’ouvrent depuis le téléphone, et tout ce que vous ajoutez, modifiez ou supprimez hors ligne est conservé puis envoyé dès le retour de la connexion. Scanner des tickets et importer des relevés nécessitent internet."
+    a: "Oui. Comptes et opérations s’ouvrent depuis le téléphone, et tout ce que vous ajoutez, modifiez ou supprimez hors ligne est conservé puis envoyé dès le retour de la connexion. Dans la version 1.5, les tickets que le téléphone lit lui-même fonctionnent aussi hors ligne. La reconnaissance par IA et l’import de relevés nécessitent internet."
   - q: "Quelles banques sont prises en charge ?"
     a: "L’import complet des relevés fonctionne avec Ziraat Bankası et VakıfBank ; les relevés PDF d’autres banques sont lus quand ils contiennent un tableau. Les justificatifs de virement en PDF sont lus par l’IA, et les comptes de n’importe quelle banque peuvent être tenus à la main."
   - q: "La reconnaissance des tickets est-elle fiable ?"
-    a: "Les tickets nets sont bien lus, mais l’IA peut se tromper sur un papier effacé ou froissé. Les tickets envoyés en analyse de fond sont marqués « À vérifier » pour que vous puissiez les contrôler."
+    a: "Les tickets nets sont bien lus, mais des erreurs sont possibles sur un papier effacé ou froissé : vérifiez le résultat avant d’enregistrer. Dans la version 1.5, le téléphone lit d’abord le ticket ; s’il n’est pas sûr, l’application demande s’il faut envoyer la photo à l’IA ou corriger à la main. Les tickets russes et ouzbeks ont été moins testés que les turcs pour l’instant."
   - q: "Comment supprimer mes données ?"
     a: "Ouvrez l’écran Compte dans l’application et choisissez de supprimer votre compte. Opérations, tickets et comptes sont effacés du serveur immédiatement, et les sauvegardes sous 30 jours. Les achats ajoutés à un groupe partagé restent visibles pour ses membres. Vous pouvez aussi écrire au développeur."
 
 changelog_title: "Nouveautés"
 changelog:
+  - date: "1.5.0, décembre 2026"
+    text: "Avec Android 9 ou plus récent, le téléphone lit désormais lui-même les tickets en turc, en russe et en ouzbek. S’il n’est pas sûr, l’application demande s’il faut envoyer la photo à l’IA ou corriger à la main ; dans les réglages, vous pouvez choisir toujours ou jamais. La liste de courses est passée dans Plans, et les dépenses partagées et les modèles sont plus faciles à trouver. À l’ajout d’une dépense, l’application propose une catégorie et un compte d’après votre historique. Les dettes envers une même personne dans des devises différentes se compensent désormais. Vous pouvez verrouiller l’application par empreinte ou avec le code PIN du téléphone et activer des rappels de paiements prévus. La formule Premium a été ajoutée."
   - date: "1.3.1, novembre 2026"
     text: "Utilisez ClearSlip sans compte et enregistrez-le plus tard dans les Réglages. Choisissez votre devise principale au premier lancement ; UZS, TRY et USD sont toujours en haut de la liste des devises, et le sum ouzbek porte désormais son vrai nom. Liste des langues plus claire, nouvelles astuces dans Réglages → Mode d’emploi et une application plus légère et plus rapide. Les paiements récurrents dans Plans sont plus lisibles, le bouton PDF n’ouvre plus deux fois le sélecteur de fichiers et l’écran de connexion ne clignote plus au premier lancement."
   - date: "1.2.9, octobre 2026"

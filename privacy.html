@@ -5,7 +5,7 @@ lang: en
 title: "Privacy Policy"
 ---
 <h1>Privacy Policy</h1>
-<div class="effective-date">Effective date: December 24, 2026</div>
+<div class="effective-date">Effective date: December 27, 2026</div>
 <p>ClearSlip developer respects your privacy. Below is a description of what data the app collects, where it goes, and how to delete it.</p>
 <h2>1. Where Data is Stored</h2>
 <p>ClearSlip is made by an independent developer, listed on Google Play as <strong>mrcsLabs</strong>. The app works with the developer's own server, and that is where your data is stored. Connections to the server pass through <strong>Cloudflare</strong>, which provides encryption in transit and protection against attacks; it does not store your financial data. If that route does not respond, the app uses a backup connection through <strong>Tailscale</strong>.</p>
@@ -27,7 +27,8 @@ title: "Privacy Policy"
 <h2>2. Receipt Recognition & Third-Party AI Services</h2>
 <p>The app uses the camera to photograph receipts, only the photos and files you choose yourself, and the microphone only when you use voice input.</p>
 <ul>
-<li>Receipt photos and the text of PDF transfer receipts are sent to <strong>Google Gemini</strong> or, if it is unavailable, to backup models through <strong>OpenRouter</strong>.</li>
+<li>In version 1.5 and later on Android 9 or newer, the phone itself reads a receipt first (Turkish, Russian and Uzbek receipts). The photo is not sent to AI services for this. If the phone is not sure of the result, the app asks whether to send the photo to AI or correct the data by hand. In settings you can choose to always send or never send. Background scanning is done only by AI, so it also happens only with your permission. A copy of the photo and the recognized data are saved on our server.</li>
+<li>Receipt photos that you allow to be sent to AI, and the text of PDF transfer receipts, go to <strong>Google Gemini</strong> or, if it is unavailable, to backup models through <strong>OpenRouter</strong>. In versions before 1.5, on Android below 9 and in the web version the phone cannot read receipts itself, so a scanned receipt is recognized only by these services.</li>
 <li>Voice recordings are sent to Google Gemini only, together with the names of your categories. The recording is not kept on our server.</li>
 <li>Bank statements are not sent to AI services: the app and our server read them.</li>
 </ul>
