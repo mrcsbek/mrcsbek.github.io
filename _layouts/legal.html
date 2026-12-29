@@ -49,8 +49,22 @@
       .langs { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
       .langs a { color: var(--muted); text-decoration: none; }
       .langs a[aria-current] { color: var(--ink); font-weight: 600; }
+      .in-app .top-actions { display: none; }
       [dir="rtl"] .legal ul, [dir="rtl"] .legal ol { padding-left: 0; padding-right: 22px; }
     </style>
+    <script>
+    /* Открыто из приложения (?app=1): без меню и ссылок на главную, правила Google Play. Признак передаём дальше по документам */
+    if (/[?&]app=1(&|$)/.test(location.search)) {
+      document.documentElement.classList.add('in-app');
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('a[href]').forEach(function (a) {
+          if (a.origin !== location.origin) return;
+          if (/^\/([a-z]{2}\/?)?$/.test(a.pathname)) a.removeAttribute('href');
+          else if (!/[?&]app=1(&|$)/.test(a.search)) a.search += (a.search ? '&' : '?') + 'app=1';
+        });
+      });
+    }
+    </script>
 </head>
 <body>
 <header class="topbar">
