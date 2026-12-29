@@ -7,8 +7,8 @@ nav_how: "Cómo funciona"
 nav_privacy: "Privacidad"
 nav_faq: "Preguntas"
 
-version: "1.5.0"
-version_note: "Versión 1.5.0 para Android, gratis"
+version: "1.5.1"
+version_note: "Versión 1.5.1 para Android, gratis"
 dl_text: "Descargar APK"
 dl_short: "Descargar"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -31,7 +31,7 @@ features:
     text: "Importe, fecha, tienda, productos y categoría se rellenan a partir de una foto. Un ticket en otra moneda se convierte a la moneda de la cuenta. Con Android 9 o posterior, el propio teléfono lee los tickets en turco, ruso y uzbeko. Si no está seguro, tú decides si enviar la foto a la IA."
   - icon: bank
     title: "Importar extractos"
-    text: "Carga un extracto de Ziraat Bankası o VakıfBank (Excel o PDF) y cada línea se empareja con tus tickets, con las comisiones del banco incluidas. También se leen los justificantes PDF de transferencias de cualquier banco."
+    text: "Carga un extracto de Ziraat Bankası o VakıfBank (Excel o PDF) y cada línea se empareja con tus tickets, con las comisiones del banco incluidas. Los justificantes PDF de transferencias los lee el propio teléfono."
   - icon: currency
     title: "Cualquier moneda, y oro"
     text: "Lleva efectivo, tarjetas, ahorros y tarjetas de crédito en distintas monedas. Los totales usan el tipo de cambio actual, que es aproximado."
@@ -40,16 +40,16 @@ features:
     text: "Pon un límite mensual a una categoría y mira cuánto queda. Marca un pago periódico como pagado y el gasto se añade solo."
   - icon: chart
     title: "Análisis claro"
-    text: "El gasto por categoría de la semana y del mes es gratis. Las tiendas, los productos y el cambio de precios de un ticket a otro forman parte de Premium en las versiones nuevas."
+    text: "Gastos por categoría, tienda y producto, por semana, mes, trimestre o año, y cómo cambian los precios de un ticket a otro."
   - icon: cart
     title: "Lista de la compra"
-    text: "Planifica tus compras con precios estimados según tus tickets anteriores y comparte una lista con tu grupo para ver quién compra qué."
+    text: "Planifica la compra y comparte una lista con tu grupo para que todos vean quién compra qué. Para productos con nombre en turco, la app sugiere un precio según tus tickets anteriores."
   - icon: users
     title: "Gastos compartidos y deudas"
     text: "Reparte una compra con la familia o los amigos, a partes iguales o por artículos del ticket, mira quién debe a quién y controla el dinero que prestaste o pediste prestado."
   - icon: bolt
-    title: "Movimientos con un toque"
-    text: "Guarda pagos habituales, como el billete de autobús, como plantillas. Añádelos desde la app o desde un widget de la pantalla de inicio."
+    title: "Con la voz o con un toque"
+    text: "Di «café 95 liras» y el gasto se rellena solo. Guarda los pagos habituales, como el autobús, como plantillas y añádelos desde la app o desde un widget de la pantalla de inicio."
 
 interface_title: "Así se ve"
 shots: ["Cuentas", "Movimientos", "Nuevo gasto", "Entrada por voz", "Análisis", "Gastos compartidos", "Lista de compras", "Plantillas"]
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip lo desarrolla una sola persona y no muestra anuncios. E
 privacy_more: "Leer la política de privacidad"
 privacy:
   - "Los datos se guardan en el servidor propio del desarrollador, en una base de datos separada para cada usuario. Los miembros de un grupo solo ven lo que compartes con él. Sin anuncios ni rastreadores publicitarios."
-  - "Desde la versión 1.5, el teléfono lee primero el ticket y la foto solo va a un servicio de IA externo si lo permites. En versiones anteriores los tickets escaneados se envían siempre a la IA, y con Android anterior al 9 solo la IA puede leerlos. Se trata de Google Gemini o de un modelo de reserva a través de OpenRouter; la IA también lee las notas de voz y los justificantes PDF, las notas de voz solo Google Gemini. Estos servicios pueden usar lo que reciben para entrenar sus modelos."
+  - "El teléfono lee primero los tickets, la voz y los justificantes PDF. Si no está seguro de un ticket, la foto va a la IA solo si tú lo permites. La IA funciona en los servidores de Cloudflare; Cloudflare declara que no entrena modelos con estos datos y que no los conserva después de responder. El texto de una frase o de un justificante PDF que el teléfono no ha entendido se guarda 90 días en nuestro servidor para enseñar a la app a leerlo."
   - "Los informes de errores (Sentry) no contienen importes ni fotos de tickets. En su registro técnico puede aparecer el nombre de una tienda."
   - "Puedes borrar tu cuenta desde la app en cualquier momento. Las compras que compartiste con un grupo siguen visibles para sus miembros."
 
@@ -85,13 +85,13 @@ install:
 faq_title: "Preguntas"
 faq:
   - q: "¿ClearSlip es gratis?"
-    a: "Las funciones principales son gratuitas y no hay anuncios: cuentas, movimientos, presupuestos y pagos periódicos sin límite. Una cuenta gratuita tiene 5 escaneos de tickets y 10 entradas de voz al día, 1 importación de extracto al mes y 1 grupo compartido propio. Sin cuenta, 3 escaneos y 5 entradas de voz al día. Una cuenta nueva recibe 14 días de Premium desde el día en que se creó: 50 escaneos y 100 entradas de voz al día, con importaciones y grupos sin límite. No hace falta tarjeta y después no se cobra nada. En las versiones nuevas, el análisis gratuito muestra las categorías de la semana y del mes; las tiendas, los productos, los informes y los períodos de trimestre y año forman parte de Premium. La suscripción Premium por Google Play aún está en pruebas y todavía no se vende a todos. El precio previsto es de 1,99 $ al mes o 19,99 $ al año; Google Play lo muestra en tu moneda. Los tickets que el propio teléfono lee en la versión 1.5 no gastan los escaneos diarios."
+    a: "Sí. Todas las funciones están abiertas para todos, sin anuncios ni suscripción. Solo el reconocimiento con IA tiene un límite diario, y lo que lee el propio teléfono no cuenta. Si la app te ayuda, puedes apoyar el proyecto. Es voluntario y no cambia nada en la app."
   - q: "¿Hay versión para iPhone?"
     a: "Todavía no. Por ahora ClearSlip solo está disponible para Android."
   - q: "¿Funciona sin internet?"
-    a: "Sí. Las cuentas y los movimientos se abren desde el teléfono, y todo lo que añadas, cambies o borres sin conexión se guarda y se envía en cuanto vuelve la conexión. En la versión 1.5, los tickets que lee el propio teléfono también funcionan sin conexión. El reconocimiento con IA y la importación de extractos requieren internet."
+    a: "Sí. Las cuentas y los movimientos se abren desde el teléfono, y todo lo que añadas, cambies o borres sin conexión se guarda y se envía en cuanto vuelve la conexión. Los tickets y justificantes PDF que lee el propio teléfono también funcionan sin conexión, y la voz también si descargas el idioma. El reconocimiento con IA y la importación de extractos requieren internet."
   - q: "¿Qué bancos son compatibles?"
-    a: "La importación completa de extractos funciona con Ziraat Bankası y VakıfBank; los extractos PDF de otros bancos se leen si contienen una tabla. La IA lee los justificantes PDF de transferencias, y las cuentas de cualquier banco se pueden llevar a mano."
+    a: "La importación completa de extractos funciona con Ziraat Bankası y VakıfBank; los extractos PDF de otros bancos se leen si contienen una tabla. El teléfono lee los justificantes PDF de transferencias; se han probado con Ziraat Bankası, VakıfBank y Yapı Kredi. Las cuentas de cualquier banco se pueden llevar a mano."
   - q: "¿Qué tan preciso es el reconocimiento?"
     a: "Los tickets nítidos se leen bien, pero con papel desteñido o arrugado puede haber errores, así que comprueba el resultado antes de guardar. En la versión 1.5 el teléfono lee primero el ticket; si no está seguro, la app pregunta si enviar la foto a la IA o corregirlo a mano. Los tickets en ruso y uzbeko se han probado menos que los turcos por ahora."
   - q: "¿Cómo borro mis datos?"
@@ -99,6 +99,8 @@ faq:
 
 changelog_title: "Novedades"
 changelog:
+  - date: "1.5.1, diciembre de 2026"
+    text: "La voz se reconoce en el teléfono: descarga el idioma una vez y funciona sin internet. El teléfono también lee los justificantes PDF de transferencias. Nuevo widget de gastos para la pantalla de inicio. Todas las funciones están abiertas para todos y Premium desaparece. El análisis muestra tiendas y productos dentro de las categorías. En la cámara, toca la pantalla para enfocar. La sesión caduca tras 90 días sin uso, y en la pantalla de la cuenta puedes cerrar sesión en otros dispositivos."
   - date: "1.5.0, diciembre de 2026"
     text: "Con Android 9 o posterior, el propio teléfono lee ahora los tickets en turco, ruso y uzbeko. Si no está seguro, la app pregunta si enviar la foto a la IA o corregirlo a mano, y en los ajustes puedes elegir siempre o nunca. La lista de la compra ha pasado a Planes, y los gastos compartidos y las plantillas son más fáciles de encontrar. Al añadir un gasto, la app sugiere categoría y cuenta según tu historial. Las deudas con una misma persona en distintas monedas ahora se compensan. Puedes bloquear la app con la huella o el PIN del teléfono y activar recordatorios de pagos previstos. Se ha añadido el plan Premium."
   - date: "1.3.1, noviembre de 2026"

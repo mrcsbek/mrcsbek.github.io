@@ -5,7 +5,7 @@ lang: tr
 title: "Gizlilik Politikası"
 ---
 <h1>Gizlilik Politikası</h1>
-<div class="effective-date">Yürürlük tarihi: 27 Aralık 2026</div>
+<div class="effective-date">Yürürlük tarihi: 30 Aralık 2026</div>
 <p>ClearSlip geliştiricisi gizliliğinize saygı duyar. Aşağıda uygulamanın hangi verileri topladığı, nereye aktardığı ve nasıl silineceği açıklanmaktadır.</p>
 <h2>1. Veriler Nerede Saklanır</h2>
 <p>ClearSlip, Google Play'de <strong>mrcsLabs</strong> adıyla yer alan bağımsız bir geliştirici tarafından yapılır. Uygulama geliştiricinin kendi sunucusuyla çalışır ve verileriniz bu sunucuda saklanır. Sunucuya yapılan bağlantılar, aktarımı şifreleyen ve saldırılara karşı koruyan <strong>Cloudflare</strong> üzerinden geçer; Cloudflare finansal verilerinizi saklamaz. Bu yol yanıt vermezse uygulama <strong>Tailscale</strong> üzerinden yedek bağlantı kullanır.</p>
@@ -17,7 +17,7 @@ title: "Gizlilik Politikası"
 <li>ayarlar: para birimi, dil, bütçe limitleri, şablonlar, alışveriş listesi;</li>
 <li>kullanıcı adı, şifre hash'i ve kurtarma kodu hash'i (şifrenin ve kodun kendisi saklanmaz);</li>
 <li>erişimi kurtarmak için belirttiyseniz e-posta adresiniz;</li>
-<li>planınız, tarama, ses kaydı ve içe aktarma sayaçları ve varsa Google Play aboneliğinizin durumu.</li>
+<li>yapay zekâ ile tanıma ve içe aktarma sayaçları ve daha önce olduysa Google Play aboneliğinizin durumu.</li>
 </ul>
 <p>Her kullanıcının verileri ayrı bir veritabanında, fiş fotoğrafları ayrı bir klasördedir. Diğer kullanıcılar bunları açamaz. Uçtan uca şifreleme yoktur: geliştirici sunucuyu yönetir ve verilere teknik olarak erişebilir; bu erişimi yalnızca hizmetin çalışması için veya siz yardım istediğinizde kullanır.</p>
 <p><strong>Ortak gruplar.</strong> Grup üyeleri kullanıcı adınızı, ortak alışveriş listesini ve grupla paylaştığınız alışverişleri görür: açıklama, tutar, tarih, kimin ödediği ve nasıl bölüşüldüğü. Diğer işlemlerinizi ve fiş fotoğraflarınızı görmezler.</p>
@@ -28,11 +28,13 @@ title: "Gizlilik Politikası"
 <p>Uygulama kamerayı fiş fotoğrafı çekmek için, yalnızca sizin seçtiğiniz fotoğraf ve dosyaları, mikrofonu ise yalnızca sesli giriş yaptığınızda kullanır.</p>
 <ul>
 <li>1.5 ve sonraki sürümlerde, Android 9 veya üzerinde fişi önce telefonun kendisi okur (Türkçe, Rusça ve Özbekçe fişler). Bunun için fotoğraf yapay zekâ servislerine gönderilmez. Telefon sonuçtan emin değilse uygulama, fotoğrafı yapay zekâya göndermek mi yoksa verileri elle düzeltmek mi istediğinizi sorar. Ayarlarda “her zaman gönder” veya “hiçbir zaman” seçebilirsiniz. Arka planda taramayı yalnızca yapay zekâ yapar, bu yüzden o da ancak sizin izninizle başlar. Fotoğrafın bir kopyası ve tanınan veriler sunucumuzda saklanır.</li>
-<li>Yapay zekâya gönderilmesine izin verdiğiniz fiş fotoğrafları ve PDF dekontların metni <strong>Google Gemini</strong>'ye, kullanılamazsa <strong>OpenRouter</strong> üzerinden yedek modellere gider. 1.5'ten eski sürümlerde, Android 9'dan eski telefonlarda ve web sürümünde telefon fişleri kendisi okuyamaz; taranan fişi yalnızca bu servisler tanır.</li>
-<li>Ses kayıtları, kategori adlarınızla birlikte yalnızca Google Gemini'ye gönderilir. Kayıt sunucumuzda saklanmaz.</li>
+<li>Yapay zekâya gönderilmesine izin verdiğiniz fiş fotoğraflarını <strong>Cloudflare Workers AI</strong> işler. 1.5'ten eski sürümlerde, Android 9'dan eski telefonlarda ve web sürümünde telefon fişleri kendisi okuyamaz; taranan fişi yalnızca bu servis tanır.</li>
+<li><strong>Ses.</strong> Dili indirdiyseniz konuşma telefonda tanınır ve kayıt telefondan çıkmaz. Dil dosyası (31–34 MB) bir kez GitHub'dan indirilir; GitHub IP adresinizi görür. Dosya yoksa telefonun yerleşik konuşma tanıması kullanılır; bu, sesi kendi kurallarına göre Google'a (iPhone'da Apple'a) gönderebilir. 1.5.1'den eski sürümler ve web sürümü kaydı sunucumuza gönderir; sunucu onu Cloudflare Workers AI'a iletir ve kendisi saklamaz.</li>
+<li><strong>PDF dekontlar.</strong> Bunları telefon okur. Okuyamazsa uygulama ayrıca sormadan dosyayı sunucumuza gönderir ve metni Cloudflare Workers AI işler. 1.5.1'den eski sürümlerde ve web sürümünde bu her zaman böyledir.</li>
+<li><strong>Telefonun anlayamadıkları.</strong> Telefon cümlenizde tutar bulamazsa veya bir PDF dekontu okuyamazsa, o cümlenin veya dekontun tam metni otomatik olarak sunucumuza gönderilir. Dekontta isimler, hesap numaraları ve tutarlar bulunabilir. Bu örneklerle uygulamaya yeni bankaları ve ifadeleri öğretiriz. Örnekler kullanıcı adınız ve hesap numaranız olmadan saklanır, bu yüzden hesabınızı sildiğinizde bulunamazlar; 90 gün sonra otomatik olarak silinirler.</li>
 <li>Banka ekstreleri yapay zekâ servislerine gönderilmez; onları uygulama ve sunucumuz okur.</li>
 </ul>
-<p>Şu anda bu servislerin ücretsiz planlarını kullanıyoruz. Koşullarına göre sağlayıcılar aldıkları verileri ürünlerini geliştirmek ve modellerini eğitmek için kullanabilir; Google'da bu veriler insanlar tarafından incelenebilir. PDF dekontlarda genellikle isimler ve hesap numaraları bulunur, bu yüzden gizli kalmasını istediğiniz belgeleri göndermeyin.</p>
+<p>Cloudflare, belgelerinde bu verileri yapay zekâ modellerini eğitmek için kullanmadığını ve yanıtı döndürdükten sonra saklamadığını belirtir. Sunucuları farklı ülkelerde bulunabilir. PDF dekontlarda genellikle isimler ve hesap numaraları bulunur, bu yüzden gizli kalmasını istediğiniz belgeleri göndermeyin.</p>
 <div class="note"><p>Fişinizin veya ses kaydınızın üçüncü taraf servislere gitmesini istemiyorsanız işlemi elle girin. Bu durumda tanıma başlatılmaz.</p></div>
 <h2>3. Hata Raporları</h2>
 <p>Uygulama çökmeleri toplamak için <strong>Sentry</strong> kullanır: hata türü, koddaki konum, uygulama sürümü ve cihaz modeli. Bu, çökmeleri bulup düzeltmek için gereklidir.</p>
@@ -40,7 +42,7 @@ title: "Gizlilik Politikası"
 <h2>4. E-posta ve Ödeme</h2>
 <p>Şifre kurtarma için e-posta belirttiyseniz, kod içeren e-posta <strong>Brevo</strong> servisi aracılığıyla gönderilir. Yalnızca alıcının adresi ve kod metni aktarılır. Uygulama bülten veya pazarlama e-postaları göndermez.</p>
 <p>Desteğe yazarsanız mesajınız geliştiricinin Gmail posta kutusuna ulaşır.</p>
-<p>Premium aboneliği <strong>Google Play</strong> üzerinden ödenir. Kart bilgilerinizi görmeyiz. Sunucu Google'dan satın alma kodunu, planı, bitiş tarihini ve abonelik durumunu alır; Google'a ise kim olduğunuzu göstermeyen rastgele bir hesap numarası iletir.</p>
+<p>Projeyi gönüllü olarak destekleyebilirsiniz; bu hiçbir özelliği açmaz. Google Play sürümünde ödemeyi Google alır: sunucumuz ödeme hakkında hiçbir bilgi almaz, geliştirici siparişi Google Play Console'da görür. Web sitesinde destek ayrı bir servis üzerinden yapılır; bu servis bize adınızı, mesajınızı ve tutarı gösterebilir. Kart bilgilerinizi hiçbir zaman görmeyiz.</p>
 <h2>5. Bildirimler</h2>
 <p>Gider ekleme ve planlanan ödeme hatırlatıcılarını telefonunuzun işletim sistemi telefonun kendisinde oluşturur. Push bildirim sunucuları kullanılmaz.</p>
 <h2>6. Uygulamada Olmayanlar</h2>

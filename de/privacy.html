@@ -5,7 +5,7 @@ lang: de
 title: "Datenschutzerklärung"
 ---
 <h1>Datenschutzerklärung</h1>
-<div class="effective-date">Gültig ab: 27. Dezember 2026</div>
+<div class="effective-date">Gültig ab: 30. Dezember 2026</div>
 <p>Der Entwickler von ClearSlip respektiert Ihre Privatsphäre. Im Folgenden wird beschrieben, welche Daten die App erfasst, wohin sie fließen und wie Sie diese löschen können.</p>
 <h2>1. Wo Daten gespeichert werden</h2>
 <p>ClearSlip wird von einem unabhängigen Entwickler gemacht, der bei Google Play als <strong>mrcsLabs</strong> geführt wird. Die App arbeitet mit dem eigenen Server des Entwicklers, dort werden Ihre Daten gespeichert. Verbindungen zum Server laufen über <strong>Cloudflare</strong>, das die Übertragung verschlüsselt und vor Angriffen schützt; Ihre Finanzdaten werden dort nicht gespeichert. Antwortet dieser Weg nicht, nutzt die App eine Ersatzverbindung über <strong>Tailscale</strong>.</p>
@@ -17,7 +17,7 @@ title: "Datenschutzerklärung"
 <li>Einstellungen: Währung, Sprache, Budgetlimits, Vorlagen, Einkaufsliste;</li>
 <li>Benutzername, Passwort-Hash und Hash des Wiederherstellungscodes (Passwort und Code selbst werden nicht gespeichert);</li>
 <li>E-Mail-Adresse, falls zur Wiederherstellung angegeben;</li>
-<li>Ihr Tarif, Zähler für Scans, Spracheingaben und Importe sowie der Status eines Google-Play-Abos, falls vorhanden.</li>
+<li>Zähler für KI-Erkennungen und Importe sowie der Status eines Google-Play-Abos, falls Sie je eines hatten.</li>
 </ul>
 <p>Die Daten jedes Benutzers liegen in einer eigenen Datenbank, Belegfotos in einem eigenen Ordner. Andere Benutzer können sie nicht öffnen. Es gibt keine Ende-zu-Ende-Verschlüsselung: Der Entwickler betreibt den Server und kann technisch auf die Daten zugreifen; er tut dies nur, um den Dienst am Laufen zu halten oder wenn Sie um Hilfe bitten.</p>
 <p><strong>Gemeinsame Gruppen.</strong> Gruppenmitglieder sehen Ihren Benutzernamen, die gemeinsame Einkaufsliste und die Einkäufe, die Sie mit der Gruppe teilen: Beschreibung, Betrag, Datum, wer bezahlt hat und wie aufgeteilt wird. Ihre übrigen Transaktionen und Belegfotos sehen sie nicht.</p>
@@ -28,11 +28,13 @@ title: "Datenschutzerklärung"
 <p>Die App nutzt die Kamera, um Belege zu fotografieren, nur die Fotos und Dateien, die Sie selbst auswählen, und das Mikrofon nur, wenn Sie die Spracheingabe verwenden.</p>
 <ul>
 <li>Ab Version 1.5 liest unter Android 9 oder neuer zuerst das Telefon selbst den Beleg (türkische, russische und usbekische Belege). Dafür wird das Foto nicht an KI-Dienste gesendet. Ist das Telefon beim Ergebnis unsicher, fragt die App, ob das Foto an die KI gesendet oder die Daten von Hand korrigiert werden sollen. In den Einstellungen können Sie „immer senden“ oder „nie“ wählen. Das Scannen im Hintergrund übernimmt nur die KI, daher startet es ebenfalls nur mit Ihrer Erlaubnis. Eine Kopie des Fotos und die erkannten Daten werden auf unserem Server gespeichert.</li>
-<li>Belegfotos, deren Versand an die KI Sie erlauben, und der Text von PDF-Überweisungsbelegen gehen an <strong>Google Gemini</strong> oder, wenn es nicht verfügbar ist, über <strong>OpenRouter</strong> an Ersatzmodelle. In Versionen vor 1.5, auf Android unter 9 und in der Webversion kann das Telefon Belege nicht selbst lesen; ein gescannter Beleg wird dort nur von diesen Diensten erkannt.</li>
-<li>Sprachaufnahmen werden nur an Google Gemini gesendet, zusammen mit den Namen Ihrer Kategorien. Die Aufnahme wird auf unserem Server nicht gespeichert.</li>
+<li>Belegfotos, deren Versand an die KI Sie erlauben, verarbeitet <strong>Cloudflare Workers AI</strong>. In Versionen vor 1.5, auf Android unter 9 und in der Webversion kann das Telefon Belege nicht selbst lesen, daher erkennt einen gescannten Beleg nur dieser Dienst.</li>
+<li><strong>Sprache.</strong> Wenn Sie die Sprache herunterladen, wird das Gesprochene auf dem Telefon erkannt und die Aufnahme verlässt es nicht. Die Sprachdatei (31–34 MB) wird einmal von GitHub geladen; GitHub sieht dabei Ihre IP-Adresse. Ohne sie wird die im Telefon eingebaute Spracherkennung verwendet; sie kann den Ton nach eigenen Regeln an Google (auf dem iPhone an Apple) senden. Versionen vor 1.5.1 und die Webversion senden die Aufnahme an unseren Server, der sie an Cloudflare Workers AI weitergibt und selbst nicht speichert.</li>
+<li><strong>PDF-Überweisungsbelege.</strong> Das Telefon liest sie selbst. Gelingt das nicht, sendet die App die Datei ohne weitere Nachfrage an unseren Server, und Cloudflare Workers AI verarbeitet den Text. In Versionen vor 1.5.1 und in der Webversion geschieht das immer.</li>
+<li><strong>Was das Telefon nicht verstanden hat.</strong> Findet das Telefon in Ihrem Satz keinen Betrag oder kann es einen PDF-Beleg nicht lesen, wird der vollständige Text dieses Satzes oder Belegs automatisch an unseren Server gesendet. Ein Beleg kann Namen, Kontonummern und Beträge enthalten. Mit diesen Beispielen bringen wir der App neue Banken und Ausdrücke bei. Sie werden ohne Ihren Benutzernamen und ohne die Nummer Ihres ClearSlip-Kontos gespeichert; deshalb können wir sie beim Löschen des Kontos nicht finden. Nach 90 Tagen werden sie automatisch gelöscht.</li>
 <li>Kontoauszüge werden nicht an KI-Dienste gesendet: Die App und unser Server lesen sie.</li>
 </ul>
-<p>Derzeit nutzen wir die kostenlosen Tarife dieser Dienste. Nach deren Bedingungen dürfen die Anbieter das Empfangene zur Verbesserung ihrer Produkte und zum Training von Modellen verwenden, und bei Google können Menschen es prüfen. Ein PDF-Überweisungsbeleg enthält meist Namen und Kontonummern; senden Sie daher keine Dokumente, die vertraulich bleiben sollen.</p>
+<p>Cloudflare gibt in seiner Dokumentation an, diese Daten nicht zum Training von KI-Modellen zu verwenden und sie nach der Antwort nicht aufzubewahren. Die Server können in verschiedenen Ländern stehen. Ein PDF-Überweisungsbeleg enthält meist Namen und Kontonummern; senden Sie daher keine Dokumente, die vertraulich bleiben sollen.</p>
 <div class="note"><p>Wenn Sie einen Beleg oder eine Aufnahme nicht an Drittanbieter senden möchten, erfassen Sie die Transaktion manuell. Die Erkennung wird dann nicht ausgelöst.</p></div>
 <h2>3. Fehlerberichte</h2>
 <p>Die App verwendet <strong>Sentry</strong> zur Erfassung von Absturzdaten: Fehlerart, Code-Position, App-Version und Gerätemodell. Dies dient dem Finden und Beheben von Fehlern.</p>
@@ -40,7 +42,7 @@ title: "Datenschutzerklärung"
 <h2>4. E-Mail und Zahlungen</h2>
 <p>Wenn Sie eine E-Mail zur Passwortwiederherstellung angegeben haben, wird der Code per <strong>Brevo</strong> versendet. Es werden lediglich die Empfängeradresse und der Text des Codes übermittelt. Die App versendet keine Newsletter oder Marketing-E-Mails.</p>
 <p>Wenn Sie dem Support schreiben, kommt Ihre Nachricht im Gmail-Postfach des Entwicklers an.</p>
-<p>Das Premium-Abo wird über <strong>Google Play</strong> bezahlt. Ihre Kartendaten sehen wir nicht. Der Server erhält von Google die Kaufkennung, den Tarif, dessen Ablaufdatum und Status und übermittelt Google eine zufällige Kontonummer, die nicht verrät, wer Sie sind.</p>
+<p>Sie können das Projekt freiwillig unterstützen; das schaltet nichts frei. In der Google-Play-Version wickelt Google die Zahlung ab: Unser Server erhält darüber nichts, der Entwickler sieht die Bestellung in der Google Play Console. Auf der Website läuft die Unterstützung über einen eigenen Dienst, der uns Ihren Namen, Ihre Nachricht und den Betrag anzeigen kann. Ihre Kartendaten sehen wir nie.</p>
 <h2>5. Benachrichtigungen</h2>
 <p>Erinnerungen an das Eintragen von Ausgaben und an geplante Zahlungen erstellt das Betriebssystem direkt auf Ihrem Telefon. Es werden keine Push-Server verwendet.</p>
 <h2>6. Was die App nicht enthält</h2>

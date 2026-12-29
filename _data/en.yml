@@ -7,8 +7,8 @@ nav_how: "How it works"
 nav_privacy: "Privacy"
 nav_faq: "Questions"
 
-version: "1.5.0"
-version_note: "Version 1.5.0 for Android, free"
+version: "1.5.1"
+version_note: "Version 1.5.1 for Android, free"
 dl_text: "Download APK"
 dl_short: "Download"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -31,7 +31,7 @@ features:
     text: "Amount, date, store, items and category are filled in from a photo. A receipt in another currency is converted to the account's currency. Your phone reads Turkish, Russian and Uzbek receipts itself on Android 9 or newer. If it is not sure, you decide whether to send the photo to AI."
   - icon: bank
     title: "Import bank statements"
-    text: "Load a Ziraat Bankası or VakıfBank statement (Excel or PDF) and each line is matched to your receipts, with bank fees attached. PDF transfer receipts from any bank are read too."
+    text: "Load a Ziraat Bankası or VakıfBank statement (Excel or PDF) and each line is matched to your receipts, with bank fees attached. The phone itself reads PDF transfer receipts."
   - icon: currency
     title: "Any currency, and gold"
     text: "Keep cash, cards, savings and credit cards in different currencies. Totals use current exchange rates, which are approximate."
@@ -40,16 +40,16 @@ features:
     text: "Set a monthly limit for a category and see what is left. Mark a recurring payment as paid and the expense is added for you."
   - icon: chart
     title: "Clear analytics"
-    text: "Spending by category for the week and month is free. Stores, products and price changes from receipt to receipt are part of Premium in new versions."
+    text: "Spending by category, store and product, for a week, month, quarter or year, and how prices change from receipt to receipt."
   - icon: cart
     title: "Shopping list"
-    text: "Plan what to buy with price estimates from your own past receipts, and share a list with your group so everyone sees who buys what."
+    text: "Plan what to buy and share a list with your group so everyone sees who buys what. For products with Turkish names the app suggests a price from your past receipts."
   - icon: users
     title: "Shared costs and debts"
     text: "Split a purchase with family or friends — equally or by receipt items — see who owes whom and keep track of money you lent or borrowed."
   - icon: bolt
-    title: "One-tap entries"
-    text: "Save regular payments, like a bus fare, as templates. Add them in the app or from a home screen widget."
+    title: "By voice or in one tap"
+    text: "Say “coffee 95 lira” and the expense is filled in. Save regular payments, like a bus fare, as templates and add them from the app or a home screen widget."
 
 interface_title: "What it looks like"
 shots: ["Accounts", "Transactions", "New expense", "Voice input", "Analytics", "Shared expenses", "Shopping list", "Templates"]
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip is developed by one person and shows no ads. Here is ex
 privacy_more: "Read the privacy policy"
 privacy:
   - "Data is kept on the developer's own server, in a separate database for each user. Group members see only what you share with the group. No ads and no advertising trackers."
-  - "From version 1.5 the phone reads a receipt first, and its photo goes to an outside AI service only if you allow it. In older versions scanned receipts always go to AI, and on Android below 9 only AI can read them. AI here means Google Gemini or a backup model through OpenRouter; voice notes and PDF transfer receipts are also read by AI, voice notes by Google Gemini only. These services may use what they receive to train their models."
+  - "Receipts, voice and PDF transfer receipts are read by the phone first. If it is not sure about a receipt, the photo goes to AI only if you allow it. AI runs on Cloudflare's servers; Cloudflare states that it does not train models on this data and does not keep it after answering. The text of a phrase or PDF receipt that the phone could not understand is saved on our server for 90 days, so that we can teach the app to read it."
   - "Crash reports (Sentry) contain no amounts or receipt photos. The name of a shop can appear in their technical log."
   - "You can delete your account from the app at any time. Purchases you shared with a group stay visible to its members."
 
@@ -85,13 +85,13 @@ install:
 faq_title: "Questions"
 faq:
   - q: "Is ClearSlip free?"
-    a: "The main features are free and there are no ads: accounts, transactions, budgets and recurring payments have no limits. A free account has 5 receipt scans and 10 voice entries a day, 1 statement import a month and 1 shared group of your own. Without an account it is 3 scans and 5 voice entries a day. A new account gets 14 days of Premium, counted from the day it was created: 50 scans and 100 voice entries a day, with no limit on imports and groups. No card is needed, and nothing is charged afterwards. In new versions, free analytics shows categories for the week and month; stores, products, reports, and quarter and year periods are part of Premium. The Premium subscription through Google Play is still being tested and is not on sale to everyone yet. The planned price is $1.99 a month or $19.99 a year; Google Play shows the price in your currency. Receipts that the phone reads itself in version 1.5 do not use up the daily scans."
+    a: "Yes. All features are open to everyone, with no ads and no subscription. Only AI recognition has a daily limit, and anything the phone reads itself does not count. If the app helps you, you can support the project. It is voluntary and changes nothing in the app."
   - q: "Is there an iPhone version?"
     a: "Not yet. For now ClearSlip is available for Android only."
   - q: "Does it work without internet?"
-    a: "Yes. Accounts and transactions open from your phone, and anything you add, edit or delete offline is kept and sent as soon as the connection returns. In version 1.5, receipts that the phone reads itself also work offline. AI recognition and statement import need internet."
+    a: "Yes. Accounts and transactions open from your phone, and anything you add, edit or delete offline is kept and sent as soon as the connection returns. Receipts and PDF transfer receipts that the phone reads itself also work offline, and so does voice once you download the language. AI recognition and statement import need internet."
   - q: "Which banks are supported?"
-    a: "Full statement import works with Ziraat Bankası and VakıfBank; PDF statements from other banks are read when they contain a table. PDF transfer receipts are read by AI, and accounts at any bank can be kept by hand."
+    a: "Full statement import works with Ziraat Bankası and VakıfBank; PDF statements from other banks are read when they contain a table. The phone reads PDF transfer receipts; they were tested with Ziraat Bankası, VakıfBank and Yapı Kredi. Accounts at any bank can be kept by hand."
   - q: "How accurate is receipt recognition?"
     a: "Clear receipts are read well, but mistakes are possible on faded or crumpled paper, so check the result before saving. In version 1.5 the phone reads the receipt first; if it is not sure, the app asks whether to send the photo to AI or fix it by hand. Russian and Uzbek receipts have been tested less than Turkish ones so far."
   - q: "How do I delete my data?"
@@ -99,6 +99,8 @@ faq:
 
 changelog_title: "What's new"
 changelog:
+  - date: "1.5.1, December 2026"
+    text: "Voice is recognized on the phone: download the language once and it works offline. The phone also reads PDF transfer receipts. A new spending widget for the home screen. All features are open to everyone, and Premium is gone. Analytics shows stores and products inside categories. In the camera, tap the screen to focus. Sign-in expires after 90 days without use, and you can sign out of your other devices on the Account screen."
   - date: "1.5.0, December 2026"
     text: "The phone now reads Turkish, Russian and Uzbek receipts itself on Android 9 or newer. If it is not sure, the app asks whether to send the photo to AI or fix it by hand, and in settings you can choose always or never. The shopping list has moved to Plans, and shared expenses and templates are easier to find. When you add an expense, the app suggests a category and an account from your history. Debts to one person in different currencies are now offset. You can lock the app with your fingerprint or the phone's PIN and turn on reminders for planned payments. The Premium plan has been added."
   - date: "1.3.1, November 2026"

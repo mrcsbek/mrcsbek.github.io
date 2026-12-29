@@ -5,7 +5,7 @@ lang: uz
 title: "Maxfiylik siyosati"
 ---
 <h1>Maxfiylik siyosati</h1>
-<div class="effective-date">Kuchga kirish sanasi: 2026-yil 27-dekabr</div>
+<div class="effective-date">Kuchga kirish sanasi: 2026-yil 30-dekabr</div>
 <p>ClearSlip ilovasi ishlab chiqaruvchisi sizning maxfiyligingizni hurmat qiladi. Quyida ilova qanday ma'lumotlarni to'plashi, ular qayerga borishi va ularni qanday o'chirish mumkinligi tasvirlangan.</p>
 <h2>1. Ma'lumotlar qayerda saqlanadi</h2>
 <p>ClearSlip'ni mustaqil ishlab chiquvchi yaratadi, Google Play'da u <strong>mrcsLabs</strong> nomi bilan ko'rsatilgan. Ilova ishlab chiquvchining o'z serveri bilan ishlaydi va ma'lumotlaringiz shu serverda saqlanadi. Serverga ulanishlar <strong>Cloudflare</strong> orqali o'tadi: u uzatishni shifrlaydi va hujumlardan himoya qiladi, lekin moliyaviy ma'lumotlaringizni saqlamaydi. Bu yo'l javob bermasa, ilova <strong>Tailscale</strong> orqali zaxira ulanishdan foydalanadi.</p>
@@ -17,7 +17,7 @@ title: "Maxfiylik siyosati"
 <li>sozlamalar: valyuta, til, byudjet limitlari, shablonlar, xaridlar ro'yxati;</li>
 <li>foydalanuvchi nomi, parol xeshi va tiklash kodi xeshi (parol va kodning o'zi saqlanmaydi);</li>
 <li>kirishni tiklash uchun ko'rsatgan bo'lsangiz, elektron pochta manzili;</li>
-<li>tarifingiz, skanerlar, ovozli yozuvlar va importlar hisoblagichlari hamda Google Play obunasi bo'lsa, uning holati.</li>
+<li>sun'iy intellekt orqali aniqlash va importlar hisoblagichlari hamda ilgari bo'lgan bo'lsa, Google Play obunasining holati.</li>
 </ul>
 <p>Har bir foydalanuvchining ma'lumotlari alohida bazada, chek suratlari alohida papkada turadi. Boshqa foydalanuvchilar ularni ocha olmaydi. Boshdan-oxir shifrlash yo'q: ishlab chiquvchi serverni boshqaradi va texnik jihatdan ma'lumotlarga kira oladi. Bundan faqat xizmat ishlashi uchun yoki siz yordam so'raganingizda foydalanadi.</p>
 <p><strong>Umumiy guruhlar.</strong> Guruh a'zolari foydalanuvchi nomingizni, umumiy xaridlar ro'yxatini va guruh bilan bo'lishgan xaridlaringizni ko'radi: tavsif, summa, sana, kim to'lagani va qanday bo'lingani. Boshqa amallaringiz va chek suratlari ularga ko'rinmaydi.</p>
@@ -28,11 +28,13 @@ title: "Maxfiylik siyosati"
 <p>Ilova kameradan chekni suratga olish uchun, faqat o'zingiz tanlagan surat va fayllardan, mikrofondan esa faqat ovozli kiritish vaqtida foydalanadi.</p>
 <ul>
 <li>1.5 va undan keyingi versiyalarda, Android 9 yoki undan yangi telefonlarda chekni avval telefonning o'zi o'qiydi (turkcha, ruscha va o'zbekcha cheklar). Buning uchun surat sun'iy intellekt xizmatlariga yuborilmaydi. Telefon natijaga ishonchi komil bo'lmasa, ilova suratni sun'iy intellektga yuborish yoki ma'lumotlarni qo'lda tuzatishni so'raydi. Sozlamalarda «doim yuborish» yoki «hech qachon»ni tanlash mumkin. Fonda skanerlashni faqat sun'iy intellekt bajaradi, shuning uchun u ham faqat ruxsatingiz bilan boshlanadi. Suratning nusxasi va aniqlangan ma'lumotlar serverimizda saqlanadi.</li>
-<li>Sun'iy intellektga yuborishga ruxsat bergan chek suratlaringiz va PDF o'tkazma kvitansiyalari matni <strong>Google Gemini</strong>'ga, u mavjud bo'lmasa, <strong>OpenRouter</strong> orqali zaxira modellarga yuboriladi. 1.5 dan oldingi versiyalarda, Android 9 dan past telefonlarda va veb-versiyada telefon cheklarni o'zi o'qiy olmaydi, shuning uchun skanerlangan chekni faqat shu xizmatlar aniqlaydi.</li>
-<li>Ovozli yozuvlar kategoriyalaringiz nomlari bilan birga faqat Google Gemini'ga yuboriladi. Yozuv serverimizda saqlanmaydi.</li>
+<li>Sun'iy intellektga yuborishga ruxsat bergan chek suratlaringizni <strong>Cloudflare Workers AI</strong> qayta ishlaydi. 1.5 dan oldingi versiyalarda, Android 9 dan past telefonlarda va veb-versiyada telefon cheklarni o'zi o'qiy olmaydi, shuning uchun skanerlangan chekni faqat shu xizmat aniqlaydi.</li>
+<li><strong>Ovoz.</strong> Tilni yuklab olgan bo'lsangiz, nutq telefonning o'zida aniqlanadi va yozuv undan chiqmaydi. Til fayli (31–34 MB) bir marta GitHub'dan yuklanadi, GitHub IP-manzilingizni ko'radi. Usiz telefonga o'rnatilgan nutqni aniqlash ishlaydi; u ovozni o'z qoidalariga ko'ra Google'ga (iPhone'da Apple'ga) yuborishi mumkin. 1.5.1 dan oldingi versiyalar va veb-versiya yozuvni serverimizga yuboradi, server uni Cloudflare Workers AI'ga uzatadi va o'zida saqlamaydi.</li>
+<li><strong>PDF kvitansiyalar.</strong> Ularni telefonning o'zi o'qiydi. O'qiy olmasa, ilova alohida so'ramasdan faylni serverimizga yuboradi va matnini Cloudflare Workers AI qayta ishlaydi. 1.5.1 dan oldingi versiyalarda va veb-versiyada doim shunday bo'ladi.</li>
+<li><strong>Telefon tushunmagan narsalar.</strong> Telefon iborangizda summani topmasa yoki PDF kvitansiyani o'qiy olmasa, shu ibora yoki kvitansiyaning to'liq matni avtomatik ravishda serverimizga yuboriladi. Kvitansiyada ismlar, hisob raqamlari va summalar bo'lishi mumkin. Bu misollar yordamida ilovani yangi banklar va iboralarga o'rgatamiz. Ular foydalanuvchi nomi va akkaunt raqamisiz saqlanadi, shuning uchun akkaunt o'chirilganda ularni topib bo'lmaydi; 90 kundan keyin ular avtomatik o'chiriladi.</li>
 <li>Bank ko'chirmalari sun'iy intellekt xizmatlariga yuborilmaydi: ularni ilova va serverimiz o'qiydi.</li>
 </ul>
-<p>Hozir biz bu xizmatlarning bepul tariflaridan foydalanamiz. Shartlariga ko'ra, provayderlar olgan ma'lumotlaridan mahsulotlarini yaxshilash va modellarini o'qitish uchun foydalanishi mumkin, Google'da esa ularni odamlar ko'rib chiqishi mumkin. PDF o'tkazma kvitansiyasida odatda ismlar va hisob raqamlari bo'ladi, shuning uchun sir saqlamoqchi bo'lgan hujjatlaringizni yubormang.</p>
+<p>Cloudflare o'z hujjatlarida bu ma'lumotlardan sun'iy intellekt modellarini o'qitish uchun foydalanmasligini va javob qaytargandan keyin ularni saqlamasligini bildiradi. Uning serverlari turli mamlakatlarda joylashgan bo'lishi mumkin. PDF o'tkazma kvitansiyasida odatda ismlar va hisob raqamlari bo'ladi, shuning uchun sir saqlamoqchi bo'lgan hujjatlaringizni yubormang.</p>
 <div class="note"><p>Chek yoki ovozli yozuv uchinchi tomon xizmatlariga borishini xohlamasangiz, amalni qo'lda kiriting. Bunda aniqlash ishga tushmaydi.</p></div>
 <h2>3. Xatolar haqida hisobotlar</h2>
 <p>Ilova nosozliklar haqida ma'lumot yig'ish uchun <strong>Sentry</strong>'dan foydalanadi: xato turi, kodDagi joylashuvi, ilova versiyasi va qurilma modeli. Bu xatoliklarni topish va bartaraf etish uchun kerak.</p>
@@ -40,7 +42,7 @@ title: "Maxfiylik siyosati"
 <h2>4. Elektron pochta va to'lov</h2>
 <p>Parolni tiklash uchun pochta ko'rsatgan bo'lsangiz, kod bilan xat <strong>Brevo</strong> xizmati orqali yuboriladi. Unga faqat qabul qiluvchining manzili va kodli xat matni uzatiladi. Ilova reklama va marketing xatlarini yubormaydi.</p>
 <p>Yordam xizmatiga yozsangiz, xatingiz ishlab chiquvchining Gmail pochta qutisiga keladi.</p>
-<p>Premium obunasi <strong>Google Play</strong> orqali to'lanadi. Kartangiz ma'lumotlarini biz ko'rmaymiz. Server Google'dan xarid raqami, tanlangan reja, muddat va obuna holatini oladi, Google'ga esa kimligingizni bildirmaydigan tasodifiy hisob raqamini uzatadi.</p>
+<p>Loyihani ixtiyoriy ravishda qo'llab-quvvatlash mumkin, bu hech qanday funksiyani ochmaydi. Google Play versiyasida to'lovni Google qabul qiladi: serverimiz u haqda hech narsa olmaydi, ishlab chiquvchi buyurtmani Google Play Console'da ko'radi. Saytda qo'llab-quvvatlash alohida xizmat orqali amalga oshadi, u bizga ismingiz, xabaringiz va summani ko'rsatishi mumkin. Kartangiz ma'lumotlarini biz ko'rmaymiz.</p>
 <h2>5. Bildirishnomalar</h2>
 <p>Xarajatlarni kiritish va rejalashtirilgan to‘lovlar haqidagi eslatmalarni operatsion tizim telefonning o‘zida yaratadi. Push-xabarnoma serverlaridan foydalanilmaydi.</p>
 <h2>6. Ilovada nimalar yo'q</h2>

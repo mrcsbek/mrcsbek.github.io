@@ -7,8 +7,8 @@ nav_how: "Qanday ishlaydi"
 nav_privacy: "Maxfiylik"
 nav_faq: "Savollar"
 
-version: "1.5.0"
-version_note: "Android uchun 1.5.0 versiya, bepul"
+version: "1.5.1"
+version_note: "Android uchun 1.5.1 versiya, bepul"
 dl_text: "APK yuklab olish"
 dl_short: "Yuklab olish"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -31,7 +31,7 @@ features:
     text: "Summa, sana, do'kon, mahsulotlar va kategoriya suratdan to'ldiriladi. Boshqa valyutadagi chek hisob valyutasiga o'tkaziladi. Android 9 va undan yangi telefonlarda turkcha, ruscha va o'zbekcha cheklarni telefonning o'zi o'qiydi. U ishonchsiz bo'lsa, suratni sun'iy intellektga yuborish-yubormaslikni siz hal qilasiz."
   - icon: bank
     title: "Ko'chirmalarni import qilish"
-    text: "Ziraat Bankası yoki VakıfBank ko'chirmasini (Excel yoki PDF) yuklang: har bir qator cheklaringiz bilan solishtiriladi, bank komissiyalari operatsiyalarga biriktiriladi. Istalgan bankning PDF o'tkazma kvitansiyalari ham o'qiladi."
+    text: "Ziraat Bankası yoki VakıfBank ko'chirmasini (Excel yoki PDF) yuklang: har bir qator cheklaringiz bilan solishtiriladi, bank komissiyalari operatsiyalarga biriktiriladi. PDF o'tkazma kvitansiyalarini telefonning o'zi o'qiydi."
   - icon: currency
     title: "Istalgan valyuta va oltin"
     text: "Naqd pul, kartalar, jamg'armalar va kredit kartalarini turli valyutalarda yuriting. Jami joriy kurs bo'yicha hisoblanadi, kurs taxminiy."
@@ -40,16 +40,16 @@ features:
     text: "Kategoriyaga oylik limit qo'ying va qancha qolganini ko'ring. Muntazam to'lovni to'langan deb belgilang, xarajat o'zi qo'shiladi."
   - icon: chart
     title: "Tushunarli tahlil"
-    text: "Hafta va oy uchun kategoriyalar bo‘yicha xarajatlar bepul. Do‘konlar, mahsulotlar va narxning chekdan chekka o‘zgarishi yangi versiyalarda Premium tarkibiga kiradi."
+    text: "Hafta, oy, chorak yoki yil uchun kategoriyalar, do'konlar va mahsulotlar bo'yicha xarajatlar hamda narxning chekdan chekka o'zgarishi."
   - icon: cart
     title: "Xaridlar ro'yxati"
-    text: "O'tgan cheklaringiz asosidagi taxminiy narxlar bilan xaridlarni rejalashtiring va guruh bilan umumiy ro'yxat yuriting — kim nima olishi ko'rinadi."
+    text: "Xaridlarni rejalashtiring va guruh bilan umumiy ro'yxat yuriting: kim nima olishi ko'rinadi. Turkcha nomli mahsulotlar uchun ilova o'tgan cheklaringiz asosida taxminiy narxni ko'rsatadi."
   - icon: users
     title: "Umumiy xarajatlar va qarzlar"
     text: "Xaridni oila yoki do'stlar bilan teng yoki chek pozitsiyalari bo'yicha bo'lishing, kim kimga qarzdorligini ko'ring, bergan va olgan qarzlaringizni kuzating."
   - icon: bolt
-    title: "Bir bosishda yozuv"
-    text: "Avtobus yo'l haqi kabi muntazam to'lovlarni shablon sifatida saqlang. Ularni ilovadan yoki bosh ekran vidjetidan qo'shing."
+    title: "Ovoz bilan yoki bir bosishda"
+    text: "«Qahva 95 lira» deng, xarajat o'zi to'ladi. Yo'l haqi kabi doimiy to'lovlarni shablon qilib saqlang va ilovadan yoki bosh ekrandagi vidjetdan qo'shing."
 
 interface_title: "Ko'rinishi"
 shots: ["Hisoblar", "Operatsiyalar", "Yangi xarajat", "Ovozli kiritish", "Tahlil", "Umumiy xarajatlar", "Xaridlar ro'yxati", "Shablonlar"]
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip'ni bir kishi ishlab chiqadi, ilovada reklama yo'q. Ma'l
 privacy_more: "Maxfiylik siyosatini o'qish"
 privacy:
   - "Ma'lumotlar ishlab chiquvchining o'z serverida, har bir foydalanuvchi uchun alohida bazada saqlanadi. Guruh a'zolari faqat guruh bilan bo'lishganingizni ko'radi. Reklama va reklama kuzatuvchilari yo'q."
-  - "1.5 versiyadan boshlab chekni avval telefonning o'zi o'qiydi, surat tashqi sun'iy intellekt xizmatiga faqat ruxsatingiz bilan yuboriladi. Eski versiyalarda skanerlangan cheklar doim sun'iy intellektga yuboriladi, Android 9 dan past telefonlarda esa ularni faqat sun'iy intellekt o'qiy oladi. Bu Google Gemini yoki OpenRouter orqali zaxira model; ovozli eslatmalar va PDF kvitansiyalarni ham sun'iy intellekt o'qiydi, ovozni faqat Google Gemini. Bu xizmatlar olganlaridan modellarini o'qitish uchun foydalanishi mumkin."
+  - "Cheklar, ovoz va PDF kvitansiyalarni avval telefonning o'zi o'qiydi. Chekka ishonchi komil bo'lmasa, surat sun'iy intellektga faqat ruxsatingiz bilan yuboriladi. Sun'iy intellekt Cloudflare serverlarida ishlaydi; Cloudflare bu ma'lumotlarda modellarni o'qitmasligini va javobdan keyin ularni saqlamasligini bildiradi. Telefon tushunmagan ibora yoki PDF kvitansiya matni ilovani ularni o'qishga o'rgatish uchun serverimizda 90 kun saqlanadi."
   - "Nosozlik hisobotlari (Sentry) summalar va chek suratlarini o'z ichiga olmaydi. Ularning texnik jurnalida do'kon nomi uchrashi mumkin."
   - "Hisobingizni istalgan vaqtda ilovadan o'chirishingiz mumkin. Guruh bilan bo'lishgan xaridlaringiz a'zolariga ko'rinib turadi."
 
@@ -85,13 +85,13 @@ install:
 faq_title: "Savollar"
 faq:
   - q: "ClearSlip bepulmi?"
-    a: "Asosiy funksiyalar bepul va reklama yo'q: hisoblar, operatsiyalar, byudjetlar va muntazam to'lovlar cheklovsiz. Bepul akkauntda kuniga 5 ta chek skaneri va 10 ta ovozli yozuv, oyiga 1 ta ko'chirma importi va 1 ta o'z umumiy guruhingiz bor. Ro'yxatdan o'tmasdan kuniga 3 ta skaner va 5 ta ovozli yozuv. Yangi akkaunt yaratilgan kunidan boshlab 14 kun Premium oladi: kuniga 50 ta skaner va 100 ta ovozli yozuv, import va guruhlar cheklovsiz. Karta kerak emas, keyin hech narsa yechilmaydi. Yangi versiyalarda bepul tahlil hafta va oy uchun kategoriyalarni ko‘rsatadi; do‘konlar, mahsulotlar, hisobotlar, chorak va yil davrlari Premium tarkibiga kiradi. Google Play orqali Premium obunasi hali sinovda va hozircha hammaga sotilmaydi. Rejalashtirilgan narx oyiga $1.99 yoki yiliga $19.99; Google Play uni o'z valyutangizda ko'rsatadi. 1.5 versiyada telefonning o'zi o'qigan cheklar kunlik skanerlar hisobiga kirmaydi."
+    a: "Ha. Barcha funksiyalar hammaga ochiq, reklama va obuna yo'q. Kunlik limit faqat sun'iy intellekt orqali aniqlashda bor, telefonning o'zi o'qiganlari hisobga kirmaydi. Ilova sizga yordam berayotgan bo'lsa, loyihani qo'llab-quvvatlashingiz mumkin. Bu ixtiyoriy va ilovada hech narsani o'zgartirmaydi."
   - q: "iPhone uchun versiya bormi?"
     a: "Hozircha yo'q. ClearSlip hozir faqat Android uchun mavjud."
   - q: "Internetsiz ishlaydimi?"
-    a: "Ha. Hisoblar va operatsiyalar telefondan ochiladi, internetsiz qo'shgan, o'zgartirgan yoki o'chirgan hamma narsangiz saqlanadi va aloqa paydo bo'lishi bilan yuboriladi. 1.5 versiyada telefonning o'zi o'qiydigan cheklar ham internetsiz ishlaydi. Sun'iy intellekt bilan aniqlash va ko'chirmalarni import qilish uchun internet kerak."
+    a: "Ha. Hisoblar va operatsiyalar telefondan ochiladi, internetsiz qo'shgan, o'zgartirgan yoki o'chirgan hamma narsangiz saqlanadi va aloqa paydo bo'lishi bilan yuboriladi. Telefonning o'zi o'qiydigan cheklar va PDF kvitansiyalar ham internetsiz ishlaydi, tilni yuklab olsangiz, ovoz ham. Sun'iy intellekt bilan aniqlash va ko'chirmalarni import qilish uchun internet kerak."
   - q: "Qaysi banklar qo'llab-quvvatlanadi?"
-    a: "To'liq ko'chirma importi Ziraat Bankası va VakıfBank bilan ishlaydi; boshqa banklarning PDF ko'chirmalari jadval bo'lsa o'qiladi. PDF kvitansiyalarni sun'iy intellekt o'qiydi, istalgan bankdagi hisobni esa qo'lda yuritish mumkin."
+    a: "To'liq ko'chirma importi Ziraat Bankası va VakıfBank bilan ishlaydi; boshqa banklarning PDF ko'chirmalari jadval bo'lsa o'qiladi. PDF o'tkazma kvitansiyalarini telefon o'qiydi, Ziraat Bankası, VakıfBank va Yapı Kredi kvitansiyalarida sinalgan. Istalgan bankdagi hisobni qo'lda yuritish mumkin."
   - q: "Cheklar qanchalik aniq o'qiladi?"
     a: "Aniq cheklar yaxshi o'qiladi, lekin rangi o'chgan yoki g'ijimlangan qog'ozda xato bo'lishi mumkin, shuning uchun saqlashdan oldin natijani tekshiring. 1.5 versiyada chekni avval telefon o'qiydi; ishonchsiz bo'lsa, ilova suratni sun'iy intellektga yuborish yoki qo'lda tuzatishni so'raydi. Ruscha va o'zbekcha cheklar hozircha turkchalardan kamroq sinalgan."
   - q: "Ma'lumotlarimni qanday o'chiraman?"
@@ -99,6 +99,8 @@ faq:
 
 changelog_title: "Yangiliklar"
 changelog:
+  - date: "1.5.1, dekabr 2026"
+    text: "Ovoz endi telefonning o'zida aniqlanadi: tilni bir marta yuklab oling, keyin internetsiz ishlaydi. PDF o'tkazma kvitansiyalarini ham telefon o'qiydi. Bosh ekran uchun yangi xarajatlar vidjeti. Barcha funksiyalar hammaga ochiq, Premium endi yo'q. Tahlil do'kon va mahsulotlarni kategoriyalar ichida ko'rsatadi. Kamerada tiniqlikni sozlash uchun ekranga bosing. 90 kun ishlatilmagan kirish tugaydi, «Akkaunt» ekranida esa boshqa qurilmalardan chiqish mumkin."
   - date: "1.5.0, dekabr 2026"
     text: "Android 9 va undan yangi telefonlarda turkcha, ruscha va o'zbekcha cheklarni endi telefonning o'zi o'qiydi. U ishonchsiz bo'lsa, ilova suratni sun'iy intellektga yuborish yoki qo'lda tuzatishni so'raydi, sozlamalarda esa «doim» yoki «hech qachon»ni tanlash mumkin. Xaridlar ro'yxati Rejalar bo'limiga ko'chdi, umumiy xarajatlar va shablonlarni topish osonlashdi. Xarajat qo'shayotganda ilova tarixingiz bo'yicha kategoriya va hisobni taklif qiladi. Bir odam bilan turli valyutadagi qarzlar endi o'zaro hisobga olinadi. Ilovani barmoq izi yoki telefon PIN-kodi bilan qulflash va rejalashtirilgan to'lovlar uchun eslatmalarni yoqish mumkin. Premium tarifi qo'shildi."
   - date: "1.3.1, noyabr 2026"

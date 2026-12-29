@@ -5,7 +5,7 @@ lang: es
 title: "Política de privacidad"
 ---
 <h1>Política de privacidad</h1>
-<div class="effective-date">Fecha de entrada en vigor: 27 de diciembre de 2026</div>
+<div class="effective-date">Fecha de entrada en vigor: 30 de diciembre de 2026</div>
 <p>El desarrollador de ClearSlip respeta su privacidad. A continuación se describe qué datos recopila la aplicación, dónde se almacenan y cómo eliminarlos.</p>
 <h2>1. Dónde se almacenan los datos</h2>
 <p>ClearSlip lo crea un desarrollador independiente, que figura en Google Play como <strong>mrcsLabs</strong>. La aplicación funciona con el servidor propio del desarrollador, y ahí se almacenan sus datos. Las conexiones pasan por <strong>Cloudflare</strong>, que cifra la transmisión y protege contra ataques; no almacena sus datos financieros. Si esa vía no responde, la aplicación usa una conexión de reserva a través de <strong>Tailscale</strong>.</p>
@@ -17,7 +17,7 @@ title: "Política de privacidad"
 <li>ajustes: moneda, idioma, límites de presupuesto, plantillas, lista de la compra;</li>
 <li>nombre de usuario, hash de la contraseña y hash del código de recuperación (la contraseña y el código en sí no se almacenan);</li>
 <li>dirección de correo electrónico, si la indicó para recuperar el acceso;</li>
-<li>su plan, los contadores de escaneos, entradas de voz e importaciones, y el estado de la suscripción de Google Play, si la tiene.</li>
+<li>los contadores de reconocimiento con IA e importaciones, y el estado de la suscripción de Google Play, si alguna vez la tuvo.</li>
 </ul>
 <p>Los datos de cada usuario están en una base de datos separada, y las fotos de los recibos en una carpeta separada. Los demás usuarios no pueden abrirlos. No hay cifrado de extremo a extremo: el desarrollador administra el servidor y técnicamente puede acceder a los datos; solo lo hace para mantener el servicio o cuando usted pide ayuda.</p>
 <p><strong>Grupos compartidos.</strong> Los miembros del grupo ven su nombre de usuario, la lista de la compra común y las compras que comparte con el grupo: descripción, importe, fecha, quién pagó y cómo se reparte. No ven sus demás operaciones ni las fotos de los recibos.</p>
@@ -28,11 +28,13 @@ title: "Política de privacidad"
 <p>La aplicación usa la cámara para fotografiar recibos, solo las fotos y archivos que usted elige, y el micrófono solo cuando usa la entrada por voz.</p>
 <ul>
 <li>En la versión 1.5 y posteriores, con Android 9 o posterior, el propio teléfono lee primero el recibo (recibos en turco, ruso y uzbeko). Para ello la foto no se envía a servicios de IA. Si el teléfono no está seguro del resultado, la aplicación pregunta si enviar la foto a la IA o corregir los datos a mano. En los ajustes puede elegir enviar siempre o nunca. El escaneo en segundo plano lo hace solo la IA, por lo que también se inicia únicamente con su permiso. Una copia de la foto y los datos reconocidos se guardan en nuestro servidor.</li>
-<li>Las fotos de recibos que usted permite enviar a la IA y el texto de los justificantes PDF de transferencias van a <strong>Google Gemini</strong> o, si no está disponible, a modelos de reserva a través de <strong>OpenRouter</strong>. En las versiones anteriores a la 1.5, con Android anterior al 9 y en la versión web, el teléfono no puede leer los recibos por sí mismo, por lo que un recibo escaneado solo lo reconocen estos servicios.</li>
-<li>Las grabaciones de voz se envían solo a Google Gemini, junto con los nombres de sus categorías. La grabación no se guarda en nuestro servidor.</li>
+<li>Las fotos de recibos que usted permite enviar a la IA las procesa <strong>Cloudflare Workers AI</strong>. En las versiones anteriores a la 1.5, en Android anterior a 9 y en la versión web, el teléfono no puede leer recibos por sí mismo, así que un recibo escaneado solo lo reconoce este servicio.</li>
+<li><strong>Voz.</strong> Si descarga el idioma, la voz se reconoce en el teléfono y la grabación no sale de él. El archivo de idioma (31–34 MB) se descarga una vez de GitHub, que ve su dirección IP. Sin él se usa el reconocimiento de voz integrado en el teléfono, que puede enviar el sonido a Google (o a Apple en un iPhone) según sus reglas. Las versiones anteriores a la 1.5.1 y la versión web envían la grabación a nuestro servidor, que la pasa a Cloudflare Workers AI y no la guarda.</li>
+<li><strong>Justificantes PDF.</strong> Los lee el propio teléfono. Si no lo consigue, la app envía el archivo a nuestro servidor sin volver a preguntar, y Cloudflare Workers AI procesa su texto. En las versiones anteriores a la 1.5.1 y en la versión web ocurre siempre.</li>
+<li><strong>Lo que el teléfono no ha entendido.</strong> Si el teléfono no encuentra un importe en su frase o no puede leer un justificante PDF, el texto completo de esa frase o justificante se envía automáticamente a nuestro servidor. Un justificante puede contener nombres, números de cuenta e importes. Con estos ejemplos enseñamos a la app nuevos bancos y expresiones. Se guardan sin su nombre de usuario ni número de cuenta de ClearSlip, por lo que no podemos encontrarlos cuando usted elimina la cuenta; se borran automáticamente a los 90 días.</li>
 <li>Los extractos bancarios no se envían a servicios de IA: los leen la aplicación y nuestro servidor.</li>
 </ul>
-<p>Actualmente usamos los planes gratuitos de estos servicios. Según sus condiciones, los proveedores pueden usar lo que reciben para mejorar sus productos y entrenar modelos, y en Google pueden revisarlo personas. Un justificante PDF suele contener nombres y números de cuenta, así que no envíe documentos que quiera mantener en privado.</p>
+<p>Cloudflare indica en su documentación que no usa estos datos para entrenar modelos de IA y que no los conserva después de devolver la respuesta. Sus servidores pueden estar en distintos países. Un justificante de transferencia en PDF suele contener nombres y números de cuenta, así que no envíe documentos que quiera mantener en privado.</p>
 <div class="note"><p>Si no desea enviar un recibo o una grabación a servicios de terceros, introduzca la operación manualmente. El reconocimiento no se iniciará.</p></div>
 <h2>3. Informes de errores</h2>
 <p>La aplicación utiliza <strong>Sentry</strong> para recopilar datos de fallos: tipo de error, ubicación en el código, versión de la aplicación y modelo de dispositivo. Esto es necesario para encontrar y solucionar fallos.</p>
@@ -40,7 +42,7 @@ title: "Política de privacidad"
 <h2>4. Correo electrónico y pagos</h2>
 <p>Si indicó un correo electrónico para la recuperación de contraseña, el mensaje con el código se envía a través del servicio <strong>Brevo</strong>. Solo se transmiten la dirección del destinatario y el texto del código. La aplicación no envía boletines ni correos de marketing.</p>
 <p>Si escribe al soporte, su mensaje llega al buzón de Gmail del desarrollador.</p>
-<p>La suscripción Premium se paga a través de <strong>Google Play</strong>. No vemos los datos de su tarjeta. El servidor recibe de Google el identificador de la compra, el plan, su vencimiento y su estado, y le transmite a Google un número de cuenta aleatorio que no revela quién es usted.</p>
+<p>Puede apoyar el proyecto de forma voluntaria; esto no desbloquea nada. En la versión de Google Play el pago lo gestiona Google: nuestro servidor no recibe nada sobre él y el desarrollador ve el pedido en Google Play Console. En el sitio web, el apoyo pasa por un servicio aparte, que puede mostrarnos su nombre, su mensaje y el importe. Nunca vemos los datos de su tarjeta.</p>
 <h2>5. Notificaciones</h2>
 <p>Los recordatorios de registro de gastos y de pagos previstos los crea el sistema operativo en el propio teléfono. No se utilizan servidores de notificaciones push.</p>
 <h2>6. Qué no incluye la aplicación</h2>

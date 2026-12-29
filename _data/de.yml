@@ -7,8 +7,8 @@ nav_how: "So funktioniert's"
 nav_privacy: "Datenschutz"
 nav_faq: "Fragen"
 
-version: "1.5.0"
-version_note: "Version 1.5.0 für Android, kostenlos"
+version: "1.5.1"
+version_note: "Version 1.5.1 für Android, kostenlos"
 dl_text: "APK herunterladen"
 dl_short: "Herunterladen"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -31,7 +31,7 @@ features:
     text: "Betrag, Datum, Geschäft, Artikel und Kategorie werden aus dem Foto übernommen. Ein Bon in fremder Währung wird in die Kontowährung umgerechnet. Ab Android 9 liest das Telefon türkische, russische und usbekische Bons selbst. Ist es unsicher, entscheidest du, ob das Foto an die KI geht."
   - icon: bank
     title: "Kontoauszüge importieren"
-    text: "Lade einen Auszug der Ziraat Bankası oder VakıfBank (Excel oder PDF): Jede Zeile wird mit deinen Bons abgeglichen, Bankgebühren werden den Buchungen zugeordnet. PDF-Überweisungsbelege jeder Bank werden ebenfalls gelesen."
+    text: "Lade einen Auszug der Ziraat Bankası oder VakıfBank (Excel oder PDF): Jede Zeile wird mit deinen Bons abgeglichen, Bankgebühren werden den Buchungen zugeordnet. PDF-Überweisungsbelege liest das Telefon selbst."
   - icon: currency
     title: "Jede Währung, auch Gold"
     text: "Bargeld, Karten, Ersparnisse und Kreditkarten in verschiedenen Währungen. Summen werden zum aktuellen Kurs berechnet, der Kurs ist ein Näherungswert."
@@ -40,16 +40,16 @@ features:
     text: "Lege ein Monatslimit pro Kategorie fest und sieh, was noch übrig ist. Markiere eine regelmäßige Zahlung als bezahlt, und die Ausgabe wird eingetragen."
   - icon: chart
     title: "Verständliche Auswertung"
-    text: "Ausgaben nach Kategorie für Woche und Monat sind kostenlos. Geschäfte, Produkte und Preisänderungen von Bon zu Bon gehören in neuen Versionen zu Premium."
+    text: "Ausgaben nach Kategorie, Geschäft und Produkt für Woche, Monat, Quartal oder Jahr, dazu die Preisänderungen von Bon zu Bon."
   - icon: cart
     title: "Einkaufsliste"
-    text: "Plane deine Einkäufe mit geschätzten Preisen aus deinen bisherigen Bons und teile eine Liste mit deiner Gruppe — man sieht, wer was kauft."
+    text: "Plane deinen Einkauf und teile eine Liste mit deiner Gruppe, damit alle sehen, wer was kauft. Bei Produkten mit türkischem Namen schlägt die App einen Preis aus deinen früheren Bons vor."
   - icon: users
     title: "Geteilte Kosten und Schulden"
     text: "Teile einen Einkauf mit Familie oder Freunden — gleichmäßig oder nach Bon-Positionen —, sieh, wer wem etwas schuldet, und behalte verliehenes oder geliehenes Geld im Blick."
   - icon: bolt
-    title: "Einträge mit einem Tipp"
-    text: "Speichere regelmäßige Zahlungen wie eine Busfahrt als Vorlagen. Trage sie in der App oder über ein Widget auf dem Startbildschirm ein."
+    title: "Per Sprache oder mit einem Tipp"
+    text: "Sag „Kaffee 95 Lira“, und die Ausgabe ist ausgefüllt. Speichere regelmäßige Zahlungen wie die Busfahrt als Vorlage und füge sie in der App oder über ein Widget auf dem Startbildschirm hinzu."
 
 interface_title: "So sieht es aus"
 shots: ["Konten", "Buchungen", "Neue Ausgabe", "Spracheingabe", "Auswertung", "Gemeinsame Ausgaben", "Einkaufsliste", "Vorlagen"]
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip wird von einer Person entwickelt und zeigt keine Werbun
 privacy_more: "Datenschutzerklärung lesen"
 privacy:
   - "Die Daten liegen auf dem eigenen Server des Entwicklers, für jeden Nutzer in einer eigenen Datenbank. Gruppenmitglieder sehen nur, was du mit der Gruppe teilst. Keine Werbung und keine Werbe-Tracker."
-  - "Ab Version 1.5 liest zuerst das Telefon den Bon, und das Foto geht nur mit deiner Erlaubnis an einen externen KI-Dienst. In älteren Versionen gehen gescannte Bons immer an die KI, und auf Android unter 9 kann nur die KI sie lesen. Das ist Google Gemini oder über OpenRouter ein Ersatzmodell; auch Sprachnotizen und PDF-Belege liest die KI, Sprachnotizen nur Google Gemini. Diese Dienste dürfen das Empfangene zum Training ihrer Modelle nutzen."
+  - "Bons, Sprache und PDF-Überweisungsbelege liest zuerst das Telefon. Ist es bei einem Bon unsicher, geht das Foto nur mit deiner Erlaubnis an eine KI. Die KI läuft auf den Servern von Cloudflare; Cloudflare gibt an, mit diesen Daten keine Modelle zu trainieren und sie nach der Antwort nicht zu speichern. Der Text eines Satzes oder PDF-Belegs, den das Telefon nicht verstanden hat, bleibt 90 Tage auf unserem Server, damit wir der App das Lesen beibringen können."
   - "Absturzberichte (Sentry) enthalten keine Beträge oder Fotos von Bons. In ihrem technischen Protokoll kann der Name eines Geschäfts vorkommen."
   - "Du kannst dein Konto jederzeit in der App löschen. Einkäufe, die du mit einer Gruppe geteilt hast, bleiben für deren Mitglieder sichtbar."
 
@@ -85,13 +85,13 @@ install:
 faq_title: "Fragen"
 faq:
   - q: "Ist ClearSlip kostenlos?"
-    a: "Die Hauptfunktionen sind kostenlos und werbefrei: Konten, Buchungen, Budgets und regelmäßige Zahlungen ohne Limit. Ein kostenloses Konto hat 5 Bon-Scans und 10 Spracheingaben pro Tag, 1 Auszugsimport im Monat und 1 eigene gemeinsame Gruppe. Ohne Konto sind es 3 Scans und 5 Spracheingaben pro Tag. Ein neues Konto erhält 14 Tage Premium, gerechnet ab dem Tag der Erstellung: 50 Scans und 100 Spracheingaben pro Tag, Importe und Gruppen ohne Limit. Eine Karte ist nicht nötig, danach wird nichts abgebucht. In neuen Versionen zeigt die kostenlose Auswertung Kategorien für Woche und Monat; Geschäfte, Produkte, Berichte sowie die Zeiträume Quartal und Jahr gehören zu Premium. Das Premium-Abo über Google Play wird noch getestet und ist noch nicht für alle erhältlich. Der geplante Preis ist 1,99 $ im Monat oder 19,99 $ im Jahr; Google Play zeigt ihn in deiner Währung. Bons, die das Telefon in Version 1.5 selbst liest, zählen nicht zu den täglichen Scans."
+    a: "Ja. Alle Funktionen stehen allen offen, ohne Werbung und ohne Abo. Nur die Erkennung per KI hat ein Tageslimit; was das Telefon selbst liest, zählt nicht mit. Wenn dir die App hilft, kannst du das Projekt unterstützen. Das ist freiwillig und ändert in der App nichts."
   - q: "Gibt es eine iPhone-Version?"
     a: "Noch nicht. ClearSlip gibt es vorerst nur für Android."
   - q: "Funktioniert es ohne Internet?"
-    a: "Ja. Konten und Buchungen öffnen sich vom Telefon, und alles, was du offline hinzufügst, änderst oder löschst, bleibt gespeichert und wird gesendet, sobald wieder Verbindung besteht. In Version 1.5 funktionieren auch Bons, die das Telefon selbst liest, ohne Internet. Für die Erkennung per KI und den Import von Auszügen braucht es Internet."
+    a: "Ja. Konten und Buchungen öffnen sich vom Telefon, und alles, was du offline hinzufügst, änderst oder löschst, bleibt gespeichert und wird gesendet, sobald wieder Verbindung besteht. Auch Bons und PDF-Belege, die das Telefon selbst liest, funktionieren ohne Internet, ebenso die Spracheingabe, wenn du die Sprache herunterlädst. Für die Erkennung per KI und den Import von Auszügen braucht es Internet."
   - q: "Welche Banken werden unterstützt?"
-    a: "Der vollständige Import von Auszügen funktioniert mit der Ziraat Bankası und der VakıfBank; PDF-Auszüge anderer Banken werden gelesen, wenn sie eine Tabelle enthalten. PDF-Belege liest die KI, und Konten bei jeder Bank lassen sich von Hand führen."
+    a: "Der vollständige Import von Auszügen funktioniert mit der Ziraat Bankası und der VakıfBank; PDF-Auszüge anderer Banken werden gelesen, wenn sie eine Tabelle enthalten. PDF-Überweisungsbelege liest das Telefon; getestet wurden Ziraat Bankası, VakıfBank und Yapı Kredi. Konten bei jeder Bank lassen sich von Hand führen."
   - q: "Wie genau ist die Erkennung?"
     a: "Klare Bons werden gut gelesen, auf verblasstem oder zerknittertem Papier sind Fehler möglich, prüfe das Ergebnis also vor dem Speichern. In Version 1.5 liest zuerst das Telefon; ist es unsicher, fragt die App, ob das Foto an die KI gehen soll oder du es von Hand korrigierst. Russische und usbekische Bons sind bisher weniger getestet als türkische."
   - q: "Wie lösche ich meine Daten?"
@@ -99,6 +99,8 @@ faq:
 
 changelog_title: "Neuigkeiten"
 changelog:
+  - date: "1.5.1, Dezember 2026"
+    text: "Sprache wird auf dem Telefon erkannt: einmal die Sprache herunterladen, dann geht es ohne Internet. Auch PDF-Überweisungsbelege liest das Telefon. Neues Ausgaben-Widget für den Startbildschirm. Alle Funktionen stehen allen offen, Premium gibt es nicht mehr. Die Auswertung zeigt Geschäfte und Produkte innerhalb der Kategorien. In der Kamera tippst du zum Scharfstellen auf den Bildschirm. Die Anmeldung läuft nach 90 Tagen ohne Nutzung ab, und auf dem Kontobildschirm kannst du andere Geräte abmelden."
   - date: "1.5.0, Dezember 2026"
     text: "Ab Android 9 liest das Telefon türkische, russische und usbekische Bons jetzt selbst. Ist es unsicher, fragt die App, ob das Foto an die KI gehen soll oder du es von Hand korrigierst; in den Einstellungen kannst du „immer“ oder „nie“ wählen. Die Einkaufsliste ist in die Pläne umgezogen, gemeinsame Ausgaben und Vorlagen sind leichter zu finden. Beim Hinzufügen einer Ausgabe schlägt die App Kategorie und Konto nach deinem Verlauf vor. Schulden bei derselben Person in verschiedenen Währungen werden jetzt verrechnet. Du kannst die App mit Fingerabdruck oder Telefon-PIN sperren und Erinnerungen an geplante Zahlungen einschalten. Der Premium-Tarif ist dazugekommen."
   - date: "1.3.1, November 2026"

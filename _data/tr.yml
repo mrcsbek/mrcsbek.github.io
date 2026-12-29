@@ -7,8 +7,8 @@ nav_how: "Nasıl çalışır"
 nav_privacy: "Gizlilik"
 nav_faq: "Sorular"
 
-version: "1.5.0"
-version_note: "Android için sürüm 1.5.0, ücretsiz"
+version: "1.5.1"
+version_note: "Android için sürüm 1.5.1, ücretsiz"
 dl_text: "APK'yı indir"
 dl_short: "İndir"
 dl_link: "https://github.com/mrcsbek/mrcsbek.github.io/releases/latest/download/ClearSlip.apk"
@@ -31,7 +31,7 @@ features:
     text: "Tutar, tarih, mağaza, ürünler ve kategori fotoğraftan doldurulur. Başka para birimindeki fiş, hesabın para birimine çevrilir. Android 9 ve üzerinde Türkçe, Rusça ve Özbekçe fişleri telefonun kendisi okur. Emin olamazsa fotoğrafın yapay zekâya gönderilip gönderilmeyeceğine siz karar verirsiniz."
   - icon: bank
     title: "Ekstre içe aktarma"
-    text: "Ziraat Bankası veya VakıfBank ekstresini (Excel ya da PDF) yükleyin; her satır fişlerinizle eşleşir, banka masrafları işlemlere eklenir. Her bankanın PDF dekontları da okunur."
+    text: "Ziraat Bankası veya VakıfBank ekstresini (Excel ya da PDF) yükleyin; her satır fişlerinizle eşleşir, banka masrafları işlemlere eklenir. PDF dekontları telefonun kendisi okur."
   - icon: currency
     title: "Her para birimi ve altın"
     text: "Nakit, kart, birikim ve kredi kartlarını farklı para birimlerinde tutun. Toplamlar güncel kurla hesaplanır, kur yaklaşıktır."
@@ -40,16 +40,16 @@ features:
     text: "Bir kategoriye aylık limit koyun ve ne kadar kaldığını görün. Düzenli ödemeyi ödendi olarak işaretleyin, harcama kendiliğinden eklensin."
   - icon: chart
     title: "Anlaşılır analiz"
-    text: "Haftalık ve aylık kategori harcamaları ücretsizdir. Mağazalar, ürünler ve fişten fişe fiyat değişimi yeni sürümlerde Premium’a dahildir."
+    text: "Hafta, ay, çeyrek veya yıl için kategori, mağaza ve ürün bazında harcamalar ile fişten fişe fiyat değişimi."
   - icon: cart
     title: "Alışveriş listesi"
-    text: "Geçmiş fişlerinize göre yaklaşık fiyatlarla alışverişinizi planlayın ve grubunuzla ortak liste tutun — kimin ne alacağı görünür."
+    text: "Alışverişinizi planlayın ve grubunuzla ortak liste tutun: kimin ne alacağı görünür. Türkçe adlı ürünlerde uygulama, geçmiş fişlerinize göre yaklaşık fiyat gösterir."
   - icon: users
     title: "Ortak harcamalar ve borçlar"
     text: "Alışverişi ailenizle ya da arkadaşlarınızla eşit veya fiş kalemlerine göre bölüşün, kimin kime borçlu olduğunu görün, verdiğiniz ve aldığınız borçları takip edin."
   - icon: bolt
-    title: "Tek dokunuşla kayıt"
-    text: "Otobüs ücreti gibi düzenli ödemeleri şablon olarak kaydedin. Uygulamadan ya da ana ekran widget'ından ekleyin."
+    title: "Sesle veya tek dokunuşla"
+    text: "“Kahve 95 lira” deyin, harcama kendiliğinden dolsun. Yol ücreti gibi düzenli ödemeleri şablon olarak kaydedin; uygulamadan veya ana ekran widget'ından ekleyin."
 
 interface_title: "Görünümü"
 shots: ["Hesaplar", "İşlemler", "Yeni harcama", "Sesle ekleme", "Analiz", "Ortak harcamalar", "Alışveriş listesi", "Şablonlar"]
@@ -70,7 +70,7 @@ privacy_lead: "ClearSlip'i tek bir kişi geliştiriyor ve uygulamada reklam yok.
 privacy_more: "Gizlilik politikasını okuyun"
 privacy:
   - "Veriler geliştiricinin kendi sunucusunda, her kullanıcı için ayrı bir veritabanında tutulur. Grup üyeleri yalnızca grupla paylaştıklarınızı görür. Reklam ve reklam takipçisi yok."
-  - "1.5 sürümünden itibaren fişi önce telefon okur; fotoğraf dış yapay zekâ servisine yalnızca siz izin verirseniz gider. Eski sürümlerde taranan fişler her zaman yapay zekâya gönderilir; Android 9'dan eski telefonlarda fişleri yalnızca yapay zekâ okuyabilir. Bu servis Google Gemini veya OpenRouter üzerinden yedek bir modeldir; sesli notları ve PDF dekontları da yapay zekâ okur, sesli notları yalnızca Google Gemini. Bu servisler aldıklarını modellerini eğitmek için kullanabilir."
+  - "Fişleri, sesi ve PDF dekontları önce telefon okur. Bir fişten emin değilse fotoğraf yapay zekâya yalnızca siz izin verirseniz gider. Yapay zekâ Cloudflare sunucularında çalışır; Cloudflare bu verilerle model eğitmediğini ve yanıttan sonra bunları saklamadığını belirtir. Telefonun anlayamadığı bir cümlenin veya PDF dekontun metni, uygulamaya bunları okumayı öğretmek için sunucumuzda 90 gün saklanır."
   - "Hata raporları (Sentry) tutar veya fiş fotoğrafı içermez. Teknik günlüklerinde mağaza adı geçebilir."
   - "Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz. Grupla paylaştığınız alışverişler üyelerine görünmeye devam eder."
 
@@ -85,13 +85,13 @@ install:
 faq_title: "Sorular"
 faq:
   - q: "ClearSlip ücretsiz mi?"
-    a: "Temel özellikler ücretsiz ve reklam yok: hesaplar, işlemler, bütçeler ve düzenli ödemeler sınırsız. Ücretsiz hesapta günde 5 fiş tarama ve 10 ses kaydı, ayda 1 ekstre içe aktarma ve 1 kendi ortak grubunuz var. Hesapsız kullanımda günde 3 tarama ve 5 ses kaydı. Yeni hesap, oluşturulduğu günden itibaren 14 gün Premium alır: günde 50 tarama ve 100 ses kaydı, içe aktarma ve gruplar sınırsız. Kart gerekmez, sonrasında ücret alınmaz. Yeni sürümlerde ücretsiz analiz, hafta ve ay için kategorileri gösterir; mağazalar, ürünler, raporlar, çeyrek ve yıl dönemleri Premium’a dahildir. Google Play üzerinden Premium aboneliği hâlâ test ediliyor ve henüz herkese satılmıyor. Planlanan fiyat ayda 1,99 $ veya yılda 19,99 $; Google Play fiyatı kendi para biriminizde gösterir. 1.5 sürümünde telefonun kendi okuduğu fişler günlük tarama hakkından düşmez."
+    a: "Evet. Tüm özellikler herkese açık; reklam ve abonelik yok. Yalnızca yapay zekâ ile tanımanın günlük sınırı var, telefonun kendi okudukları sayılmaz. Uygulama işinize yarıyorsa projeyi destekleyebilirsiniz. Bu gönüllüdür ve uygulamada hiçbir şeyi değiştirmez."
   - q: "iPhone sürümü var mı?"
     a: "Henüz yok. ClearSlip şimdilik yalnızca Android için."
   - q: "İnternetsiz çalışır mı?"
-    a: "Evet. Hesaplar ve işlemler telefondan açılır; çevrimdışıyken eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey saklanır ve bağlantı gelince gönderilir. 1.5 sürümünde telefonun kendi okuduğu fişler de internetsiz çalışır. Yapay zekâ ile tanıma ve ekstre aktarma için internet gerekir."
+    a: "Evet. Hesaplar ve işlemler telefondan açılır; çevrimdışıyken eklediğiniz, değiştirdiğiniz veya sildiğiniz her şey saklanır ve bağlantı gelince gönderilir. Telefonun kendi okuduğu fişler ve PDF dekontlar da internetsiz çalışır; dili indirirseniz ses de. Yapay zekâ ile tanıma ve ekstre aktarma için internet gerekir."
   - q: "Hangi bankalar destekleniyor?"
-    a: "Tam ekstre aktarma Ziraat Bankası ve VakıfBank ile çalışır; diğer bankaların PDF ekstreleri tablo içeriyorsa okunur. PDF dekontları yapay zekâ okur, her bankadaki hesabı elle de tutabilirsiniz."
+    a: "Tam ekstre aktarma Ziraat Bankası ve VakıfBank ile çalışır; diğer bankaların PDF ekstreleri tablo içeriyorsa okunur. PDF dekontları telefon okur; Ziraat Bankası, VakıfBank ve Yapı Kredi dekontlarıyla denendi. Her bankadaki hesabı elle de tutabilirsiniz."
   - q: "Fiş tanıma ne kadar doğru?"
     a: "Net fişler iyi okunur, ama solmuş ya da buruşmuş kâğıtta hata olabilir; kaydetmeden önce sonucu kontrol edin. 1.5 sürümünde fişi önce telefon okur; emin olamazsa uygulama fotoğrafı yapay zekâya göndermeyi mi yoksa elle düzeltmeyi mi istediğinizi sorar. Rusça ve Özbekçe fişler şimdilik Türkçe fişlerden daha az denendi."
   - q: "Verilerimi nasıl silerim?"
@@ -99,6 +99,8 @@ faq:
 
 changelog_title: "Yenilikler"
 changelog:
+  - date: "1.5.1, Aralık 2026"
+    text: "Ses artık telefonda tanınıyor: dili bir kez indirin, internetsiz çalışsın. PDF dekontları da telefon okuyor. Ana ekran için yeni harcama widget'ı. Tüm özellikler herkese açık, Premium kalktı. Analiz, mağazaları ve ürünleri kategorilerin içinde gösteriyor. Kamerada netlemek için ekrana dokunun. 90 gün kullanılmayan oturum kapanır; Hesap ekranından diğer cihazlardaki oturumları kapatabilirsiniz."
   - date: "1.5.0, Aralık 2026"
     text: "Android 9 ve üzerinde Türkçe, Rusça ve Özbekçe fişleri artık telefonun kendisi okuyor. Emin olamazsa uygulama fotoğrafı yapay zekâya göndermeyi mi yoksa elle düzeltmeyi mi istediğinizi soruyor; ayarlarda “her zaman” veya “hiçbir zaman” seçilebilir. Alışveriş listesi Planlar'a taşındı, ortak harcamaları ve şablonları bulmak kolaylaştı. Harcama eklerken uygulama geçmişinize göre kategori ve hesap öneriyor. Aynı kişiyle farklı para birimlerindeki borçlar artık birbirinden düşülüyor. Uygulamayı parmak iziyle veya telefonun PIN koduyla kilitleyebilir, planlanan ödemeler için hatırlatma açabilirsiniz. Premium plan eklendi."
   - date: "1.3.1, Kasım 2026"
