@@ -133,6 +133,7 @@ changelog:
 beta_note: "ClearSlip está en beta. Puede haber errores, así que revisa tus saldos de vez en cuando y avísame si algo falla."
 feedback_text: "Preguntas, ideas y avisos de errores:"
 support_btn: "Apoyar el proyecto"
+support_qr: "O escanea el código con la cámara del teléfono."
 
 footer_nav: "Legal y contacto"
 footer_privacy: "Política de privacidad"

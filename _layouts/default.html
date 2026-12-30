@@ -74,7 +74,10 @@
           <a class="btn btn-ghost" href="#install">{{ d.install_link }}</a>
         </div>
         <p class="fineprint">{{ d.hero_note }}</p>
-        <p class="tester-note"><span class="tester-dot" aria-hidden="true"></span>{{ d.hero_test }} <a href="{% if page.lang == site.default_lang %}/test{% else %}/{{ page.lang }}/test{% endif %}">{{ d.hero_test_link }}</a></p>
+        <div class="tester-cta">
+          <p class="tester-note"><span class="tester-dot" aria-hidden="true"></span><span>{{ d.hero_test }} {{ d.hero_test_link }}</span></p>
+          <a class="btn btn-tester" href="{% if page.lang == site.default_lang %}/test{% else %}/{{ page.lang }}/test{% endif %}" data-goatcounter-click="tester-{{ page.lang }}">{{ d.footer_test }}</a>
+        </div>
       </div>
 
       <figure class="demo" aria-label="{{ d.demo_label }}">
@@ -222,7 +225,13 @@
     <div class="wrap narrow">
       <p class="beta">{{ d.beta_note }}</p>
       <p>{{ d.feedback_text }} <a class="text-link" href="mailto:support@clearslip.app">support@clearslip.app</a></p>
-      <a class="btn btn-ghost" href="https://buymeacoffee.com/mrcsbek" target="_blank" rel="noopener" data-goatcounter-click="donate-{{ page.lang }}">{{ d.support_btn }}</a>
+      <div class="support">
+        <a class="support-qr" href="https://buymeacoffee.com/mrcsbek" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-goatcounter-click="donate-qr-{{ page.lang }}"><img src="/assets/img/qr-support.png" alt="" width="148" height="148" loading="lazy"></a>
+        <div>
+          <a class="btn" href="https://buymeacoffee.com/mrcsbek" target="_blank" rel="noopener" data-goatcounter-click="donate-{{ page.lang }}">{{ d.support_btn }}</a>
+          <p class="support-note">{{ d.support_qr }}</p>
+        </div>
+      </div>
     </div>
   </section>
 
